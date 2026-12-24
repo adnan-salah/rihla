@@ -1,0 +1,3151 @@
+{
+  "id": "u078",
+  "section": 4,
+  "title": "The school week",
+  "goal": "Name the days of the week and school subjects.",
+  "guide": "The days of the week are الْأَحَدُ (Sunday), الِاثْنَيْنُ (Monday), الثُّلَاثَاءُ (Tuesday), الْأَرْبِعَاءُ (Wednesday), الْخَمِيسُ (Thursday), الْجُمُعَةُ (Friday) and السَّبْتُ (Saturday). The first five are made from the numbers one to five, so Sunday is \"the first\".\n\nTo say \"on Monday\", put يَوْمَ in front: يَوْمَ الِاثْنَيْنِ. There is no word for \"on\".\n\nIn الِاثْنَيْنِ and الِاسْتِرَاحَةِ the ل has a kasra. The word after ال begins with a helper alif, which is not read, so the ل needs a vowel to reach the next letter.\n\nعِنْدِي also covers what is on your timetable: يَوْمَ الْخَمِيسِ عِنْدِي رَسْمٌ, \"on Thursday I have drawing\".",
+  "lamp": "الْأَحَدُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000628",
+      "w-000629",
+      "w-000630",
+      "w-000631",
+      "w-000632",
+      "w-000633",
+      "w-000634",
+      "w-000635",
+      "w-000636",
+      "w-000637",
+      "w-000638",
+      "w-000639",
+      "w-000640",
+      "w-000641",
+      "w-000642",
+      "w-000643",
+      "w-000644",
+      "w-000645",
+      "w-000646",
+      "w-000647",
+      "w-000648"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000661",
+      "ar": "فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ.",
+      "plain": "في الأسبوع سبعة أيام.",
+      "en": [
+        "In the week there are seven days."
+      ],
+      "words": [
+        "w-000110",
+        "w-000634",
+        "w-000294",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000662",
+      "ar": "الْيَوْمُ الْأَحَدُ.",
+      "plain": "اليوم الأحد.",
+      "en": [
+        "Today is Sunday."
+      ],
+      "words": [
+        "w-000040",
+        "w-000628"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000663",
+      "ar": "يَوْمَ الِاثْنَيْنِ عِنْدِي رِيَاضِيَّاتٌ وَعُلُومٌ.",
+      "plain": "يوم الاثنين عندي رياضيات وعلوم.",
+      "en": [
+        "On Monday I have maths and science."
+      ],
+      "words": [
+        "w-000040",
+        "w-000629",
+        "w-000037",
+        "w-000640",
+        "w-000641"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000664",
+      "ar": "يَوْمَ الثُّلَاثَاءِ عِنْدَنَا حِصَّةُ الرَّسْمِ.",
+      "plain": "يوم الثلاثاء عندنا حصة الرسم.",
+      "en": [
+        "On Tuesday we have the drawing lesson."
+      ],
+      "words": [
+        "w-000040",
+        "w-000630",
+        "w-000037",
+        "w-000636",
+        "w-000644"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000665",
+      "ar": "يَوْمَ الْأَرْبِعَاءِ عِنْدِي رِيَاضَةٌ بَعْدَ الِاسْتِرَاحَةِ.",
+      "plain": "يوم الأربعاء عندي رياضة بعد الاستراحة.",
+      "en": [
+        "On Wednesday I have sport after the break."
+      ],
+      "words": [
+        "w-000040",
+        "w-000631",
+        "w-000037",
+        "w-000643",
+        "w-000216",
+        "w-000638"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000666",
+      "ar": "يَوْمَ الْخَمِيسِ عِنْدَنَا تَارِيخٌ.",
+      "plain": "يوم الخميس عندنا تاريخ.",
+      "en": [
+        "On Thursday we have history."
+      ],
+      "words": [
+        "w-000040",
+        "w-000632",
+        "w-000037",
+        "w-000642"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000667",
+      "ar": "الْجُمُعَةُ آخِرُ يَوْمٍ فِي أُسْبُوعِ الْمَدْرَسَةِ.",
+      "plain": "الجمعة آخر يوم في أسبوع المدرسة.",
+      "en": [
+        "Friday is the last day of the school week."
+      ],
+      "words": [
+        "w-000633",
+        "w-000167",
+        "w-000040",
+        "w-000110",
+        "w-000634",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000668",
+      "ar": "السَّبْتُ وَالْأَحَدُ عُطْلَةٌ.",
+      "plain": "السبت والأحد عطلة.",
+      "en": [
+        "Saturday and Sunday are the weekend."
+      ],
+      "words": [
+        "w-000539",
+        "w-000628",
+        "w-000639"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000669",
+      "ar": "مَا مَادَّتُكَ الْمُفَضَّلَةُ؟ مَادَّتِي الْمُفَضَّلَةُ الْعُلُومُ.",
+      "plain": "ما مادتك المفضلة؟ مادتي المفضلة العلوم.",
+      "en": [
+        "What is your favourite subject? My favourite subject is science."
+      ],
+      "words": [
+        "w-000221",
+        "w-000637",
+        "w-000558",
+        "w-000641"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000670",
+      "ar": "الرِّيَاضِيَّاتُ صَعْبَةٌ وَمُمْتِعَةٌ.",
+      "plain": "الرياضيات صعبة وممتعة.",
+      "en": [
+        "Maths is hard and fun."
+      ],
+      "words": [
+        "w-000640",
+        "w-000647",
+        "w-000648"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000671",
+      "ar": "حِصَّةُ الْقِرَاءَةِ قَبْلَ حِصَّةِ الْكِتَابَةِ.",
+      "plain": "حصة القراءة قبل حصة الكتابة.",
+      "en": [
+        "The reading lesson is before the writing lesson."
+      ],
+      "words": [
+        "w-000636",
+        "w-000645",
+        "w-000217",
+        "w-000646"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000672",
+      "ar": "هٰذَا جَدْوَلُ الْأُسْبُوعِ.",
+      "plain": "هذا جدول الأسبوع.",
+      "en": [
+        "This is the timetable for the week."
+      ],
+      "words": [
+        "w-000197",
+        "w-000635",
+        "w-000634"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000673",
+      "ar": "عِنْدِي حِصَّةٌ وَاحِدَةٌ فَقَطْ بَعْدَ الْغَدَاءِ.",
+      "plain": "عندي حصة واحدة فقط بعد الغداء.",
+      "en": [
+        "I have only one lesson after lunch."
+      ],
+      "words": [
+        "w-000037",
+        "w-000636",
+        "w-000288",
+        "w-000360",
+        "w-000216",
+        "w-000314"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000674",
+      "ar": "أُحِبُّ الرَّسْمَ لِأَنَّهُ مُمْتِعٌ.",
+      "plain": "أحب الرسم لأنه ممتع.",
+      "en": [
+        "I like drawing because it is fun."
+      ],
+      "words": [
+        "w-000543",
+        "w-000644",
+        "w-000270",
+        "w-000648"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000675",
+      "ar": "لَا أُحِبُّ التَّارِيخَ. هُوَ صَعْبٌ.",
+      "plain": "لا أحب التاريخ. هو صعب.",
+      "en": [
+        "I do not like history. It is hard."
+      ],
+      "words": [
+        "w-000175",
+        "w-000543",
+        "w-000642",
+        "w-000032",
+        "w-000647"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000676",
+      "ar": "فِي الِاسْتِرَاحَةِ آكُلُ شَطِيرَةً.",
+      "plain": "في الاستراحة آكل شطيرة.",
+      "en": [
+        "In the break I eat a sandwich."
+      ],
+      "words": [
+        "w-000110",
+        "w-000638",
+        "w-000044",
+        "w-000531"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000677",
+      "ar": "أَنَا سَامِي، وَهٰذَا جَدْوَلِي.",
+      "plain": "أنا سامي، وهذا جدولي.",
+      "en": [
+        "I am Sami, and this is my timetable."
+      ],
+      "words": [
+        "w-000203",
+        "w-000112",
+        "w-000197",
+        "w-000635"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000678",
+      "ar": "يَوْمَ الِاثْنَيْنِ عِنْدِي رِيَاضِيَّاتٌ ثُمَّ قِرَاءَةٌ.",
+      "plain": "يوم الاثنين عندي رياضيات ثم قراءة.",
+      "en": [
+        "On Monday I have maths, then reading."
+      ],
+      "words": [
+        "w-000040",
+        "w-000629",
+        "w-000037",
+        "w-000640",
+        "w-000189",
+        "w-000645"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000679",
+      "ar": "يَوْمَ الثُّلَاثَاءِ عِنْدِي عُلُومٌ. الْعُلُومُ مَادَّتِي الْمُفَضَّلَةُ.",
+      "plain": "يوم الثلاثاء عندي علوم. العلوم مادتي المفضلة.",
+      "en": [
+        "On Tuesday I have science. Science is my favourite subject."
+      ],
+      "words": [
+        "w-000040",
+        "w-000630",
+        "w-000037",
+        "w-000641",
+        "w-000637",
+        "w-000558"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000680",
+      "ar": "يَوْمَ الْأَرْبِعَاءِ عِنْدِي كِتَابَةٌ وَتَارِيخٌ. التَّارِيخُ صَعْبٌ!",
+      "plain": "يوم الأربعاء عندي كتابة وتاريخ. التاريخ صعب!",
+      "en": [
+        "On Wednesday I have writing and history. History is hard!"
+      ],
+      "words": [
+        "w-000040",
+        "w-000631",
+        "w-000037",
+        "w-000646",
+        "w-000642",
+        "w-000647"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000681",
+      "ar": "يَوْمَ الْخَمِيسِ عِنْدِي رَسْمٌ بَعْدَ الِاسْتِرَاحَةِ. أَرْسُمُ دَائِمًا بَيْتَ جَدِّي.",
+      "plain": "يوم الخميس عندي رسم بعد الاستراحة. أرسم دائما بيت جدي.",
+      "en": [
+        "On Thursday I have drawing after the break. I always draw my grandfather's house."
+      ],
+      "words": [
+        "w-000040",
+        "w-000632",
+        "w-000037",
+        "w-000644",
+        "w-000216",
+        "w-000638",
+        "w-000364",
+        "w-000537",
+        "w-000125",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000682",
+      "ar": "يَوْمَ الْجُمُعَةِ عِنْدِي رِيَاضَةٌ. أَلْعَبُ بِالْكُرَةِ مَعَ آدَمَ فِي السَّاحَةِ.",
+      "plain": "يوم الجمعة عندي رياضة. ألعب بالكرة مع آدم في الساحة.",
+      "en": [
+        "On Friday I have sport. I play ball with Adam in the yard."
+      ],
+      "words": [
+        "w-000040",
+        "w-000633",
+        "w-000037",
+        "w-000643",
+        "w-000038",
+        "w-000375",
+        "w-000036",
+        "w-000394",
+        "w-000110",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000683",
+      "ar": "السَّبْتُ وَالْأَحَدُ عُطْلَةٌ. لَيْسَ عِنْدِي حِصَّةٌ وَلَا وَاجِبٌ!",
+      "plain": "السبت والأحد عطلة. ليس عندي حصة ولا واجب!",
+      "en": [
+        "Saturday and Sunday are the weekend. I have no lesson and no homework!"
+      ],
+      "words": [
+        "w-000539",
+        "w-000628",
+        "w-000639",
+        "w-000382",
+        "w-000037",
+        "w-000636",
+        "w-000175",
+        "w-000593"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000684",
+      "ar": "أُحِبُّ كُلَّ أَيَّامِ الْأُسْبُوعِ، لٰكِنْ أُحِبُّ الْعُطْلَةَ كَثِيرًا!",
+      "plain": "أحب كل أيام الأسبوع، لكن أحب العطلة كثيرا!",
+      "en": [
+        "I like all the days of the week, but I like the weekend a lot!"
+      ],
+      "words": [
+        "w-000543",
+        "w-000358",
+        "w-000040",
+        "w-000634",
+        "w-000200",
+        "w-000639",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u078.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003892",
+        "x-0003893",
+        "x-0003894",
+        "x-0003895",
+        "x-0003896",
+        "x-0003897",
+        "x-0003898",
+        "x-0003899",
+        "x-0003900"
+      ]
+    },
+    {
+      "id": "u078.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003901",
+        "x-0003902",
+        "x-0003903",
+        "x-0003904",
+        "x-0003905",
+        "x-0003906",
+        "x-0003907",
+        "x-0003908"
+      ]
+    },
+    {
+      "id": "u078.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003909",
+        "x-0003910",
+        "x-0003911",
+        "x-0003912",
+        "x-0003913",
+        "x-0003914",
+        "x-0003915",
+        "x-0003916",
+        "x-0003917"
+      ]
+    },
+    {
+      "id": "u078.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003918",
+        "x-0003919",
+        "x-0003920",
+        "x-0003921",
+        "x-0003922",
+        "x-0003923",
+        "x-0003924",
+        "x-0003925"
+      ]
+    },
+    {
+      "id": "u078.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003926",
+        "x-0003927",
+        "x-0003928",
+        "x-0003929",
+        "x-0003930",
+        "x-0003931",
+        "x-0003932",
+        "x-0003933"
+      ]
+    },
+    {
+      "id": "u078.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003934",
+        "x-0003935",
+        "x-0003936",
+        "x-0003937",
+        "x-0003938",
+        "x-0003939",
+        "x-0003940",
+        "x-0003941"
+      ]
+    },
+    {
+      "id": "u078.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003942",
+        "x-0003943",
+        "x-0003944",
+        "x-0003945",
+        "x-0003946",
+        "x-0003947",
+        "x-0003948",
+        "x-0003949"
+      ]
+    },
+    {
+      "id": "u078.8",
+      "title": "Passage: My timetable",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003950",
+        "x-0003951",
+        "x-0003952",
+        "x-0003953",
+        "x-0003954",
+        "x-0003955",
+        "x-0003956",
+        "x-0003957",
+        "x-0003958"
+      ]
+    },
+    {
+      "id": "u078.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0003959",
+        "x-0003960",
+        "x-0003961",
+        "x-0003962",
+        "x-0003963",
+        "x-0003964",
+        "x-0003965",
+        "x-0003966",
+        "x-0003967",
+        "x-0003968"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0003892",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000628",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000628",
+        "options": [
+          "Sunday",
+          "washing machine",
+          "Wednesday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003893",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000628",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأَحَد",
+        "word": "w-000628",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "قًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003894",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000629",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000629",
+        "options": [
+          "Monday",
+          "mushrooms",
+          "washing machine"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003895",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000629",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الِاثْنَيْن",
+        "word": "w-000629",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003896",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000630",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000630",
+        "options": [
+          "Tuesday",
+          "he brought",
+          "fast"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003897",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000630",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الثُّلَاثَاء",
+        "word": "w-000630",
+        "prompt": "meaning",
+        "extra": [
+          "فْ",
+          "عُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003898",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000631",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000631",
+        "options": [
+          "Wednesday",
+          "guest",
+          "new"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003899",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000631",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأَرْبِعَاء",
+        "word": "w-000631",
+        "prompt": "meaning",
+        "extra": [
+          "ظَّ",
+          "رُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003900",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000632",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000632",
+        "options": [
+          "Thursday",
+          "bone",
+          "father"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003901",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000632",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْخَمِيس",
+        "word": "w-000632",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "عْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003902",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000633",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000633",
+        "options": [
+          "Friday",
+          "breakfast",
+          "monkey"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003903",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000633",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْجُمُعَة",
+        "word": "w-000633",
+        "prompt": "meaning",
+        "extra": [
+          "هَ",
+          "عُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003904",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000634",
+        "options": [
+          "week",
+          "water",
+          "box"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003905",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُسْبُوع",
+        "word": "w-000634",
+        "prompt": "meaning",
+        "extra": [
+          "صّ",
+          "يِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003906",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000635",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000635",
+        "options": [
+          "timetable",
+          "eight",
+          "Monday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003907",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000635",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَدْوَل",
+        "word": "w-000635",
+        "prompt": "meaning",
+        "extra": [
+          "ث",
+          "رَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003908",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000636",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000636",
+        "options": [
+          "class period",
+          "Sunday",
+          "he asked for"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003909",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000636",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِصَّة",
+        "word": "w-000636",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "غَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003910",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000637",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000637",
+        "options": [
+          "subject",
+          "bite",
+          "bird"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003911",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000637",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَادَّة",
+        "word": "w-000637",
+        "prompt": "meaning",
+        "extra": [
+          "سَ",
+          "هِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003912",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000638",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000638",
+        "options": [
+          "break",
+          "pillow",
+          "he went"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003913",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000638",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اسْتِرَاحَة",
+        "word": "w-000638",
+        "prompt": "meaning",
+        "extra": [
+          "ل",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003914",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000639",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000639",
+        "options": [
+          "holiday",
+          "desk",
+          "grapes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003915",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000639",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُطْلَة",
+        "word": "w-000639",
+        "prompt": "meaning",
+        "extra": [
+          "قَّ",
+          "جِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003916",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000640",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000640",
+        "options": [
+          "maths",
+          "umbrella",
+          "sofa"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003917",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000640",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيَاضِيَّات",
+        "word": "w-000640",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "مّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003918",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000641",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000641",
+        "options": [
+          "science",
+          "Lebanon",
+          "fire"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003919",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000641",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُلُوم",
+        "word": "w-000641",
+        "prompt": "meaning",
+        "extra": [
+          "ئِ",
+          "سّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003920",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000642",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000642",
+        "options": [
+          "history",
+          "broom",
+          "sweets"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003921",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000642",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَارِيخ",
+        "word": "w-000642",
+        "prompt": "meaning",
+        "extra": [
+          "يَّ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003922",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000643",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000643",
+        "options": [
+          "sport",
+          "camel",
+          "lamp"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003923",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000643",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيَاضَة",
+        "word": "w-000643",
+        "prompt": "meaning",
+        "extra": [
+          "ث",
+          "نَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003924",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000644",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000644",
+        "options": [
+          "drawing",
+          "you're welcome",
+          "early"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003925",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000644",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَسْم",
+        "word": "w-000644",
+        "prompt": "meaning",
+        "extra": [
+          "طّ",
+          "طَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003926",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000645",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000645",
+        "options": [
+          "reading",
+          "speech",
+          "pepper"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003927",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000645",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِرَاءَة",
+        "word": "w-000645",
+        "prompt": "meaning",
+        "extra": [
+          "لٰ",
+          "مً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003928",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000646",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000646",
+        "options": [
+          "writing",
+          "bakery",
+          "kilo"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003929",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000646",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كِتَابَة",
+        "word": "w-000646",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "خ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003930",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000647",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000647",
+        "options": [
+          "hard",
+          "mistake",
+          "berries"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003931",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000647",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَعْب",
+        "word": "w-000647",
+        "prompt": "meaning",
+        "extra": [
+          "ئْ",
+          "جِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003932",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000648",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000648",
+        "options": [
+          "fun",
+          "strong",
+          "elderly"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003933",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000648",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُمْتِع",
+        "word": "w-000648",
+        "prompt": "meaning",
+        "extra": [
+          "كِّ",
+          "هِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003934",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000661",
+        "options": [
+          "In the week there are seven days.",
+          "In the break I eat a sandwich.",
+          "On Tuesday we have the drawing lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003935",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000628",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000662",
+        "options": [
+          "Today is Sunday.",
+          "On Monday I have maths and science.",
+          "Friday is the last day of the school week."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003936",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000629",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000663",
+        "options": [
+          "On Monday I have maths and science.",
+          "Saturday and Sunday are the weekend.",
+          "In the break I eat a sandwich."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003937",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000630",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000664",
+        "options": [
+          "On Tuesday we have the drawing lesson.",
+          "Today is Sunday.",
+          "I have only one lesson after lunch."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003938",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000631",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000665",
+        "options": [
+          "On Wednesday I have sport after the break.",
+          "In the break I eat a sandwich.",
+          "On Tuesday we have the drawing lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003939",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000632",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000666",
+        "options": [
+          "On Thursday we have history.",
+          "The reading lesson is before the writing lesson.",
+          "Today is Sunday."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003940",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000633",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000667",
+        "options": [
+          "Friday is the last day of the school week.",
+          "Maths is hard and fun.",
+          "What is your favourite subject? My favourite subject is science."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003941",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000628",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000668",
+        "options": [
+          "Saturday and Sunday are the weekend.",
+          "Today is Sunday.",
+          "Maths is hard and fun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003942",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000661"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003943",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000629",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000663"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003944",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000630",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000664"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003945",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000631",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000665"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003946",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000636",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000673",
+        "gap": 1,
+        "options": [
+          "حِصَّةٌ",
+          "الْعُلُومُ",
+          "لٰكِنْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003947",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000644",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000674",
+        "gap": 1,
+        "options": [
+          "الرَّسْمَ",
+          "مَا",
+          "وَالْأَحَدُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003948",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000642",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000675",
+        "gap": 2,
+        "options": [
+          "التَّارِيخَ",
+          "سَامِي",
+          "يَوْمٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003949",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000638",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000676",
+        "gap": 1,
+        "options": [
+          "الِاسْتِرَاحَةِ",
+          "أَيَّامِ",
+          "وَاجِبٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003950",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000635",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000677",
+        "options": [
+          "I am Sami, and this is my timetable.",
+          "On Wednesday I have writing and history. History is hard!",
+          "On Friday I have sport. I play ball with Adam in the yard."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003951",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000629",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000678",
+        "options": [
+          "On Monday I have maths, then reading.",
+          "I am Sami, and this is my timetable.",
+          "On Friday I have sport. I play ball with Adam in the yard."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003952",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000630",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000679",
+        "options": [
+          "On Tuesday I have science. Science is my favourite subject.",
+          "On Thursday I have drawing after the break. I always draw my grandfather's house.",
+          "I am Sami, and this is my timetable."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003953",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000631",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000680",
+        "options": [
+          "On Wednesday I have writing and history. History is hard!",
+          "I like all the days of the week, but I like the weekend a lot!",
+          "On Thursday I have drawing after the break. I always draw my grandfather's house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003954",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000677",
+          "s-000678",
+          "s-000679",
+          "s-000680",
+          "s-000681",
+          "s-000682",
+          "s-000683",
+          "s-000684"
+        ],
+        "question": "What is Sami's favourite subject?",
+        "options": [
+          "Science",
+          "History",
+          "Maths"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003955",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000677",
+          "s-000678",
+          "s-000679",
+          "s-000680",
+          "s-000681",
+          "s-000682",
+          "s-000683",
+          "s-000684"
+        ],
+        "question": "When does Sami have drawing?",
+        "options": [
+          "On Thursday, after the break",
+          "On Monday",
+          "On Friday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003956",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000677",
+          "s-000678",
+          "s-000679",
+          "s-000680",
+          "s-000681",
+          "s-000682",
+          "s-000683",
+          "s-000684"
+        ],
+        "question": "Which days are the weekend?",
+        "options": [
+          "Saturday and Sunday",
+          "Friday and Saturday",
+          "Thursday and Friday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003957",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000677",
+          "s-000678",
+          "s-000679",
+          "s-000680",
+          "s-000681",
+          "s-000682",
+          "s-000683",
+          "s-000684"
+        ],
+        "question": "Which subject does Sami find hard?",
+        "options": [
+          "History",
+          "Reading",
+          "Sport"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003958",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000634",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000677",
+          "s-000678",
+          "s-000679",
+          "s-000680",
+          "s-000681",
+          "s-000682",
+          "s-000683",
+          "s-000684"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003959",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000498",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000498",
+        "options": [
+          "surprise",
+          "he moved (house)",
+          "he went in"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003960",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000499",
+        "options": [
+          "suddenly",
+          "smell",
+          "towel"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003961",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000457",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000457",
+        "options": [
+          "broom",
+          "lemons",
+          "upper"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003962",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000624",
+        "options": [
+          "he explained",
+          "glasses",
+          "he cleaned"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003963",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000516",
+        "options": [
+          "On Saturday I eat breakfast with the family.",
+          "The teacher is writing on the board.",
+          "Layla washed the tomatoes, and the father cut the onions and the garlic."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003964",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000173",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000462",
+        "options": [
+          "Sami asked: who is there?",
+          "The grandmother said: that is cheese, and that is butter.",
+          "In the fridge there are cheese and milk."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003965",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000435",
+        "options": [
+          "This is a plate and this is a spoon.",
+          "The teacher said: good morning! I am the class teacher.",
+          "Layla washed the tomatoes, and the father cut the onions and the garlic."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003966",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000566",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دِينَار",
+        "word": "w-000566",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "مَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003967",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000461",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطَّانِيَّة",
+        "word": "w-000461",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "رّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003968",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000415",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جِدَار",
+        "word": "w-000415",
+        "prompt": "meaning",
+        "extra": [
+          "مَّ",
+          "نَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

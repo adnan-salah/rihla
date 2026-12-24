@@ -1,0 +1,3162 @@
+{
+  "id": "u084",
+  "section": 4,
+  "title": "From dawn to night",
+  "goal": "Name the times of the day and the five daily prayers.",
+  "guide": "The five daily prayers are named after their times of day: الْفَجْرُ (dawn), الظُّهْرُ (noon), الْعَصْرُ (afternoon), الْمَغْرِبُ (sunset) and الْعِشَاءُ (late evening).\n\nYou know قَبْلَ, \"before\", and بَعْدَ, \"after\". They put the times in order: الْعَصْرُ بَعْدَ الظُّهْرِ وَقَبْلَ الْمَغْرِبِ.\n\nRead the vowel marks closely in this unit. عِشَاءٌ with a kasra is the late evening. عَشَاءٌ with a fatha is dinner. ظُهْرٌ with a damma is noon. ظَهْرٌ with a fatha is a back. And الْمَغْرِبُ is both sunset and the country Morocco, the land where the sun sets.\n\nيُصَلِّي is \"he prays\". نُصَلِّي is \"we pray\".",
+  "lamp": "الْفَجْرُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000732",
+      "w-000733",
+      "w-000734",
+      "w-000735",
+      "w-000736",
+      "w-000737",
+      "w-000738",
+      "w-000739",
+      "w-000740",
+      "w-000741",
+      "w-000742",
+      "w-000743",
+      "w-000744",
+      "w-000745",
+      "w-000746",
+      "w-000747",
+      "w-000748",
+      "w-000749",
+      "w-000750",
+      "w-000751"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000816",
+      "ar": "الْفَجْرُ قَبْلَ شُرُوقِ الشَّمْسِ.",
+      "plain": "الفجر قبل شروق الشمس.",
+      "en": [
+        "Dawn is before sunrise."
+      ],
+      "words": [
+        "w-000732",
+        "w-000217",
+        "w-000741",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000817",
+      "ar": "الظُّهْرُ فِي مُنْتَصَفِ النَّهَارِ.",
+      "plain": "الظهر في منتصف النهار.",
+      "en": [
+        "Noon is in the middle of the day."
+      ],
+      "words": [
+        "w-000733",
+        "w-000110",
+        "w-000743",
+        "w-000740"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000818",
+      "ar": "الْعَصْرُ بَعْدَ الظُّهْرِ وَقَبْلَ الْمَغْرِبِ.",
+      "plain": "العصر بعد الظهر وقبل المغرب.",
+      "en": [
+        "The afternoon is after noon and before sunset."
+      ],
+      "words": [
+        "w-000734",
+        "w-000216",
+        "w-000733",
+        "w-000217",
+        "w-000388"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000819",
+      "ar": "الْمَغْرِبُ بَعْدَ غُرُوبِ الشَّمْسِ.",
+      "plain": "المغرب بعد غروب الشمس.",
+      "en": [
+        "The sunset prayer is after the sun sets."
+      ],
+      "words": [
+        "w-000388",
+        "w-000216",
+        "w-000742",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000820",
+      "ar": "الْعِشَاءُ فِي اللَّيْلِ، بَعْدَ الْعَشَاءِ.",
+      "plain": "العشاء في الليل، بعد العشاء.",
+      "en": [
+        "The night prayer is at night, after dinner."
+      ],
+      "words": [
+        "w-000735",
+        "w-000110",
+        "w-000127",
+        "w-000216",
+        "w-000524"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000821",
+      "ar": "فِي الْيَوْمِ خَمْسُ صَلَوَاتٍ.",
+      "plain": "في اليوم خمس صلوات.",
+      "en": [
+        "In the day there are five prayers."
+      ],
+      "words": [
+        "w-000110",
+        "w-000040",
+        "w-000292",
+        "w-000736"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000822",
+      "ar": "الْمُسْلِمُ يُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ.",
+      "plain": "المسلم يصلي خمس صلوات في اليوم.",
+      "en": [
+        "A Muslim prays five prayers a day."
+      ],
+      "words": [
+        "w-000739",
+        "w-000747",
+        "w-000292",
+        "w-000736",
+        "w-000110",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000823",
+      "ar": "سَمِعَ الْجَدُّ الْأَذَانَ وَذَهَبَ إِلَى الْمَسْجِدِ.",
+      "plain": "سمع الجد الأذان وذهب إلى المسجد.",
+      "en": [
+        "The grandfather heard the call to prayer and went to the mosque."
+      ],
+      "words": [
+        "w-000749",
+        "w-000132",
+        "w-000737",
+        "w-000064",
+        "w-000161",
+        "w-000093"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000824",
+      "ar": "تَوَضَّأَ سَامِي قَبْلَ الصَّلَاةِ.",
+      "plain": "توضأ سامي قبل الصلاة.",
+      "en": [
+        "Sami washed before the prayer."
+      ],
+      "words": [
+        "w-000748",
+        "w-000112",
+        "w-000217",
+        "w-000736"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000825",
+      "ar": "الْوُضُوءُ قَبْلَ الصَّلَاةِ.",
+      "plain": "الوضوء قبل الصلاة.",
+      "en": [
+        "Washing comes before the prayer."
+      ],
+      "words": [
+        "w-000738",
+        "w-000217",
+        "w-000736"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000826",
+      "ar": "صَلَّى الْوَالِدُ الْفَجْرَ فِي الْمَسْجِدِ.",
+      "plain": "صلى الوالد الفجر في المسجد.",
+      "en": [
+        "The father prayed the dawn prayer in the mosque."
+      ],
+      "words": [
+        "w-000747",
+        "w-000233",
+        "w-000732",
+        "w-000110",
+        "w-000093"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000827",
+      "ar": "صَلَّتِ الْأُمُّ الْعَصْرَ فِي الْبَيْتِ.",
+      "plain": "صلت الأم العصر في البيت.",
+      "en": [
+        "The mother prayed the afternoon prayer at home."
+      ],
+      "words": [
+        "w-000747",
+        "w-000131",
+        "w-000734",
+        "w-000110",
+        "w-000125"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000828",
+      "ar": "نُصَلِّي الْمَغْرِبَ مَعًا ثُمَّ نَأْكُلُ الْعَشَاءَ.",
+      "plain": "نصلي المغرب معا ثم نأكل العشاء.",
+      "en": [
+        "We pray the sunset prayer together, then we eat dinner."
+      ],
+      "words": [
+        "w-000747",
+        "w-000388",
+        "w-000357",
+        "w-000189",
+        "w-000044",
+        "w-000524"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000829",
+      "ar": "أَشْرَقَتِ الشَّمْسُ وَبَدَأَ النَّهَارُ.",
+      "plain": "أشرقت الشمس وبدأ النهار.",
+      "en": [
+        "The sun rose and the day began."
+      ],
+      "words": [
+        "w-000750",
+        "w-000041",
+        "w-000606",
+        "w-000740"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000830",
+      "ar": "غَرَبَتِ الشَّمْسُ وَجَاءَ اللَّيْلُ.",
+      "plain": "غربت الشمس وجاء الليل.",
+      "en": [
+        "The sun set and the night came."
+      ],
+      "words": [
+        "w-000751",
+        "w-000041",
+        "w-000404",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000831",
+      "ar": "فِي اللَّيْلِ السَّمَاءُ مُظْلِمَةٌ وَالنُّجُومُ جَمِيلَةٌ.",
+      "plain": "في الليل السماء مظلمة والنجوم جميلة.",
+      "en": [
+        "At night the sky is dark and the stars are beautiful."
+      ],
+      "words": [
+        "w-000110",
+        "w-000127",
+        "w-000171",
+        "w-000746",
+        "w-000744",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000832",
+      "ar": "هٰذَا نَجْمٌ صَغِيرٌ فِي الظَّلَامِ.",
+      "plain": "هذا نجم صغير في الظلام.",
+      "en": [
+        "This is a small star in the darkness."
+      ],
+      "words": [
+        "w-000197",
+        "w-000744",
+        "w-000108",
+        "w-000110",
+        "w-000745"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000833",
+      "ar": "نَامَ الطِّفْلُ قَبْلَ مُنْتَصَفِ اللَّيْلِ.",
+      "plain": "نام الطفل قبل منتصف الليل.",
+      "en": [
+        "The child went to sleep before midnight."
+      ],
+      "words": [
+        "w-000103",
+        "w-000070",
+        "w-000217",
+        "w-000743",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000834",
+      "ar": "قَبْلَ شُرُوقِ الشَّمْسِ يَسْمَعُ الْجَدُّ أَذَانَ الْفَجْرِ.",
+      "plain": "قبل شروق الشمس يسمع الجد أذان الفجر.",
+      "en": [
+        "Before sunrise the grandfather hears the dawn call to prayer."
+      ],
+      "words": [
+        "w-000217",
+        "w-000741",
+        "w-000041",
+        "w-000749",
+        "w-000132",
+        "w-000737",
+        "w-000732"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000835",
+      "ar": "يَتَوَضَّأُ الْجَدُّ وَيُصَلِّي، ثُمَّ يَشْرَبُ الْقَهْوَةَ.",
+      "plain": "يتوضأ الجد ويصلي، ثم يشرب القهوة.",
+      "en": [
+        "The grandfather washes and prays, then he drinks coffee."
+      ],
+      "words": [
+        "w-000748",
+        "w-000132",
+        "w-000747",
+        "w-000189",
+        "w-000042",
+        "w-000526"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000836",
+      "ar": "فِي الصَّبَاحِ يَذْهَبُ سَامِي وَلَيْلَى إِلَى الْمَدْرَسَةِ.",
+      "plain": "في الصباح يذهب سامي وليلى إلى المدرسة.",
+      "en": [
+        "In the morning Sami and Layla go to school."
+      ],
+      "words": [
+        "w-000110",
+        "w-000209",
+        "w-000064",
+        "w-000112",
+        "w-000160",
+        "w-000161",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000837",
+      "ar": "وَقْتُ الظُّهْرِ فِي مُنْتَصَفِ النَّهَارِ. يُصَلِّي الْوَالِدُ الظُّهْرَ فِي الْعَمَلِ.",
+      "plain": "وقت الظهر في منتصف النهار. يصلي الوالد الظهر في العمل.",
+      "en": [
+        "The time of the noon prayer is in the middle of the day. The father prays the noon prayer at work."
+      ],
+      "words": [
+        "w-000660",
+        "w-000733",
+        "w-000110",
+        "w-000743",
+        "w-000740",
+        "w-000747",
+        "w-000233",
+        "w-000035"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000838",
+      "ar": "بَعْدَ الْمَدْرَسَةِ يُصَلِّي سَامِي الْعَصْرَ مَعَ الْجَدِّ، ثُمَّ يَلْعَبُ فِي الْحَدِيقَةِ.",
+      "plain": "بعد المدرسة يصلي سامي العصر مع الجد، ثم يلعب في الحديقة.",
+      "en": [
+        "After school Sami prays the afternoon prayer with the grandfather, then he plays in the garden."
+      ],
+      "words": [
+        "w-000216",
+        "w-000148",
+        "w-000747",
+        "w-000112",
+        "w-000734",
+        "w-000036",
+        "w-000132",
+        "w-000189",
+        "w-000038",
+        "w-000110",
+        "w-000153"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000839",
+      "ar": "بَعْدَ غُرُوبِ الشَّمْسِ تُصَلِّي الْعَائِلَةُ الْمَغْرِبَ مَعًا.",
+      "plain": "بعد غروب الشمس تصلي العائلة المغرب معا.",
+      "en": [
+        "After the sun sets the family prays the sunset prayer together."
+      ],
+      "words": [
+        "w-000216",
+        "w-000742",
+        "w-000041",
+        "w-000747",
+        "w-000232",
+        "w-000388",
+        "w-000357"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000840",
+      "ar": "ثُمَّ تَأْكُلُ الْعَائِلَةُ الْعَشَاءَ حَوْلَ الْمَائِدَةِ.",
+      "plain": "ثم تأكل العائلة العشاء حول المائدة.",
+      "en": [
+        "Then the family eats dinner around the table."
+      ],
+      "words": [
+        "w-000189",
+        "w-000044",
+        "w-000232",
+        "w-000524",
+        "w-000220",
+        "w-000540"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000841",
+      "ar": "بَعْدَ صَلَاةِ الْعِشَاءِ السَّمَاءُ مُظْلِمَةٌ وَالنُّجُومُ كَثِيرَةٌ.",
+      "plain": "بعد صلاة العشاء السماء مظلمة والنجوم كثيرة.",
+      "en": [
+        "After the night prayer the sky is dark and the stars are many."
+      ],
+      "words": [
+        "w-000216",
+        "w-000736",
+        "w-000735",
+        "w-000171",
+        "w-000746",
+        "w-000744",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000842",
+      "ar": "تَقُولُ الْأُمُّ: الْآنَ وَقْتُ النَّوْمِ!",
+      "plain": "تقول الأم: الآن وقت النوم!",
+      "en": [
+        "The mother says: now it is time for sleep!"
+      ],
+      "words": [
+        "w-000115",
+        "w-000131",
+        "w-000183",
+        "w-000660",
+        "w-000412"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000843",
+      "ar": "هٰذَا يَوْمُنَا، مِنَ الْفَجْرِ إِلَى اللَّيْلِ.",
+      "plain": "هذا يومنا، من الفجر إلى الليل.",
+      "en": [
+        "This is our day, from dawn to night."
+      ],
+      "words": [
+        "w-000197",
+        "w-000040",
+        "w-000018",
+        "w-000732",
+        "w-000161",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u084.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004314",
+        "x-0004315",
+        "x-0004316",
+        "x-0004317",
+        "x-0004318",
+        "x-0004319",
+        "x-0004320",
+        "x-0004321",
+        "x-0004322",
+        "x-0004323"
+      ]
+    },
+    {
+      "id": "u084.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004324",
+        "x-0004325",
+        "x-0004326",
+        "x-0004327",
+        "x-0004328",
+        "x-0004329",
+        "x-0004330",
+        "x-0004331",
+        "x-0004332",
+        "x-0004333"
+      ]
+    },
+    {
+      "id": "u084.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004334",
+        "x-0004335",
+        "x-0004336",
+        "x-0004337",
+        "x-0004338",
+        "x-0004339",
+        "x-0004340",
+        "x-0004341",
+        "x-0004342",
+        "x-0004343"
+      ]
+    },
+    {
+      "id": "u084.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004344",
+        "x-0004345",
+        "x-0004346",
+        "x-0004347",
+        "x-0004348",
+        "x-0004349",
+        "x-0004350",
+        "x-0004351",
+        "x-0004352",
+        "x-0004353"
+      ]
+    },
+    {
+      "id": "u084.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004354",
+        "x-0004355",
+        "x-0004356",
+        "x-0004357",
+        "x-0004358",
+        "x-0004359",
+        "x-0004360",
+        "x-0004361"
+      ]
+    },
+    {
+      "id": "u084.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004362",
+        "x-0004363",
+        "x-0004364",
+        "x-0004365",
+        "x-0004366",
+        "x-0004367",
+        "x-0004368",
+        "x-0004369"
+      ]
+    },
+    {
+      "id": "u084.7",
+      "title": "Story: Our day from dawn to night",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004370",
+        "x-0004371",
+        "x-0004372",
+        "x-0004373",
+        "x-0004374",
+        "x-0004375",
+        "x-0004376",
+        "x-0004377"
+      ]
+    },
+    {
+      "id": "u084.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004378",
+        "x-0004379",
+        "x-0004380",
+        "x-0004381",
+        "x-0004382",
+        "x-0004383",
+        "x-0004384",
+        "x-0004385",
+        "x-0004386",
+        "x-0004387"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004314",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000732",
+        "options": [
+          "dawn (and the dawn prayer)",
+          "he sat",
+          "May"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004315",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَجْر",
+        "word": "w-000732",
+        "prompt": "meaning",
+        "extra": [
+          "ضِ",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004316",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000733",
+        "options": [
+          "noon (and the noon prayer)",
+          "place",
+          "he tasted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004317",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ظُهْر",
+        "word": "w-000733",
+        "prompt": "meaning",
+        "extra": [
+          "يَّ",
+          "شِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004318",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000734",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000734",
+        "options": [
+          "afternoon (and the afternoon prayer)",
+          "small",
+          "board"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004319",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000734",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَصْر",
+        "word": "w-000734",
+        "prompt": "meaning",
+        "extra": [
+          "نَّ",
+          "ح"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004320",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000735",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000735",
+        "options": [
+          "late evening (and the night prayer)",
+          "ten",
+          "word"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004321",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000735",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عِشَاء",
+        "word": "w-000735",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004322",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000736",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000736",
+        "options": [
+          "prayer",
+          "heart",
+          "clean"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004323",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000736",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَلَاة",
+        "word": "w-000736",
+        "prompt": "meaning",
+        "extra": [
+          "مَ",
+          "عً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004324",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000737",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000737",
+        "options": [
+          "call to prayer",
+          "garage",
+          "Adam (a boy's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004325",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000737",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَذَان",
+        "word": "w-000737",
+        "prompt": "meaning",
+        "extra": [
+          "سّ",
+          "تِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004326",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000738",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000738",
+        "options": [
+          "washing before prayer",
+          "a hundred",
+          "holiday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004327",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000738",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وُضُوء",
+        "word": "w-000738",
+        "prompt": "meaning",
+        "extra": [
+          "ضً",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004328",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000739",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000739",
+        "options": [
+          "Muslim",
+          "ten",
+          "fifth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004329",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000739",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُسْلِم",
+        "word": "w-000739",
+        "prompt": "meaning",
+        "extra": [
+          "لّ",
+          "د"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004330",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000740",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000740",
+        "options": [
+          "daytime",
+          "bathroom",
+          "this (for a she-word)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004331",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000740",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَهَار",
+        "word": "w-000740",
+        "prompt": "meaning",
+        "extra": [
+          "وَّ",
+          "رً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004332",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000741",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000741",
+        "options": [
+          "sunrise",
+          "example",
+          "he lived (somewhere)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004333",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000741",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شُرُوق",
+        "word": "w-000741",
+        "prompt": "meaning",
+        "extra": [
+          "بُ",
+          "دِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004334",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000742",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000742",
+        "options": [
+          "sunset",
+          "baby",
+          "he waited"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004335",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000742",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غُرُوب",
+        "word": "w-000742",
+        "prompt": "meaning",
+        "extra": [
+          "ضً",
+          "زّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004336",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000743",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000743",
+        "options": [
+          "middle (of a time)",
+          "May",
+          "sky"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004337",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000743",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُنْتَصَف",
+        "word": "w-000743",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "زِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004338",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000744",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000744",
+        "options": [
+          "star",
+          "family",
+          "ripe"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004339",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000744",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَجْم",
+        "word": "w-000744",
+        "prompt": "meaning",
+        "extra": [
+          "ظَّ",
+          "قِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004340",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000745",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000745",
+        "options": [
+          "darkness",
+          "roses",
+          "about"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004341",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000745",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ظَلَام",
+        "word": "w-000745",
+        "prompt": "meaning",
+        "extra": [
+          "بُّ",
+          "بً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004342",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000746",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000746",
+        "options": [
+          "dark",
+          "country",
+          "roof"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004343",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000746",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُظْلِم",
+        "word": "w-000746",
+        "prompt": "meaning",
+        "extra": [
+          "صَ",
+          "حَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004344",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000747",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000747",
+        "options": [
+          "he prayed",
+          "quiet",
+          "he got sick"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004345",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000747",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَلَّى",
+        "word": "w-000747",
+        "prompt": "meaning",
+        "extra": [
+          "ة",
+          "وِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004346",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000748",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000748",
+        "options": [
+          "he washed for prayer",
+          "with",
+          "he woke up"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004347",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000748",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَوَضَّأَ",
+        "word": "w-000748",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "صَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004348",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000749",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000749",
+        "options": [
+          "he heard",
+          "he tidied",
+          "year"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004349",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000749",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَمِعَ",
+        "word": "w-000749",
+        "prompt": "meaning",
+        "extra": [
+          "رَ",
+          "ضً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004350",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000750",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000750",
+        "options": [
+          "it rose (the sun)",
+          "early",
+          "screen"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004351",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000750",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَشْرَقَ",
+        "word": "w-000750",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "ئ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004352",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000751",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000751",
+        "options": [
+          "it set (the sun)",
+          "phone",
+          "upper"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004353",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000751",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَرَبَ",
+        "word": "w-000751",
+        "prompt": "meaning",
+        "extra": [
+          "سَّ",
+          "ءَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004354",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000816",
+        "options": [
+          "Dawn is before sunrise.",
+          "The mother prayed the afternoon prayer at home.",
+          "In the day there are five prayers."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004355",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000817",
+        "options": [
+          "Noon is in the middle of the day.",
+          "The grandfather heard the call to prayer and went to the mosque.",
+          "Dawn is before sunrise."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004356",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000734",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000818",
+        "options": [
+          "The afternoon is after noon and before sunset.",
+          "Sami washed before the prayer.",
+          "We pray the sunset prayer together, then we eat dinner."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004357",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000742",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000819",
+        "options": [
+          "The sunset prayer is after the sun sets.",
+          "At night the sky is dark and the stars are beautiful.",
+          "The sun rose and the day began."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004358",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000735",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000820",
+        "options": [
+          "The night prayer is at night, after dinner.",
+          "The father prayed the dawn prayer in the mosque.",
+          "The mother prayed the afternoon prayer at home."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004359",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000736",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000821",
+        "options": [
+          "In the day there are five prayers.",
+          "This is a small star in the darkness.",
+          "The sun set and the night came."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004360",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000739",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000822",
+        "options": [
+          "A Muslim prays five prayers a day.",
+          "The child went to sleep before midnight.",
+          "The sunset prayer is after the sun sets."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004361",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000749",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000823",
+        "options": [
+          "The grandfather heard the call to prayer and went to the mosque.",
+          "Sami washed before the prayer.",
+          "The father prayed the dawn prayer in the mosque."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004362",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000816"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004363",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000817"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004364",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000734",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000818"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004365",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000742",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000819"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004366",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000751",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000830",
+        "gap": 0,
+        "options": [
+          "غَرَبَتِ",
+          "الْعَمَلِ",
+          "صَلَّتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004367",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000746",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000831",
+        "gap": 3,
+        "options": [
+          "مُظْلِمَةٌ",
+          "الظَّلَامِ",
+          "الْقَهْوَةَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004368",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000744",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000832",
+        "gap": 1,
+        "options": [
+          "نَجْمٌ",
+          "الْآنَ",
+          "يَلْعَبُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004369",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000743",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000833",
+        "gap": 3,
+        "options": [
+          "مُنْتَصَفِ",
+          "الْأُمُّ",
+          "الظُّهْرِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004370",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000741",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000834",
+        "options": [
+          "Before sunrise the grandfather hears the dawn call to prayer.",
+          "In the morning Sami and Layla go to school.",
+          "The grandfather washes and prays, then he drinks coffee."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004371",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000748",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000835",
+        "options": [
+          "The grandfather washes and prays, then he drinks coffee.",
+          "This is our day, from dawn to night.",
+          "After school Sami prays the afternoon prayer with the grandfather, then he plays in the garden."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004372",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000836",
+        "options": [
+          "In the morning Sami and Layla go to school.",
+          "The mother says: now it is time for sleep!",
+          "The time of the noon prayer is in the middle of the day. The father prays the noon prayer at work."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004373",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000837",
+        "options": [
+          "The time of the noon prayer is in the middle of the day. The father prays the noon prayer at work.",
+          "After school Sami prays the afternoon prayer with the grandfather, then he plays in the garden.",
+          "Before sunrise the grandfather hears the dawn call to prayer."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004374",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000834",
+          "s-000835",
+          "s-000836",
+          "s-000837",
+          "s-000838",
+          "s-000839",
+          "s-000840",
+          "s-000841",
+          "s-000842",
+          "s-000843"
+        ],
+        "question": "What does the grandfather hear before sunrise?",
+        "options": [
+          "The dawn call to prayer",
+          "The alarm clock",
+          "The school bell"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004375",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000834",
+          "s-000835",
+          "s-000836",
+          "s-000837",
+          "s-000838",
+          "s-000839",
+          "s-000840",
+          "s-000841",
+          "s-000842",
+          "s-000843"
+        ],
+        "question": "Who prays the afternoon prayer with Sami?",
+        "options": [
+          "The grandfather",
+          "The father",
+          "The mother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004376",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000834",
+          "s-000835",
+          "s-000836",
+          "s-000837",
+          "s-000838",
+          "s-000839",
+          "s-000840",
+          "s-000841",
+          "s-000842",
+          "s-000843"
+        ],
+        "question": "What does the family do after the sunset prayer?",
+        "options": [
+          "They eat dinner",
+          "They go to school",
+          "They go to sleep"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004377",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000834",
+          "s-000835",
+          "s-000836",
+          "s-000837",
+          "s-000838",
+          "s-000839",
+          "s-000840",
+          "s-000841",
+          "s-000842",
+          "s-000843"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004378",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000707",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000707",
+        "options": [
+          "he waited",
+          "what (before a doing word)",
+          "mouth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004379",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000728",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000728",
+        "options": [
+          "Eid",
+          "cheap",
+          "yellow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004380",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000673",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000673",
+        "options": [
+          "forty",
+          "Thursday",
+          "glasses"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004381",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000542",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000542",
+        "options": [
+          "he poured",
+          "vegetables",
+          "match"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004382",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000530",
+        "options": [
+          "I do not like coffee because it is bitter.",
+          "What do you want? I want a cup of cold water.",
+          "The father said: yes, but only a little."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004383",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000081",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000659",
+        "options": [
+          "Adam laughs and opens the notebook.",
+          "In the kitchen are twenty plates and thirty spoons.",
+          "Dinner is the last meal of the day."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004384",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000225",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000761",
+        "options": [
+          "It is exactly three o'clock.",
+          "Usually I eat a sandwich at school.",
+          "The teacher said: good morning! I am the class teacher."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004385",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000649",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَنْتُمْ",
+        "word": "w-000649",
+        "prompt": "meaning",
+        "extra": [
+          "عِ",
+          "فَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004386",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000726",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَقْوِيم",
+        "word": "w-000726",
+        "prompt": "meaning",
+        "extra": [
+          "وْ",
+          "زِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004387",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000695",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَادِس",
+        "word": "w-000695",
+        "prompt": "meaning",
+        "extra": [
+          "خِّ",
+          "بً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

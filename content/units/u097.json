@@ -1,0 +1,3381 @@
+{
+  "id": "u097",
+  "section": 4,
+  "title": "The weather",
+  "goal": "Talk about the weather and the four seasons.",
+  "guide": "To talk about the weather, say الطَّقْسُ and then a describing word: الطَّقْسُ حَارٌّ, \"the weather is hot\"; الطَّقْسُ بَارِدٌ, \"it is cold\". Arabic has no word for \"it\" here.\n\nحَارٌّ means \"hot\" for weather as well as \"spicy\" for food. For hot food and drink, the word is سَاخِنٌ.\n\nThe seasons take ال: الرَّبِيعُ (spring), الصَّيْفُ (summer), الْخَرِيفُ (autumn), الشِّتَاءُ (winter). \"In winter\" is فِي الشِّتَاءِ.\n\nرِيحٌ, wind, is a she-word without ة: الرِّيحُ قَوِيَّةٌ. So is شَمْسٌ, the sun.\n\nوَرَقُ الشَّجَرِ is \"the leaves of the trees\". وَرَقٌ is the same word as paper.",
+  "lamp": "شِتَاءٌ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000931",
+      "w-000932",
+      "w-000933",
+      "w-000934",
+      "w-000935",
+      "w-000936",
+      "w-000937",
+      "w-000938",
+      "w-000939",
+      "w-000940",
+      "w-000941",
+      "w-000942",
+      "w-000943",
+      "w-000944",
+      "w-000945",
+      "w-000946",
+      "w-000947",
+      "w-000948",
+      "w-000949",
+      "w-000950",
+      "w-000951"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001152",
+      "ar": "كَيْفَ الطَّقْسُ الْيَوْمَ؟ الطَّقْسُ حَارٌّ.",
+      "plain": "كيف الطقس اليوم؟ الطقس حار.",
+      "en": [
+        "How is the weather today? The weather is hot."
+      ],
+      "words": [
+        "w-000211",
+        "w-000931",
+        "w-000040",
+        "w-000548"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001153",
+      "ar": "الطَّقْسُ بَارِدٌ فِي الشِّتَاءِ.",
+      "plain": "الطقس بارد في الشتاء.",
+      "en": [
+        "The weather is cold in winter."
+      ],
+      "words": [
+        "w-000931",
+        "w-000105",
+        "w-000110",
+        "w-000939"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001154",
+      "ar": "الْيَوْمُ مُشْمِسٌ وَالسَّمَاءُ زَرْقَاءُ.",
+      "plain": "اليوم مشمس والسماء زرقاء.",
+      "en": [
+        "Today is sunny and the sky is blue."
+      ],
+      "words": [
+        "w-000040",
+        "w-000934",
+        "w-000171",
+        "w-000253"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001155",
+      "ar": "السَّمَاءُ غَائِمَةٌ. أَيْنَ الْمِظَلَّةُ؟",
+      "plain": "السماء غائمة. أين المظلة؟",
+      "en": [
+        "The sky is cloudy. Where is the umbrella?"
+      ],
+      "words": [
+        "w-000171",
+        "w-000935",
+        "w-000261",
+        "w-000371"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001156",
+      "ar": "فِي السَّمَاءِ سَحَابَةٌ بَيْضَاءُ.",
+      "plain": "في السماء سحابة بيضاء.",
+      "en": [
+        "In the sky is a white cloud."
+      ],
+      "words": [
+        "w-000110",
+        "w-000171",
+        "w-000933",
+        "w-000084"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001157",
+      "ar": "الرِّيحُ قَوِيَّةٌ الْيَوْمَ.",
+      "plain": "الريح قوية اليوم.",
+      "en": [
+        "The wind is strong today."
+      ],
+      "words": [
+        "w-000932",
+        "w-000242",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001158",
+      "ar": "تَهُبُّ الرِّيحُ مِنَ الشَّمَالِ.",
+      "plain": "تهب الريح من الشمال.",
+      "en": [
+        "The wind blows from the north."
+      ],
+      "words": [
+        "w-000949",
+        "w-000932",
+        "w-000018",
+        "w-000870"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001159",
+      "ar": "فِي السَّنَةِ أَرْبَعَةُ فُصُولٍ.",
+      "plain": "في السنة أربعة فصول.",
+      "en": [
+        "In the year are four seasons."
+      ],
+      "words": [
+        "w-000110",
+        "w-000683",
+        "w-000291",
+        "w-000936"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001160",
+      "ar": "الرَّبِيعُ فَصْلٌ جَمِيلٌ. الطَّقْسُ مُعْتَدِلٌ وَالزَّهْرُ كَثِيرٌ.",
+      "plain": "الربيع فصل جميل. الطقس معتدل والزهر كثير.",
+      "en": [
+        "Spring is a lovely season. The weather is mild and there is a lot of blossom."
+      ],
+      "words": [
+        "w-000937",
+        "w-000936",
+        "w-000111",
+        "w-000931",
+        "w-000945",
+        "w-000096",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001161",
+      "ar": "فِي الصَّيْفِ نَسْبَحُ فِي الْبَحْرِ.",
+      "plain": "في الصيف نسبح في البحر.",
+      "en": [
+        "In summer we swim in the sea."
+      ],
+      "words": [
+        "w-000110",
+        "w-000130",
+        "w-000951",
+        "w-000048"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001162",
+      "ar": "فِي الْخَرِيفِ يَسْقُطُ وَرَقُ الشَّجَرِ.",
+      "plain": "في الخريف يسقط ورق الشجر.",
+      "en": [
+        "In autumn the leaves of the trees fall."
+      ],
+      "words": [
+        "w-000110",
+        "w-000938",
+        "w-000452",
+        "w-000099",
+        "w-000043"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001163",
+      "ar": "فِي الشِّتَاءِ يَنْزِلُ الْمَطَرُ وَالثَّلْجُ.",
+      "plain": "في الشتاء ينزل المطر والثلج.",
+      "en": [
+        "In winter the rain and the snow come down."
+      ],
+      "words": [
+        "w-000110",
+        "w-000939",
+        "w-000195",
+        "w-000071",
+        "w-000073"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001164",
+      "ar": "دَرَجَةُ الْحَرَارَةِ الْيَوْمَ ثَلَاثُونَ.",
+      "plain": "درجة الحرارة اليوم ثلاثون.",
+      "en": [
+        "The temperature today is thirty degrees."
+      ],
+      "words": [
+        "w-000940",
+        "w-000796",
+        "w-000040",
+        "w-000672"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001165",
+      "ar": "بَعْدَ الْبَرْقِ نَسْمَعُ الرَّعْدَ.",
+      "plain": "بعد البرق نسمع الرعد.",
+      "en": [
+        "After the lightning we hear the thunder."
+      ],
+      "words": [
+        "w-000216",
+        "w-000941",
+        "w-000749",
+        "w-000942"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001166",
+      "ar": "الضَّبَابُ كَثِيرٌ فِي الصَّبَاحِ.",
+      "plain": "الضباب كثير في الصباح.",
+      "en": [
+        "There is a lot of fog in the morning."
+      ],
+      "words": [
+        "w-000943",
+        "w-000473",
+        "w-000110",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001167",
+      "ar": "الْعَاصِفَةُ قَوِيَّةٌ. لَا نَخْرُجُ مِنَ الْبَيْتِ.",
+      "plain": "العاصفة قوية. لا نخرج من البيت.",
+      "en": [
+        "The storm is strong. We do not go out of the house."
+      ],
+      "words": [
+        "w-000944",
+        "w-000242",
+        "w-000175",
+        "w-000058",
+        "w-000018",
+        "w-000125"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001168",
+      "ar": "أَشْرَقَتِ الشَّمْسُ وَذَابَ الثَّلْجُ.",
+      "plain": "أشرقت الشمس وذاب الثلج.",
+      "en": [
+        "The sun came out and the snow melted."
+      ],
+      "words": [
+        "w-000750",
+        "w-000041",
+        "w-000950",
+        "w-000073"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001169",
+      "ar": "الطَّقْسُ جَافٌّ فِي الصَّحْرَاءِ.",
+      "plain": "الطقس جاف في الصحراء.",
+      "en": [
+        "The weather is dry in the desert."
+      ],
+      "words": [
+        "w-000931",
+        "w-000946",
+        "w-000110",
+        "w-000948"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001170",
+      "ar": "عَلَى النَّهْرِ جَلِيدٌ.",
+      "plain": "على النهر جليد.",
+      "en": [
+        "There is ice on the river."
+      ],
+      "words": [
+        "w-000155",
+        "w-000029",
+        "w-000947"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001171",
+      "ar": "هَبَّتِ الرِّيحُ وَطَارَتِ الْقُبَّعَةُ.",
+      "plain": "هبت الريح وطارت القبعة.",
+      "en": [
+        "The wind blew and the hat flew away."
+      ],
+      "words": [
+        "w-000949",
+        "w-000932",
+        "w-000867",
+        "w-000368"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001172",
+      "ar": "سَبَحَ سَامِي فِي الْمَسْبَحِ.",
+      "plain": "سبح سامي في المسبح.",
+      "en": [
+        "Sami swam in the swimming pool."
+      ],
+      "words": [
+        "w-000951",
+        "w-000112",
+        "w-000110",
+        "w-000840"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001173",
+      "ar": "تُشْرِقُ الشَّمْسُ فِي الصَّبَاحِ.",
+      "plain": "تشرق الشمس في الصباح.",
+      "en": [
+        "The sun rises in the morning."
+      ],
+      "words": [
+        "w-000750",
+        "w-000041",
+        "w-000110",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001174",
+      "ar": "فِي حَدِيقَةِ الْجَدِّ شَجَرَةُ تُفَّاحٍ قَدِيمَةٌ.",
+      "plain": "في حديقة الجد شجرة تفاح قديمة.",
+      "en": [
+        "In the grandfather's garden is an old apple tree."
+      ],
+      "words": [
+        "w-000110",
+        "w-000153",
+        "w-000132",
+        "w-000043",
+        "w-000311",
+        "w-000142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001175",
+      "ar": "فِي الرَّبِيعِ الطَّقْسُ مُعْتَدِلٌ. عَلَى الشَّجَرَةِ زَهْرٌ أَبْيَضُ جَمِيلٌ.",
+      "plain": "في الربيع الطقس معتدل. على الشجرة زهر أبيض جميل.",
+      "en": [
+        "In spring the weather is mild. On the tree is lovely white blossom."
+      ],
+      "words": [
+        "w-000110",
+        "w-000937",
+        "w-000931",
+        "w-000945",
+        "w-000155",
+        "w-000043",
+        "w-000096",
+        "w-000084",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001176",
+      "ar": "فِي الصَّيْفِ الطَّقْسُ حَارٌّ وَمُشْمِسٌ. نَجْلِسُ فِي ظِلِّ الشَّجَرَةِ وَنَشْرَبُ الْعَصِيرَ الْبَارِدَ.",
+      "plain": "في الصيف الطقس حار ومشمس. نجلس في ظل الشجرة ونشرب العصير البارد.",
+      "en": [
+        "In summer the weather is hot and sunny. We sit in the shade of the tree and drink cold juice."
+      ],
+      "words": [
+        "w-000110",
+        "w-000130",
+        "w-000931",
+        "w-000548",
+        "w-000934",
+        "w-000024",
+        "w-000322",
+        "w-000043",
+        "w-000042",
+        "w-000312",
+        "w-000105"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001177",
+      "ar": "فِي الْخَرِيفِ تَهُبُّ الرِّيحُ وَيَسْقُطُ الْوَرَقُ الْأَصْفَرُ. نَجْمَعُ التُّفَّاحَ فِي سَلَّةٍ كَبِيرَةٍ.",
+      "plain": "في الخريف تهب الريح ويسقط الورق الأصفر. نجمع التفاح في سلة كبيرة.",
+      "en": [
+        "In autumn the wind blows and the yellow leaves fall. We collect the apples in a big basket."
+      ],
+      "words": [
+        "w-000110",
+        "w-000938",
+        "w-000949",
+        "w-000932",
+        "w-000452",
+        "w-000099",
+        "w-000255",
+        "w-000691",
+        "w-000311",
+        "w-000439",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001178",
+      "ar": "فِي الشِّتَاءِ الطَّقْسُ بَارِدٌ. يَنْزِلُ الثَّلْجُ عَلَى الشَّجَرَةِ، وَنَحْنُ نَنْظُرُ مِنَ النَّافِذَةِ.",
+      "plain": "في الشتاء الطقس بارد. ينزل الثلج على الشجرة، ونحن ننظر من النافذة.",
+      "en": [
+        "In winter the weather is cold. The snow comes down on the tree, and we look from the window."
+      ],
+      "words": [
+        "w-000110",
+        "w-000939",
+        "w-000931",
+        "w-000105",
+        "w-000195",
+        "w-000073",
+        "w-000155",
+        "w-000043",
+        "w-000206",
+        "w-000088",
+        "w-000018",
+        "w-000224"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001179",
+      "ar": "سَأَلَتْ لَيْلَى: أَيُّ فَصْلٍ تُحِبُّ يَا جَدِّي؟",
+      "plain": "سألت ليلى: أي فصل تحب يا جدي؟",
+      "en": [
+        "Layla asked: which season do you like, Grandfather?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000160",
+        "w-000408",
+        "w-000936",
+        "w-000543",
+        "w-000316",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001180",
+      "ar": "قَالَ الْجَدُّ: أُحِبُّ كُلَّ الْفُصُولِ، لِأَنَّ لِكُلِّ فَصْلٍ هَدِيَّةً.",
+      "plain": "قال الجد: أحب كل الفصول، لأن لكل فصل هدية.",
+      "en": [
+        "The grandfather said: I like all the seasons, because every season has a gift."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000543",
+        "w-000358",
+        "w-000936",
+        "w-000270",
+        "w-000379"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001181",
+      "ar": "الرَّبِيعُ يُعْطِي الزَّهْرَ، وَالصَّيْفُ يُعْطِي الشَّمْسَ، وَالْخَرِيفُ يُعْطِي التُّفَّاحَ.",
+      "plain": "الربيع يعطي الزهر، والصيف يعطي الشمس، والخريف يعطي التفاح.",
+      "en": [
+        "Spring gives the blossom, summer gives the sun, and autumn gives the apples."
+      ],
+      "words": [
+        "w-000937",
+        "w-000583",
+        "w-000096",
+        "w-000130",
+        "w-000041",
+        "w-000938",
+        "w-000311"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001182",
+      "ar": "سَأَلَ سَامِي: وَالشِّتَاءُ؟ مَا هَدِيَّةُ الشِّتَاءِ؟",
+      "plain": "سأل سامي: والشتاء؟ ما هدية الشتاء؟",
+      "en": [
+        "Sami asked: and winter? What is winter's gift?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000939",
+        "w-000221",
+        "w-000379"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001183",
+      "ar": "ضَحِكَ الْجَدُّ وَقَالَ: فَطِيرَةُ التُّفَّاحِ السَّاخِنَةُ مِنْ يَدِ الْجَدَّةِ!",
+      "plain": "ضحك الجد وقال: فطيرة التفاح الساخنة من يد الجدة!",
+      "en": [
+        "The grandfather laughed and said: the hot apple pie from Grandmother's hand!"
+      ],
+      "words": [
+        "w-000081",
+        "w-000132",
+        "w-000104",
+        "w-000532",
+        "w-000311",
+        "w-000493",
+        "w-000018",
+        "w-000034",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u097.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005182",
+        "x-0005183",
+        "x-0005184",
+        "x-0005185",
+        "x-0005186",
+        "x-0005187",
+        "x-0005188",
+        "x-0005189",
+        "x-0005190"
+      ]
+    },
+    {
+      "id": "u097.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005191",
+        "x-0005192",
+        "x-0005193",
+        "x-0005194",
+        "x-0005195",
+        "x-0005196",
+        "x-0005197",
+        "x-0005198"
+      ]
+    },
+    {
+      "id": "u097.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005199",
+        "x-0005200",
+        "x-0005201",
+        "x-0005202",
+        "x-0005203",
+        "x-0005204",
+        "x-0005205",
+        "x-0005206",
+        "x-0005207"
+      ]
+    },
+    {
+      "id": "u097.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005208",
+        "x-0005209",
+        "x-0005210",
+        "x-0005211",
+        "x-0005212",
+        "x-0005213",
+        "x-0005214",
+        "x-0005215"
+      ]
+    },
+    {
+      "id": "u097.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005216",
+        "x-0005217",
+        "x-0005218",
+        "x-0005219",
+        "x-0005220",
+        "x-0005221",
+        "x-0005222",
+        "x-0005223"
+      ]
+    },
+    {
+      "id": "u097.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005224",
+        "x-0005225",
+        "x-0005226",
+        "x-0005227",
+        "x-0005228",
+        "x-0005229",
+        "x-0005230",
+        "x-0005231"
+      ]
+    },
+    {
+      "id": "u097.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005232",
+        "x-0005233",
+        "x-0005234",
+        "x-0005235",
+        "x-0005236",
+        "x-0005237",
+        "x-0005238",
+        "x-0005239"
+      ]
+    },
+    {
+      "id": "u097.8",
+      "title": "Story: Four seasons",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005240",
+        "x-0005241",
+        "x-0005242",
+        "x-0005243",
+        "x-0005244",
+        "x-0005245",
+        "x-0005246",
+        "x-0005247",
+        "x-0005248"
+      ]
+    },
+    {
+      "id": "u097.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0005249",
+        "x-0005250",
+        "x-0005251",
+        "x-0005252",
+        "x-0005253",
+        "x-0005254",
+        "x-0005255",
+        "x-0005256",
+        "x-0005257",
+        "x-0005258"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0005182",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000931",
+        "options": [
+          "weather",
+          "he lived (somewhere)",
+          "voice"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005183",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَقْس",
+        "word": "w-000931",
+        "prompt": "meaning",
+        "extra": [
+          "زِ",
+          "حْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005184",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000932",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000932",
+        "options": [
+          "wind",
+          "knife",
+          "he flew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005185",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000932",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيح",
+        "word": "w-000932",
+        "prompt": "meaning",
+        "extra": [
+          "صَّ",
+          "دْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005186",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000933",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000933",
+        "options": [
+          "cloud",
+          "teeth",
+          "he slept"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005187",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000933",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَحَابَة",
+        "word": "w-000933",
+        "prompt": "meaning",
+        "extra": [
+          "مِ",
+          "عِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005188",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000934",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000934",
+        "options": [
+          "sunny",
+          "he visits",
+          "berries"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005189",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000934",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُشْمِس",
+        "word": "w-000934",
+        "prompt": "meaning",
+        "extra": [
+          "تُّ",
+          "نِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005190",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000935",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000935",
+        "options": [
+          "cloudy",
+          "passenger",
+          "swimming pool"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005191",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000935",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَائِم",
+        "word": "w-000935",
+        "prompt": "meaning",
+        "extra": [
+          "ظَ",
+          "خَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005192",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000936",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000936",
+        "options": [
+          "season",
+          "doctor",
+          "he says"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005193",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000936",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَصْل",
+        "word": "w-000936",
+        "prompt": "meaning",
+        "extra": [
+          "وً",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005194",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000937",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000937",
+        "options": [
+          "spring",
+          "oven",
+          "tea"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005195",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000937",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَبِيع",
+        "word": "w-000937",
+        "prompt": "meaning",
+        "extra": [
+          "ظَ",
+          "هَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005196",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000938",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000938",
+        "options": [
+          "autumn",
+          "he brought",
+          "he sold"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005197",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000938",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَرِيف",
+        "word": "w-000938",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "وِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005198",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000939",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000939",
+        "options": [
+          "winter",
+          "flat",
+          "he smiled"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005199",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000939",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شِتَاء",
+        "word": "w-000939",
+        "prompt": "meaning",
+        "extra": [
+          "ع",
+          "رَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005200",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000940",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000940",
+        "options": [
+          "degree",
+          "wallet",
+          "he got (something) ready"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005201",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000940",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَرَجَة",
+        "word": "w-000940",
+        "prompt": "meaning",
+        "extra": [
+          "خِ",
+          "غِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005202",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000941",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000941",
+        "options": [
+          "lightning",
+          "proud",
+          "suddenly"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005203",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000941",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَرْق",
+        "word": "w-000941",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "يِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005204",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000942",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000942",
+        "options": [
+          "thunder",
+          "grapes",
+          "washing before prayer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005205",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000942",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَعْد",
+        "word": "w-000942",
+        "prompt": "meaning",
+        "extra": [
+          "مّ",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005206",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000943",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000943",
+        "options": [
+          "fog",
+          "hand",
+          "he saw"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005207",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000943",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضَبَاب",
+        "word": "w-000943",
+        "prompt": "meaning",
+        "extra": [
+          "د",
+          "أَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005208",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000944",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000944",
+        "options": [
+          "storm",
+          "sheep",
+          "alarm clock"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005209",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000944",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَاصِفَة",
+        "word": "w-000944",
+        "prompt": "meaning",
+        "extra": [
+          "ؤَ",
+          "نَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005210",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000945",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000945",
+        "options": [
+          "mild",
+          "how",
+          "jacket"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005211",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000945",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُعْتَدِل",
+        "word": "w-000945",
+        "prompt": "meaning",
+        "extra": [
+          "جُ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005212",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000946",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000946",
+        "options": [
+          "dry",
+          "Monday",
+          "patience"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005213",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000946",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَافّ",
+        "word": "w-000946",
+        "prompt": "meaning",
+        "extra": [
+          "ظِ",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005214",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000947",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000947",
+        "options": [
+          "ice",
+          "forty",
+          "man"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005215",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000947",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَلِيد",
+        "word": "w-000947",
+        "prompt": "meaning",
+        "extra": [
+          "أَ",
+          "عً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005216",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000948",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000948",
+        "options": [
+          "desert",
+          "subject",
+          "dining table"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005217",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000948",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَحْرَاء",
+        "word": "w-000948",
+        "prompt": "meaning",
+        "extra": [
+          "دَّ",
+          "طِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005218",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000949",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000949",
+        "options": [
+          "it blew",
+          "bananas",
+          "new"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005219",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000949",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هَبَّ",
+        "word": "w-000949",
+        "prompt": "meaning",
+        "extra": [
+          "أَ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005220",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000950",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000950",
+        "options": [
+          "it melted",
+          "fridge",
+          "small"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005221",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000950",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذَابَ",
+        "word": "w-000950",
+        "prompt": "meaning",
+        "extra": [
+          "ضُ",
+          "ذْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005222",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000951",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000951",
+        "options": [
+          "he swam",
+          "traffic light",
+          "charity"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005223",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000951",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَبَحَ",
+        "word": "w-000951",
+        "prompt": "meaning",
+        "extra": [
+          "زَ",
+          "يُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005224",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001152",
+        "options": [
+          "How is the weather today? The weather is hot.",
+          "Spring is a lovely season. The weather is mild and there is a lot of blossom.",
+          "There is a lot of fog in the morning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005225",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001153",
+        "options": [
+          "The weather is cold in winter.",
+          "Today is sunny and the sky is blue.",
+          "There is a lot of fog in the morning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005226",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000934",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001154",
+        "options": [
+          "Today is sunny and the sky is blue.",
+          "The wind blows from the north.",
+          "In autumn the leaves of the trees fall."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005227",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000935",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001155",
+        "options": [
+          "The sky is cloudy. Where is the umbrella?",
+          "The wind is strong today.",
+          "The sun came out and the snow melted."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005228",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000933",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001156",
+        "options": [
+          "In the sky is a white cloud.",
+          "The sun rises in the morning.",
+          "The sun came out and the snow melted."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005229",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000932",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001157",
+        "options": [
+          "The wind is strong today.",
+          "The storm is strong. We do not go out of the house.",
+          "Sami swam in the swimming pool."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005230",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000949",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001158",
+        "options": [
+          "The wind blows from the north.",
+          "In summer we swim in the sea.",
+          "How is the weather today? The weather is hot."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005231",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000936",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001159",
+        "options": [
+          "In the year are four seasons.",
+          "There is a lot of fog in the morning.",
+          "In the sky is a white cloud."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005232",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001152"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005233",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001153"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005234",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000934",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001154"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005235",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000935",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001155"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005236",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000947",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001170",
+        "gap": 2,
+        "options": [
+          "جَلِيدٌ",
+          "الضَّبَابُ",
+          "نَسْمَعُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005237",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000949",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001171",
+        "gap": 0,
+        "options": [
+          "هَبَّتِ",
+          "الرَّبِيعِ",
+          "وَرَقُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005238",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000951",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001172",
+        "gap": 0,
+        "options": [
+          "سَبَحَ",
+          "جَدِّي",
+          "النَّهْرِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005239",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000209",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001173",
+        "gap": 3,
+        "options": [
+          "الصَّبَاحِ",
+          "نَجْمَعُ",
+          "النَّافِذَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005240",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001174",
+        "options": [
+          "In the grandfather's garden is an old apple tree.",
+          "The grandfather laughed and said: the hot apple pie from Grandmother's hand!",
+          "Layla asked: which season do you like, Grandfather?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005241",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000937",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001175",
+        "options": [
+          "In spring the weather is mild. On the tree is lovely white blossom.",
+          "In winter the weather is cold. The snow comes down on the tree, and we look from the window.",
+          "In the grandfather's garden is an old apple tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005242",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001176",
+        "options": [
+          "In summer the weather is hot and sunny. We sit in the shade of the tree and drink cold juice.",
+          "Layla asked: which season do you like, Grandfather?",
+          "The grandfather said: I like all the seasons, because every season has a gift."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005243",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000938",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001177",
+        "options": [
+          "In autumn the wind blows and the yellow leaves fall. We collect the apples in a big basket.",
+          "In summer the weather is hot and sunny. We sit in the shade of the tree and drink cold juice.",
+          "The grandfather said: I like all the seasons, because every season has a gift."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005244",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001174",
+          "s-001175",
+          "s-001176",
+          "s-001177",
+          "s-001178",
+          "s-001179",
+          "s-001180",
+          "s-001181",
+          "s-001182",
+          "s-001183"
+        ],
+        "question": "What is on the tree in spring?",
+        "options": [
+          "White blossom",
+          "Snow",
+          "Yellow leaves"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005245",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001174",
+          "s-001175",
+          "s-001176",
+          "s-001177",
+          "s-001178",
+          "s-001179",
+          "s-001180",
+          "s-001181",
+          "s-001182",
+          "s-001183"
+        ],
+        "question": "What does the family do in autumn?",
+        "options": [
+          "They collect the apples",
+          "They swim in the sea",
+          "They sit in the shade"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005246",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001174",
+          "s-001175",
+          "s-001176",
+          "s-001177",
+          "s-001178",
+          "s-001179",
+          "s-001180",
+          "s-001181",
+          "s-001182",
+          "s-001183"
+        ],
+        "question": "Which season does the grandfather like?",
+        "options": [
+          "All of them",
+          "Only summer",
+          "Only spring"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005247",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001174",
+          "s-001175",
+          "s-001176",
+          "s-001177",
+          "s-001178",
+          "s-001179",
+          "s-001180",
+          "s-001181",
+          "s-001182",
+          "s-001183"
+        ],
+        "question": "What is winter's gift?",
+        "options": [
+          "Hot apple pie",
+          "Cold juice",
+          "A new coat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005248",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001174",
+          "s-001175",
+          "s-001176",
+          "s-001177",
+          "s-001178",
+          "s-001179",
+          "s-001180",
+          "s-001181",
+          "s-001182",
+          "s-001183"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005249",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000922",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000922",
+        "options": [
+          "smile",
+          "comfortable",
+          "delicious"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005250",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000895",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000895",
+        "options": [
+          "in need",
+          "boy",
+          "he sold"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005251",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000902",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000902",
+        "options": [
+          "he handed out",
+          "money",
+          "factory"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005252",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000844",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000844",
+        "options": [
+          "famous",
+          "outside",
+          "history"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005253",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000114",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001110",
+        "options": [
+          "The market is crowded. Layla stopped in front of the perfume shop and looked at a blue bottle.",
+          "The father drove the car to the airport.",
+          "I am sorry, Mum."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005254",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000009",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001031",
+        "options": [
+          "The grandmother took a taxi.",
+          "Sami woke up and put on the school uniform quickly.",
+          "Before noon Sami has a shower and puts on a clean white shirt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005255",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000993",
+        "options": [
+          "Sami said: tomorrow I am taking the umbrella, and I am not jumping in the puddle!",
+          "I go to school by bus.",
+          "The airport is far from the city."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005256",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000832",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَحَطَّة",
+        "word": "w-000832",
+        "prompt": "meaning",
+        "extra": [
+          "زُ",
+          "دْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005257",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000836",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرْكَز",
+        "word": "w-000836",
+        "prompt": "meaning",
+        "extra": [
+          "صَّ",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005258",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000830",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَنْك",
+        "word": "w-000830",
+        "prompt": "meaning",
+        "extra": [
+          "حَّ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

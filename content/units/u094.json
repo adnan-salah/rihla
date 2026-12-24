@@ -1,0 +1,3185 @@
+{
+  "id": "u094",
+  "section": 4,
+  "title": "Our neighbourhood",
+  "goal": "Talk about the mosque, the neighbours and how often things happen.",
+  "guide": "كُلَّ before a noun means \"every\": كُلَّ يَوْمٍ, \"every day\"; كُلَّ جُمُعَةٍ, \"every Friday\". The noun after it has no ال and ends in the n ending with a kasra.\n\nThese words say how often: دَائِمًا (always), غَالِبًا (often), أَحْيَانًا (sometimes). For \"never\", use لَا with أَبَدًا: لَا أَتَأَخَّرُ أَبَدًا, \"I am never late\". For \"once a week\" say مَرَّةً فِي الْأُسْبُوعِ.\n\nسَلَّمَ عَلَى is \"he greeted\": يُسَلِّمُ الْجَدُّ عَلَى الْجِيرَانِ, \"the grandfather greets the neighbours\". جِيرَانٌ is \"neighbours\", more than one جَارٌ.",
+  "lamp": "حَيٌّ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000887",
+      "w-000888",
+      "w-000889",
+      "w-000890",
+      "w-000891",
+      "w-000892",
+      "w-000893",
+      "w-000894",
+      "w-000895",
+      "w-000896",
+      "w-000897",
+      "w-000898",
+      "w-000899",
+      "w-000900",
+      "w-000901",
+      "w-000902",
+      "w-000903",
+      "w-000904",
+      "w-000905",
+      "w-000906"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001078",
+      "ar": "نَسْكُنُ فِي حَيٍّ هَادِئٍ.",
+      "plain": "نسكن في حي هادئ.",
+      "en": [
+        "We live in a quiet neighbourhood."
+      ],
+      "words": [
+        "w-000020",
+        "w-000110",
+        "w-000887",
+        "w-000426"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001079",
+      "ar": "فِي الْحَيِّ مَسْجِدٌ كَبِيرٌ.",
+      "plain": "في الحي مسجد كبير.",
+      "en": [
+        "In the neighbourhood is a big mosque."
+      ],
+      "words": [
+        "w-000110",
+        "w-000887",
+        "w-000093",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001080",
+      "ar": "لِلْمَسْجِدِ مِئْذَنَةٌ مُرْتَفِعَةٌ وَقُبَّةٌ خَضْرَاءُ.",
+      "plain": "للمسجد مئذنة مرتفعة وقبة خضراء.",
+      "en": [
+        "The mosque has a tall minaret and a green dome."
+      ],
+      "words": [
+        "w-000093",
+        "w-000890",
+        "w-000845",
+        "w-000891",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001081",
+      "ar": "كُلَّ جُمُعَةٍ نَذْهَبُ إِلَى الْمَسْجِدِ.",
+      "plain": "كل جمعة نذهب إلى المسجد.",
+      "en": [
+        "Every Friday we go to the mosque."
+      ],
+      "words": [
+        "w-000358",
+        "w-000633",
+        "w-000064",
+        "w-000161",
+        "w-000093"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001082",
+      "ar": "يَوْمَ الْجُمُعَةِ يَسْتَمِعُ النَّاسُ إِلَى خُطْبَةِ الْإِمَامِ.",
+      "plain": "يوم الجمعة يستمع الناس إلى خطبة الإمام.",
+      "en": [
+        "On Friday the people listen to the imam's sermon."
+      ],
+      "words": [
+        "w-000040",
+        "w-000633",
+        "w-000626",
+        "w-000338",
+        "w-000161",
+        "w-000889",
+        "w-000888"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001083",
+      "ar": "نُصَلِّي جَمَاعَةً فِي الْمَسْجِدِ.",
+      "plain": "نصلي جماعة في المسجد.",
+      "en": [
+        "We pray together in the mosque."
+      ],
+      "words": [
+        "w-000747",
+        "w-000892",
+        "w-000110",
+        "w-000093"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001084",
+      "ar": "بَعْدَ الصَّلَاةِ يُسَلِّمُ الْجَدُّ عَلَى الْجِيرَانِ.",
+      "plain": "بعد الصلاة يسلم الجد على الجيران.",
+      "en": [
+        "After the prayer the grandfather greets the neighbours."
+      ],
+      "words": [
+        "w-000216",
+        "w-000736",
+        "w-000905",
+        "w-000132",
+        "w-000155",
+        "w-000323"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001085",
+      "ar": "قَالَ الْإِمَامُ دُعَاءً قَصِيرًا.",
+      "plain": "قال الإمام دعاء قصيرا.",
+      "en": [
+        "The imam said a short prayer."
+      ],
+      "words": [
+        "w-000104",
+        "w-000888",
+        "w-000893",
+        "w-000236"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001086",
+      "ar": "تَبَرَّعَتِ الْعَائِلَةُ بِالْمَلَابِسِ الْقَدِيمَةِ.",
+      "plain": "تبرعت العائلة بالملابس القديمة.",
+      "en": [
+        "The family donated the old clothes."
+      ],
+      "words": [
+        "w-000901",
+        "w-000232",
+        "w-000285",
+        "w-000142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001087",
+      "ar": "الصَّدَقَةُ لِلْمُحْتَاجِ.",
+      "plain": "الصدقة للمحتاج.",
+      "en": [
+        "Charity is for the person in need."
+      ],
+      "words": [
+        "w-000894",
+        "w-000895"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001088",
+      "ar": "وَزَّعَ الْمُتَطَوِّعُ الطَّعَامَ.",
+      "plain": "وزع المتطوع الطعام.",
+      "en": [
+        "The volunteer handed out the food."
+      ],
+      "words": [
+        "w-000902",
+        "w-000896",
+        "w-000143"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001089",
+      "ar": "دَعَا الْجَارُ الْعَائِلَةَ إِلَى الْغَدَاءِ.",
+      "plain": "دعا الجار العائلة إلى الغداء.",
+      "en": [
+        "The neighbour invited the family to lunch."
+      ],
+      "words": [
+        "w-000903",
+        "w-000323",
+        "w-000232",
+        "w-000161",
+        "w-000314"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001090",
+      "ar": "يَجْتَمِعُ الْجِيرَانُ فِي الْحَدِيقَةِ الْعَامَّةِ مَرَّةً فِي الشَّهْرِ.",
+      "plain": "يجتمع الجيران في الحديقة العامة مرة في الشهر.",
+      "en": [
+        "The neighbours gather in the public garden once a month."
+      ],
+      "words": [
+        "w-000904",
+        "w-000323",
+        "w-000110",
+        "w-000153",
+        "w-000843",
+        "w-000898",
+        "w-000684"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001091",
+      "ar": "ابْتَسَمَ الْإِمَامُ وَسَلَّمَ عَلَى الْأَطْفَالِ.",
+      "plain": "ابتسم الإمام وسلم على الأطفال.",
+      "en": [
+        "The imam smiled and greeted the children."
+      ],
+      "words": [
+        "w-000906",
+        "w-000888",
+        "w-000905",
+        "w-000155",
+        "w-000070"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001092",
+      "ar": "دَائِمًا أُسَاعِدُ جَدِّي. أَحْيَانًا أَذْهَبُ مَعَهُ إِلَى السُّوقِ.",
+      "plain": "دائما أساعد جدي. أحيانا أذهب معه إلى السوق.",
+      "en": [
+        "I always help my grandfather. Sometimes I go with him to the market."
+      ],
+      "words": [
+        "w-000537",
+        "w-000304",
+        "w-000132",
+        "w-000538",
+        "w-000064",
+        "w-000036",
+        "w-000161",
+        "w-000114"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001093",
+      "ar": "غَالِبًا نَزُورُ الْجَدَّةَ يَوْمَ الْجُمُعَةِ.",
+      "plain": "غالبا نزور الجدة يوم الجمعة.",
+      "en": [
+        "We often visit the grandmother on Friday."
+      ],
+      "words": [
+        "w-000900",
+        "w-000118",
+        "w-000154",
+        "w-000040",
+        "w-000633"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001094",
+      "ar": "لَا أَتَأَخَّرُ عَنِ الْمَدْرَسَةِ أَبَدًا.",
+      "plain": "لا أتأخر عن المدرسة أبدا.",
+      "en": [
+        "I am never late for school."
+      ],
+      "words": [
+        "w-000175",
+        "w-000709",
+        "w-000219",
+        "w-000148",
+        "w-000899"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001095",
+      "ar": "نَظَافَةُ الْحَيِّ عَمَلُ كُلِّ الْجِيرَانِ.",
+      "plain": "نظافة الحي عمل كل الجيران.",
+      "en": [
+        "The cleanliness of the neighbourhood is the work of all the neighbours."
+      ],
+      "words": [
+        "w-000897",
+        "w-000887",
+        "w-000035",
+        "w-000358",
+        "w-000323"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001096",
+      "ar": "يَوْمُ الْجُمُعَةِ يَوْمٌ جَمِيلٌ فِي شَارِعِنَا.",
+      "plain": "يوم الجمعة يوم جميل في شارعنا.",
+      "en": [
+        "Friday is a lovely day in our street."
+      ],
+      "words": [
+        "w-000040",
+        "w-000633",
+        "w-000111",
+        "w-000110",
+        "w-000340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001097",
+      "ar": "فِي الصَّبَاحِ تَطْبُخُ الْجَدَّةُ طَعَامًا كَثِيرًا، وَتُسَاعِدُ لَيْلَى فِي الْمَطْبَخِ.",
+      "plain": "في الصباح تطبخ الجدة طعاما كثيرا، وتساعد ليلى في المطبخ.",
+      "en": [
+        "In the morning the grandmother cooks a lot of food, and Layla helps in the kitchen."
+      ],
+      "words": [
+        "w-000110",
+        "w-000209",
+        "w-000303",
+        "w-000154",
+        "w-000143",
+        "w-000473",
+        "w-000304",
+        "w-000160",
+        "w-000092"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001098",
+      "ar": "قَبْلَ الظُّهْرِ يَسْتَحِمُّ سَامِي وَيَلْبَسُ قَمِيصًا أَبْيَضَ نَظِيفًا.",
+      "plain": "قبل الظهر يستحم سامي ويلبس قميصا أبيض نظيفا.",
+      "en": [
+        "Before noon Sami has a shower and puts on a clean white shirt."
+      ],
+      "words": [
+        "w-000217",
+        "w-000733",
+        "w-000763",
+        "w-000112",
+        "w-000300",
+        "w-000366",
+        "w-000084",
+        "w-000188"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001099",
+      "ar": "يَذْهَبُ سَامِي مَعَ الْوَالِدِ وَالْجَدِّ إِلَى مَسْجِدِ الْحَيِّ مَشْيًا عَلَى الْأَقْدَامِ.",
+      "plain": "يذهب سامي مع الوالد والجد إلى مسجد الحي مشيا على الأقدام.",
+      "en": [
+        "Sami goes with the father and the grandfather to the neighbourhood mosque on foot."
+      ],
+      "words": [
+        "w-000064",
+        "w-000112",
+        "w-000036",
+        "w-000233",
+        "w-000132",
+        "w-000161",
+        "w-000093",
+        "w-000887",
+        "w-000863",
+        "w-000155",
+        "w-000656"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001100",
+      "ar": "فِي الْمَسْجِدِ يَسْتَمِعُ سَامِي إِلَى خُطْبَةِ الْإِمَامِ بِهُدُوءٍ.",
+      "plain": "في المسجد يستمع سامي إلى خطبة الإمام بهدوء.",
+      "en": [
+        "In the mosque Sami listens quietly to the imam's sermon."
+      ],
+      "words": [
+        "w-000110",
+        "w-000093",
+        "w-000626",
+        "w-000112",
+        "w-000161",
+        "w-000889",
+        "w-000888",
+        "w-000761"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001101",
+      "ar": "بَعْدَ الصَّلَاةِ يُسَلِّمُ النَّاسُ عَلَى الْجِيرَانِ.",
+      "plain": "بعد الصلاة يسلم الناس على الجيران.",
+      "en": [
+        "After the prayer the people greet the neighbours."
+      ],
+      "words": [
+        "w-000216",
+        "w-000736",
+        "w-000905",
+        "w-000338",
+        "w-000155",
+        "w-000323"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001102",
+      "ar": "الْجَارُ خَالِدٌ يَبْتَسِمُ وَيُوَزِّعُ التَّمْرَ عَلَى الْأَطْفَالِ.",
+      "plain": "الجار خالد يبتسم ويوزع التمر على الأطفال.",
+      "en": [
+        "The neighbour Khalid smiles and hands out dates to the children."
+      ],
+      "words": [
+        "w-000323",
+        "w-000345",
+        "w-000906",
+        "w-000902",
+        "w-000506",
+        "w-000155",
+        "w-000070"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001103",
+      "ar": "ثُمَّ تَدْعُو الْجَدَّةُ الْجِيرَانَ إِلَى الْغَدَاءِ. تَجْتَمِعُ ثَلَاثُ عَائِلَاتٍ حَوْلَ الْمَائِدَةِ!",
+      "plain": "ثم تدعو الجدة الجيران إلى الغداء. تجتمع ثلاث عائلات حول المائدة!",
+      "en": [
+        "Then the grandmother invites the neighbours to lunch. Three families gather around the table!"
+      ],
+      "words": [
+        "w-000189",
+        "w-000903",
+        "w-000154",
+        "w-000323",
+        "w-000161",
+        "w-000314",
+        "w-000904",
+        "w-000290",
+        "w-000232",
+        "w-000220",
+        "w-000540"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001104",
+      "ar": "يَقُولُ سَامِي: أُحِبُّ الْجُمُعَةَ، لِأَنَّ الْحَيَّ كُلَّهُ مَعًا.",
+      "plain": "يقول سامي: أحب الجمعة، لأن الحي كله معا.",
+      "en": [
+        "Sami says: I love Friday, because the whole neighbourhood is together."
+      ],
+      "words": [
+        "w-000115",
+        "w-000112",
+        "w-000543",
+        "w-000633",
+        "w-000270",
+        "w-000887",
+        "w-000381",
+        "w-000357"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u094.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004982",
+        "x-0004983",
+        "x-0004984",
+        "x-0004985",
+        "x-0004986",
+        "x-0004987",
+        "x-0004988",
+        "x-0004989",
+        "x-0004990",
+        "x-0004991"
+      ]
+    },
+    {
+      "id": "u094.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004992",
+        "x-0004993",
+        "x-0004994",
+        "x-0004995",
+        "x-0004996",
+        "x-0004997",
+        "x-0004998",
+        "x-0004999",
+        "x-0005000",
+        "x-0005001"
+      ]
+    },
+    {
+      "id": "u094.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005002",
+        "x-0005003",
+        "x-0005004",
+        "x-0005005",
+        "x-0005006",
+        "x-0005007",
+        "x-0005008",
+        "x-0005009",
+        "x-0005010",
+        "x-0005011"
+      ]
+    },
+    {
+      "id": "u094.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005012",
+        "x-0005013",
+        "x-0005014",
+        "x-0005015",
+        "x-0005016",
+        "x-0005017",
+        "x-0005018",
+        "x-0005019",
+        "x-0005020",
+        "x-0005021"
+      ]
+    },
+    {
+      "id": "u094.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005022",
+        "x-0005023",
+        "x-0005024",
+        "x-0005025",
+        "x-0005026",
+        "x-0005027",
+        "x-0005028",
+        "x-0005029"
+      ]
+    },
+    {
+      "id": "u094.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005030",
+        "x-0005031",
+        "x-0005032",
+        "x-0005033",
+        "x-0005034",
+        "x-0005035",
+        "x-0005036",
+        "x-0005037"
+      ]
+    },
+    {
+      "id": "u094.7",
+      "title": "Story: Friday in our street",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005038",
+        "x-0005039",
+        "x-0005040",
+        "x-0005041",
+        "x-0005042",
+        "x-0005043",
+        "x-0005044",
+        "x-0005045",
+        "x-0005046"
+      ]
+    },
+    {
+      "id": "u094.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0005047",
+        "x-0005048",
+        "x-0005049",
+        "x-0005050",
+        "x-0005051",
+        "x-0005052",
+        "x-0005053",
+        "x-0005054",
+        "x-0005055",
+        "x-0005056"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004982",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000887",
+        "options": [
+          "neighbourhood",
+          "he travelled",
+          "because"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004983",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَيّ",
+        "word": "w-000887",
+        "prompt": "meaning",
+        "extra": [
+          "ذُ",
+          "لِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004984",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000888",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000888",
+        "options": [
+          "imam",
+          "yesterday",
+          "sleep"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004985",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000888",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِمَام",
+        "word": "w-000888",
+        "prompt": "meaning",
+        "extra": [
+          "لِ",
+          "ك"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004986",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000889",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000889",
+        "options": [
+          "sermon",
+          "rug",
+          "from"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004987",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000889",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خُطْبَة",
+        "word": "w-000889",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004988",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000890",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000890",
+        "options": [
+          "minaret",
+          "knife",
+          "Egypt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004989",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000890",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِئْذَنَة",
+        "word": "w-000890",
+        "prompt": "meaning",
+        "extra": [
+          "بِ",
+          "زْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004990",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000891",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000891",
+        "options": [
+          "dome",
+          "sleepy",
+          "mint"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004991",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000891",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قُبَّة",
+        "word": "w-000891",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "رّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004992",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000892",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000892",
+        "options": [
+          "group (جَمَاعَةً: together, as a group)",
+          "fourth",
+          "lost (of a person)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004993",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000892",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَمَاعَة",
+        "word": "w-000892",
+        "prompt": "meaning",
+        "extra": [
+          "نِّ",
+          "جَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004994",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000893",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000893",
+        "options": [
+          "a prayer of asking",
+          "he sat",
+          "he told (a story)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004995",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000893",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دُعَاء",
+        "word": "w-000893",
+        "prompt": "meaning",
+        "extra": [
+          "شَّ",
+          "ن"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004996",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000894",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000894",
+        "options": [
+          "charity",
+          "often",
+          "he went up"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004997",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000894",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَدَقَة",
+        "word": "w-000894",
+        "prompt": "meaning",
+        "extra": [
+          "فَ",
+          "شَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004998",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000895",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000895",
+        "options": [
+          "in need",
+          "he washed for prayer",
+          "he knocked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004999",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000895",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُحْتَاج",
+        "word": "w-000895",
+        "prompt": "meaning",
+        "extra": [
+          "رْ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005000",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000896",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000896",
+        "options": [
+          "volunteer",
+          "leg",
+          "a cold"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005001",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000896",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَطَوِّع",
+        "word": "w-000896",
+        "prompt": "meaning",
+        "extra": [
+          "زَ",
+          "رْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005002",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000897",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000897",
+        "options": [
+          "cleanliness",
+          "December",
+          "jam"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005003",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000897",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَظَافَة",
+        "word": "w-000897",
+        "prompt": "meaning",
+        "extra": [
+          "رَ",
+          "تِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005004",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000898",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000898",
+        "options": [
+          "one time",
+          "he sat",
+          "imam"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005005",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000898",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرَّة",
+        "word": "w-000898",
+        "prompt": "meaning",
+        "extra": [
+          "حِ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005006",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000899",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000899",
+        "options": [
+          "never",
+          "goalkeeper",
+          "nose"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005007",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000899",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَبَدًا",
+        "word": "w-000899",
+        "prompt": "meaning",
+        "extra": [
+          "جْ",
+          "بِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005008",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000900",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000900",
+        "options": [
+          "often",
+          "walk!",
+          "puddle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005009",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000900",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَالِبًا",
+        "word": "w-000900",
+        "prompt": "meaning",
+        "extra": [
+          "كْ",
+          "وُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005010",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000901",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000901",
+        "options": [
+          "he donated",
+          "ripe",
+          "tomatoes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005011",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000901",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَبَرَّعَ",
+        "word": "w-000901",
+        "prompt": "meaning",
+        "extra": [
+          "ضُ",
+          "ذِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005012",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000902",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000902",
+        "options": [
+          "he handed out",
+          "he raised",
+          "snow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005013",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000902",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَزَّعَ",
+        "word": "w-000902",
+        "prompt": "meaning",
+        "extra": [
+          "ثُ",
+          "ضُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005014",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000903",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000903",
+        "options": [
+          "he invited",
+          "excellent",
+          "elephant"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005015",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000903",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَعَا",
+        "word": "w-000903",
+        "prompt": "meaning",
+        "extra": [
+          "يِّ",
+          "تِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005016",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000904",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000904",
+        "options": [
+          "he gathered",
+          "question",
+          "television"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005017",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000904",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اجْتَمَعَ",
+        "word": "w-000904",
+        "prompt": "meaning",
+        "extra": [
+          "نً",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005018",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000905",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000905",
+        "options": [
+          "he greeted",
+          "near",
+          "trees"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005019",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000905",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَلَّمَ",
+        "word": "w-000905",
+        "prompt": "meaning",
+        "extra": [
+          "طِ",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005020",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000906",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000906",
+        "options": [
+          "he smiled",
+          "ninety",
+          "salad"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005021",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000906",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ابْتَسَمَ",
+        "word": "w-000906",
+        "prompt": "meaning",
+        "extra": [
+          "كْ",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005022",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001078",
+        "options": [
+          "We live in a quiet neighbourhood.",
+          "In the neighbourhood is a big mosque.",
+          "The volunteer handed out the food."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005023",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001079",
+        "options": [
+          "In the neighbourhood is a big mosque.",
+          "Every Friday we go to the mosque.",
+          "I always help my grandfather. Sometimes I go with him to the market."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005024",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000890",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001080",
+        "options": [
+          "The mosque has a tall minaret and a green dome.",
+          "In the neighbourhood is a big mosque.",
+          "The imam smiled and greeted the children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005025",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001081",
+        "options": [
+          "Every Friday we go to the mosque.",
+          "We often visit the grandmother on Friday.",
+          "We live in a quiet neighbourhood."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005026",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000889",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001082",
+        "options": [
+          "On Friday the people listen to the imam's sermon.",
+          "The imam smiled and greeted the children.",
+          "I am never late for school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005027",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000892",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001083",
+        "options": [
+          "We pray together in the mosque.",
+          "On Friday the people listen to the imam's sermon.",
+          "After the prayer the grandfather greets the neighbours."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005028",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000905",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001084",
+        "options": [
+          "After the prayer the grandfather greets the neighbours.",
+          "The imam smiled and greeted the children.",
+          "The cleanliness of the neighbourhood is the work of all the neighbours."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005029",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000888",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001085",
+        "options": [
+          "The imam said a short prayer.",
+          "We often visit the grandmother on Friday.",
+          "On Friday the people listen to the imam's sermon."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005030",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001078"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005031",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001079"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005032",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000890",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001080"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005033",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001081"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005034",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000114",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001092",
+        "gap": 7,
+        "options": [
+          "السُّوقِ",
+          "دَعَا",
+          "كَثِيرًا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005035",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000900",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001093",
+        "gap": 0,
+        "options": [
+          "غَالِبًا",
+          "بِالْمَلَابِسِ",
+          "وَيَلْبَسُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005036",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000899",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001094",
+        "gap": 4,
+        "options": [
+          "أَبَدًا",
+          "الْجَدَّةَ",
+          "الْعَائِلَةَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005037",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000897",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001095",
+        "gap": 0,
+        "options": [
+          "نَظَافَةُ",
+          "شَارِعِنَا",
+          "تَدْعُو"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005038",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001096",
+        "options": [
+          "Friday is a lovely day in our street.",
+          "Then the grandmother invites the neighbours to lunch. Three families gather around the table!",
+          "The neighbour Khalid smiles and hands out dates to the children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005039",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001097",
+        "options": [
+          "In the morning the grandmother cooks a lot of food, and Layla helps in the kitchen.",
+          "Sami says: I love Friday, because the whole neighbourhood is together.",
+          "The neighbour Khalid smiles and hands out dates to the children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005040",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000217",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001098",
+        "options": [
+          "Before noon Sami has a shower and puts on a clean white shirt.",
+          "After the prayer the people greet the neighbours.",
+          "Then the grandmother invites the neighbours to lunch. Three families gather around the table!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005041",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001099",
+        "options": [
+          "Sami goes with the father and the grandfather to the neighbourhood mosque on foot.",
+          "Friday is a lovely day in our street.",
+          "Then the grandmother invites the neighbours to lunch. Three families gather around the table!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005042",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001096",
+          "s-001097",
+          "s-001098",
+          "s-001099",
+          "s-001100",
+          "s-001101",
+          "s-001102",
+          "s-001103",
+          "s-001104"
+        ],
+        "question": "Who goes to the mosque with Sami?",
+        "options": [
+          "The father and the grandfather",
+          "The mother and Layla",
+          "Adam"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005043",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001096",
+          "s-001097",
+          "s-001098",
+          "s-001099",
+          "s-001100",
+          "s-001101",
+          "s-001102",
+          "s-001103",
+          "s-001104"
+        ],
+        "question": "What does Khalid hand out to the children?",
+        "options": [
+          "Dates",
+          "Sweets",
+          "Books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005044",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001096",
+          "s-001097",
+          "s-001098",
+          "s-001099",
+          "s-001100",
+          "s-001101",
+          "s-001102",
+          "s-001103",
+          "s-001104"
+        ],
+        "question": "How many families gather for lunch?",
+        "options": [
+          "Three",
+          "Two",
+          "Five"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005045",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001096",
+          "s-001097",
+          "s-001098",
+          "s-001099",
+          "s-001100",
+          "s-001101",
+          "s-001102",
+          "s-001103",
+          "s-001104"
+        ],
+        "question": "Why does Sami love Friday?",
+        "options": [
+          "The whole neighbourhood is together",
+          "There is no school",
+          "He plays football"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005046",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000887",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001096",
+          "s-001097",
+          "s-001098",
+          "s-001099",
+          "s-001100",
+          "s-001101",
+          "s-001102",
+          "s-001103",
+          "s-001104"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005047",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000705",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000705",
+        "options": [
+          "exactly",
+          "spoon",
+          "they"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005048",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000710",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000710",
+        "options": [
+          "he hurried",
+          "sick",
+          "eighty"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005049",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000728",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000728",
+        "options": [
+          "Eid",
+          "dream",
+          "only"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005050",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000732",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000732",
+        "options": [
+          "dawn (and the dawn prayer)",
+          "he wrote",
+          "Canberra"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005051",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000606",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000766",
+        "options": [
+          "School begins at half past eight.",
+          "He ate one bite and took the bag.",
+          "Then the family eats dinner around the table."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005052",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000189",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000855",
+        "options": [
+          "Then the neighbour Khalid came and said: Sami, today is a holiday! You have no school.",
+          "Layla wakes up straight away. She washes her face and combs her hair.",
+          "Sami jumped in the puddle. The water is cold!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005053",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000606",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000796",
+        "options": [
+          "School begins at the end of January.",
+          "We go to sleep at nine o'clock.",
+          "Sami took off the shoes in front of the door."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005054",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000772",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حُلْم",
+        "word": "w-000772",
+        "prompt": "meaning",
+        "extra": [
+          "يِ",
+          "ؤْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005055",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000781",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَأْس",
+        "word": "w-000781",
+        "prompt": "meaning",
+        "extra": [
+          "صّ",
+          "ثُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005056",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000869",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُسْتَقِيم",
+        "word": "w-000869",
+        "prompt": "meaning",
+        "extra": [
+          "خ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

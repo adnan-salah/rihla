@@ -1,0 +1,3223 @@
+{
+  "id": "u144",
+  "section": 5,
+  "title": "First to tenth, and dates",
+  "goal": "Read \"first\" to \"tenth\" and full dates.",
+  "guide": "The words for \"first\" to \"tenth\" come after the noun and match it.\n\nالْأَوَّلُ, الثَّانِي, الثَّالِثُ, الرَّابِعُ, الْخَامِسُ, السَّادِسُ, السَّابِعُ, الثَّامِنُ, التَّاسِعُ, الْعَاشِرُ.\n\nFor a feminine noun add ة: الثَّالِثَةُ, الْعَاشِرَةُ. \"First\" is different: الْأُولَى.\n\nالصَّفُّ الثَّالِثُ, \"the third class\"; السَّنَةُ الْأُولَى, \"the first year\".\n\nA date uses one of these, then مِنْ, then the month: الْخَامِسُ مِنْ مَارِس, \"the fifth of March\".\n\n\"On\" a date is فِي: فِي الْأَوَّلِ مِنْ سِبْتَمْبِر.\n\nأَوَائِلُ is \"the early part\" and أَوَاخِرُ is \"the last part\": فِي أَوَائِلِ يُونْيُو, \"in early June\".\n\nYears are long numbers, and in print they are almost always written in figures.\n\nMany words for \"how often\" end in ـِيٌّ: يَوْمِيٌّ (daily), أُسْبُوعِيٌّ (weekly), شَهْرِيٌّ (monthly), سَنَوِيٌّ (yearly).",
+  "lamp": "الْعَاشِرُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001827",
+      "w-001828",
+      "w-001829",
+      "w-001830",
+      "w-001831",
+      "w-001832",
+      "w-001833",
+      "w-001834",
+      "w-001835",
+      "w-001836",
+      "w-001837",
+      "w-001838",
+      "w-001839",
+      "w-001840",
+      "w-001841",
+      "w-001842",
+      "w-001843",
+      "w-001844"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002554",
+      "ar": "تَبْدَأُ السَّنَةُ الدِّرَاسِيَّةُ فِي الْأَوَّلِ مِنْ سِبْتَمْبِر.",
+      "plain": "تبدأ السنة الدراسية في الأول من سبتمبر.",
+      "en": [
+        "The school year begins on the first of September."
+      ],
+      "words": [
+        "w-000606",
+        "w-000683",
+        "w-001827",
+        "w-000110",
+        "w-000604",
+        "w-000018",
+        "w-000719"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002555",
+      "ar": "الْعُطْلَةُ فِي الْخَامِسِ مِنْ يَنَايِر.",
+      "plain": "العطلة في الخامس من يناير.",
+      "en": [
+        "The holiday is on the fifth of January."
+      ],
+      "words": [
+        "w-000639",
+        "w-000110",
+        "w-000694",
+        "w-000018",
+        "w-000711"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002556",
+      "ar": "سَامِي فِي الصَّفِّ الثَّالِثِ وَلَيْلَى فِي الصَّفِّ السَّادِسِ.",
+      "plain": "سامي في الصف الثالث وليلى في الصف السادس.",
+      "en": [
+        "Sami is in the third class and Layla is in the sixth class."
+      ],
+      "words": [
+        "w-000112",
+        "w-000110",
+        "w-000402",
+        "w-000692",
+        "w-000160",
+        "w-000695"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002557",
+      "ar": "الْيَوْمُ هُوَ الْعَاشِرُ مِنْ مَايُو.",
+      "plain": "اليوم هو العاشر من مايو.",
+      "en": [
+        "Today is the tenth of May."
+      ],
+      "words": [
+        "w-000040",
+        "w-000032",
+        "w-000699",
+        "w-000018",
+        "w-000715"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002558",
+      "ar": "الدَّرْسُ السَّابِعُ أَسْهَلُ مِنَ الدَّرْسِ الثَّامِنِ.",
+      "plain": "الدرس السابع أسهل من الدرس الثامن.",
+      "en": [
+        "The seventh lesson is easier than the eighth lesson."
+      ],
+      "words": [
+        "w-000017",
+        "w-000696",
+        "w-001313",
+        "w-000018",
+        "w-000697"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002559",
+      "ar": "هٰذَا هُوَ الْيَوْمُ التَّاسِعُ مِنَ الرِّحْلَةِ.",
+      "plain": "هذا هو اليوم التاسع من الرحلة.",
+      "en": [
+        "This is the ninth day of the trip."
+      ],
+      "words": [
+        "w-000197",
+        "w-000032",
+        "w-000040",
+        "w-000698",
+        "w-000018",
+        "w-000190"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002560",
+      "ar": "الْمَرْحَلَةُ الِابْتِدَائِيَّةُ سِتُّ سَنَوَاتٍ.",
+      "plain": "المرحلة الابتدائية ست سنوات.",
+      "en": [
+        "The primary stage is six years."
+      ],
+      "words": [
+        "w-001828",
+        "w-001838",
+        "w-000293",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002561",
+      "ar": "أَخِي الْكَبِيرُ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ.",
+      "plain": "أخي الكبير في المدرسة الثانوية.",
+      "en": [
+        "My big brother is at secondary school."
+      ],
+      "words": [
+        "w-000062",
+        "w-000107",
+        "w-000110",
+        "w-000148",
+        "w-001839"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002562",
+      "ar": "أُخْتِي الصَّغِيرَةُ فِي الرَّوْضَةِ.",
+      "plain": "أختي الصغيرة في الروضة.",
+      "en": [
+        "My little sister is at kindergarten."
+      ],
+      "words": [
+        "w-000228",
+        "w-000108",
+        "w-000110",
+        "w-001840"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002563",
+      "ar": "تَدْرُسُ خَالَتِي فِي الْجَامِعَةِ.",
+      "plain": "تدرس خالتي في الجامعة.",
+      "en": [
+        "My aunt studies at the university."
+      ],
+      "words": [
+        "w-000010",
+        "w-000230",
+        "w-000110",
+        "w-000841"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002564",
+      "ar": "التَّسْجِيلُ فِي أَوَاخِرِ أَغُسْطُس.",
+      "plain": "التسجيل في أواخر أغسطس.",
+      "en": [
+        "Enrolment is in late August."
+      ],
+      "words": [
+        "w-001829",
+        "w-000110",
+        "w-001843",
+        "w-000718"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002565",
+      "ar": "حَفْلُ التَّخَرُّجِ فِي أَوَائِلِ يُولْيُو.",
+      "plain": "حفل التخرج في أوائل يوليو.",
+      "en": [
+        "The graduation party is in early July."
+      ],
+      "words": [
+        "w-001632",
+        "w-001830",
+        "w-000110",
+        "w-001842",
+        "w-000717"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002566",
+      "ar": "فِي الْقَرْنِ مِئَةُ عَامٍ.",
+      "plain": "في القرن مئة عام.",
+      "en": [
+        "There are a hundred years in a century."
+      ],
+      "words": [
+        "w-000110",
+        "w-001345",
+        "w-000679",
+        "w-001831"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002567",
+      "ar": "هٰذَا احْتِفَالٌ سَنَوِيٌّ.",
+      "plain": "هذا احتفال سنوي.",
+      "en": [
+        "This is a yearly celebration."
+      ],
+      "words": [
+        "w-000197",
+        "w-001657",
+        "w-001832"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002568",
+      "ar": "عِنْدَنَا امْتِحَانٌ شَهْرِيٌّ وَوَاجِبٌ يَوْمِيٌّ.",
+      "plain": "عندنا امتحان شهري وواجب يومي.",
+      "en": [
+        "We have a monthly test and daily homework."
+      ],
+      "words": [
+        "w-000037",
+        "w-000617",
+        "w-001833",
+        "w-000593",
+        "w-001835"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002569",
+      "ar": "الْجَدْوَلُ الْأُسْبُوعِيُّ عَلَى الْجِدَارِ.",
+      "plain": "الجدول الأسبوعي على الجدار.",
+      "en": [
+        "The weekly timetable is on the wall."
+      ],
+      "words": [
+        "w-000635",
+        "w-001834",
+        "w-000155",
+        "w-000415"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002570",
+      "ar": "هٰذَا تَقْوِيمٌ مِيلَادِيٌّ، وَذٰلِكَ تَقْوِيمٌ هِجْرِيٌّ.",
+      "plain": "هذا تقويم ميلادي، وذلك تقويم هجري.",
+      "en": [
+        "This is a common-era calendar, and that is a Hijri calendar."
+      ],
+      "words": [
+        "w-000197",
+        "w-000726",
+        "w-001836",
+        "w-000199",
+        "w-001837"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002571",
+      "ar": "افْتِتَاحُ الْمَكْتَبَةِ الْجَدِيدَةِ يَوْمَ السَّبْتِ.",
+      "plain": "افتتاح المكتبة الجديدة يوم السبت.",
+      "en": [
+        "The opening of the new library is on Saturday."
+      ],
+      "words": [
+        "w-001841",
+        "w-000437",
+        "w-000141",
+        "w-000040",
+        "w-000539"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002572",
+      "ar": "الْعِيدُ مُنَاسَبَةٌ سَعِيدَةٌ.",
+      "plain": "العيد مناسبة سعيدة.",
+      "en": [
+        "Eid is a happy occasion."
+      ],
+      "words": [
+        "w-000728",
+        "w-001112",
+        "w-000239"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002573",
+      "ar": "انْتَهَى رُبْعُ السَّنَةِ.",
+      "plain": "انتهى ربع السنة.",
+      "en": [
+        "A quarter of the year has finished."
+      ],
+      "words": [
+        "w-000708",
+        "w-000700",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002574",
+      "ar": "فَازَتْ مَهَا بِالْمَرْتَبَةِ الْأُولَى.",
+      "plain": "فازت مها بالمرتبة الأولى.",
+      "en": [
+        "Maha won first place."
+      ],
+      "words": [
+        "w-000665",
+        "w-000106",
+        "w-001844",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002575",
+      "ar": "كُلَّ عَامٍ وَأَنْتُمْ بِخَيْرٍ!",
+      "plain": "كل عام وأنتم بخير!",
+      "en": [
+        "May you be well every year!"
+      ],
+      "words": [
+        "w-000358",
+        "w-001831",
+        "w-000649",
+        "w-000210"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002576",
+      "ar": "فِي الْأَوَّلِ مِنْ سِبْتَمْبِرَ بَدَأَتِ السَّنَةُ الدِّرَاسِيَّةُ. دَخَلَتْ لَيْلَى الصَّفَّ السَّادِسَ، وَهُوَ آخِرُ صَفٍّ فِي الْمَرْحَلَةِ الِابْتِدَائِيَّةِ.",
+      "plain": "في الأول من سبتمبر بدأت السنة الدراسية. دخلت ليلى الصف السادس، وهو آخر صف في المرحلة الابتدائية.",
+      "en": [
+        "On the first of September the school year began. Layla went into the sixth class, which is the last class in the primary stage."
+      ],
+      "words": [
+        "w-000110",
+        "w-000604",
+        "w-000018",
+        "w-000719",
+        "w-000606",
+        "w-000683",
+        "w-001827",
+        "w-000059",
+        "w-000160",
+        "w-000402",
+        "w-000695",
+        "w-000032",
+        "w-000167",
+        "w-001828",
+        "w-001838"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002577",
+      "ar": "فِي الْأُسْبُوعِ الْأَوَّلِ عَلَّقَتِ الْمُعَلِّمَةُ التَّقْوِيمَ عَلَى الْجِدَارِ وَقَالَتْ: هٰذِهِ سَنَتُنَا.",
+      "plain": "في الأسبوع الأول علقت المعلمة التقويم على الجدار وقالت: هذه سنتنا.",
+      "en": [
+        "In the first week the teacher hung the calendar on the wall and said: this is our year."
+      ],
+      "words": [
+        "w-000110",
+        "w-000634",
+        "w-000604",
+        "w-001370",
+        "w-000134",
+        "w-000726",
+        "w-000155",
+        "w-000415",
+        "w-000104",
+        "w-000198",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002578",
+      "ar": "فِي الْعَاشِرِ مِنْ أُكْتُوبَرَ كَانَتْ رِحْلَةُ الْمَدْرَسَةِ إِلَى الْغَابَةِ.",
+      "plain": "في العاشر من أكتوبر كانت رحلة المدرسة إلى الغابة.",
+      "en": [
+        "On the tenth of October was the school trip to the forest."
+      ],
+      "words": [
+        "w-000110",
+        "w-000699",
+        "w-000018",
+        "w-000720",
+        "w-001329",
+        "w-000190",
+        "w-000148",
+        "w-000161",
+        "w-000962"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002579",
+      "ar": "فِي أَوَاخِرِ دِيسَمْبِرَ جَاءَ الِامْتِحَانُ الْأَوَّلُ. كَانَتْ لَيْلَى قَلِقَةً، لٰكِنْ نَجَحَتْ.",
+      "plain": "في أواخر ديسمبر جاء الامتحان الأول. كانت ليلى قلقة، لكن نجحت.",
+      "en": [
+        "In late December came the first test. Layla was worried, but she passed."
+      ],
+      "words": [
+        "w-000110",
+        "w-001843",
+        "w-000722",
+        "w-000404",
+        "w-000617",
+        "w-000604",
+        "w-001329",
+        "w-000160",
+        "w-000912",
+        "w-000200",
+        "w-000929"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002580",
+      "ar": "ثُمَّ جَاءَتْ عُطْلَةُ الشِّتَاءِ: أُسْبُوعَانِ فِي بَيْتِ الْجَدَّةِ.",
+      "plain": "ثم جاءت عطلة الشتاء: أسبوعان في بيت الجدة.",
+      "en": [
+        "Then came the winter holiday: two weeks at the grandmother's house."
+      ],
+      "words": [
+        "w-000189",
+        "w-000404",
+        "w-000639",
+        "w-000939",
+        "w-000634",
+        "w-000110",
+        "w-000125",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002581",
+      "ar": "فِي الثَّانِي مِنْ مَارِسَ كَانَ الِاحْتِفَالُ السَّنَوِيُّ. قَرَأَتْ لَيْلَى قِصَّتَهَا أَمَامَ كُلِّ الْمَدْرَسَةِ.",
+      "plain": "في الثاني من مارس كان الاحتفال السنوي. قرأت ليلى قصتها أمام كل المدرسة.",
+      "en": [
+        "On the second of March was the yearly celebration. Layla read her story in front of the whole school."
+      ],
+      "words": [
+        "w-000110",
+        "w-000686",
+        "w-000018",
+        "w-000713",
+        "w-001329",
+        "w-001657",
+        "w-001832",
+        "w-000172",
+        "w-000160",
+        "w-000598",
+        "w-000166",
+        "w-000358",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002582",
+      "ar": "فِي مَايُو زَرَعَ الصَّفُّ شَجَرَةً فِي السَّاحَةِ، وَكَتَبَ كُلُّ تِلْمِيذٍ اسْمَهُ عَلَى وَرَقَةٍ تَحْتَهَا.",
+      "plain": "في مايو زرع الصف شجرة في الساحة، وكتب كل تلميذ اسمه على ورقة تحتها.",
+      "en": [
+        "In May the class planted a tree in the yard, and every pupil wrote his name on a paper under it."
+      ],
+      "words": [
+        "w-000110",
+        "w-000715",
+        "w-000060",
+        "w-000402",
+        "w-000043",
+        "w-000595",
+        "w-000005",
+        "w-000358",
+        "w-000333",
+        "w-000193",
+        "w-000155",
+        "w-000099",
+        "w-000262"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002583",
+      "ar": "فِي أَوَائِلِ يُونْيُو كَانَ آخِرُ امْتِحَانٍ، وَفِي الْعِشْرِينَ مِنْهُ حَفْلُ التَّخَرُّجِ.",
+      "plain": "في أوائل يونيو كان آخر امتحان، وفي العشرين منه حفل التخرج.",
+      "en": [
+        "In early June was the last test, and on the twentieth of it the graduation party."
+      ],
+      "words": [
+        "w-000110",
+        "w-001842",
+        "w-000716",
+        "w-001329",
+        "w-000167",
+        "w-000617",
+        "w-000565",
+        "w-000018",
+        "w-001632",
+        "w-001830"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002584",
+      "ar": "أَخَذَتْ لَيْلَى شَهَادَتَهَا. الْمَرْتَبَةُ الثَّالِثَةُ! صَافَحَتْهَا الْمُدِيرَةُ وَهَنَّأَتْهَا.",
+      "plain": "أخذت ليلى شهادتها. المرتبة الثالثة! صافحتها المديرة وهنأتها.",
+      "en": [
+        "Layla took her certificate. Third place! The principal shook her hand and congratulated her."
+      ],
+      "words": [
+        "w-000301",
+        "w-000160",
+        "w-001583",
+        "w-001844",
+        "w-000692",
+        "w-001595",
+        "w-000335",
+        "w-001575"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002585",
+      "ar": "فِي الْبَيْتِ نَظَرَتْ لَيْلَى إِلَى التَّقْوِيمِ وَقَالَتْ: عَشَرَةُ أَشْهُرٍ مَرَّتْ مِثْلَ يَوْمٍ وَاحِدٍ. وَفِي سِبْتَمْبِرَ الْقَادِمِ: مَدْرَسَةٌ جَدِيدَةٌ!",
+      "plain": "في البيت نظرت ليلى إلى التقويم وقالت: عشرة أشهر مرت مثل يوم واحد. وفي سبتمبر القادم: مدرسة جديدة!",
+      "en": [
+        "At home Layla looked at the calendar and said: ten months have passed like one day. And next September: a new school!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000125",
+        "w-000088",
+        "w-000160",
+        "w-000161",
+        "w-000726",
+        "w-000104",
+        "w-000297",
+        "w-000684",
+        "w-000846",
+        "w-000359",
+        "w-000040",
+        "w-000288",
+        "w-000719",
+        "w-000729",
+        "w-000148",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u144.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008680",
+        "x-0008681",
+        "x-0008682",
+        "x-0008683",
+        "x-0008684",
+        "x-0008685",
+        "x-0008686",
+        "x-0008687",
+        "x-0008688"
+      ]
+    },
+    {
+      "id": "u144.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008689",
+        "x-0008690",
+        "x-0008691",
+        "x-0008692",
+        "x-0008693",
+        "x-0008694",
+        "x-0008695",
+        "x-0008696",
+        "x-0008697"
+      ]
+    },
+    {
+      "id": "u144.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008698",
+        "x-0008699",
+        "x-0008700",
+        "x-0008701",
+        "x-0008702",
+        "x-0008703",
+        "x-0008704",
+        "x-0008705",
+        "x-0008706"
+      ]
+    },
+    {
+      "id": "u144.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008707",
+        "x-0008708",
+        "x-0008709",
+        "x-0008710",
+        "x-0008711",
+        "x-0008712",
+        "x-0008713",
+        "x-0008714",
+        "x-0008715"
+      ]
+    },
+    {
+      "id": "u144.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008716",
+        "x-0008717",
+        "x-0008718",
+        "x-0008719",
+        "x-0008720",
+        "x-0008721",
+        "x-0008722",
+        "x-0008723"
+      ]
+    },
+    {
+      "id": "u144.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008724",
+        "x-0008725",
+        "x-0008726",
+        "x-0008727",
+        "x-0008728",
+        "x-0008729",
+        "x-0008730",
+        "x-0008731"
+      ]
+    },
+    {
+      "id": "u144.7",
+      "title": "Story: The school year",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008732",
+        "x-0008733",
+        "x-0008734",
+        "x-0008735",
+        "x-0008736",
+        "x-0008737",
+        "x-0008738",
+        "x-0008739",
+        "x-0008740"
+      ]
+    },
+    {
+      "id": "u144.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0008741",
+        "x-0008742",
+        "x-0008743",
+        "x-0008744",
+        "x-0008745",
+        "x-0008746",
+        "x-0008747",
+        "x-0008748",
+        "x-0008749",
+        "x-0008750"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0008680",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001827",
+        "options": [
+          "to do with school or study",
+          "ship",
+          "cabin"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008681",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دِرَاسِيّ",
+        "word": "w-001827",
+        "prompt": "meaning",
+        "extra": [
+          "دَّ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008682",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001828",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001828",
+        "options": [
+          "stage",
+          "town wall",
+          "researcher"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008683",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001828",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرْحَلَة",
+        "word": "w-001828",
+        "prompt": "meaning",
+        "extra": [
+          "ف",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008684",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001829",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001829",
+        "options": [
+          "enrolment",
+          "he beat (in a race)",
+          "November"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008685",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001829",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَسْجِيل",
+        "word": "w-001829",
+        "prompt": "meaning",
+        "extra": [
+          "طِّ",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008686",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001830",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001830",
+        "options": [
+          "graduation",
+          "pyjamas",
+          "pain"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008687",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001830",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَخَرُّج",
+        "word": "w-001830",
+        "prompt": "meaning",
+        "extra": [
+          "غْ",
+          "ضَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008688",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001831",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001831",
+        "options": [
+          "year",
+          "thirsty",
+          "grandmother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008689",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001831",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَام",
+        "word": "w-001831",
+        "prompt": "meaning",
+        "extra": [
+          "س",
+          "ضِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008690",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001832",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001832",
+        "options": [
+          "yearly",
+          "principal",
+          "school (describing word)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008691",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001832",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَنَوِيّ",
+        "word": "w-001832",
+        "prompt": "meaning",
+        "extra": [
+          "مُ",
+          "لِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008692",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001833",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001833",
+        "options": [
+          "monthly",
+          "curtain",
+          "peace"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008693",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001833",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَهْرِيّ",
+        "word": "w-001833",
+        "prompt": "meaning",
+        "extra": [
+          "جَّ",
+          "رّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008694",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001834",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001834",
+        "options": [
+          "weekly",
+          "bucket",
+          "watermelon"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008695",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001834",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُسْبُوعِيّ",
+        "word": "w-001834",
+        "prompt": "meaning",
+        "extra": [
+          "بِ",
+          "يً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008696",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001835",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001835",
+        "options": [
+          "daily",
+          "article",
+          "perfume"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008697",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001835",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "يَوْمِيّ",
+        "word": "w-001835",
+        "prompt": "meaning",
+        "extra": [
+          "ءَ",
+          "ضْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008698",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001836",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001836",
+        "options": [
+          "of the common-era calendar",
+          "excited",
+          "until"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008699",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001836",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِيلَادِيّ",
+        "word": "w-001836",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "بَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008700",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001837",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001837",
+        "options": [
+          "of the Hijri calendar",
+          "frame",
+          "town wall"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008701",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001837",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هِجْرِيّ",
+        "word": "w-001837",
+        "prompt": "meaning",
+        "extra": [
+          "قّ",
+          "ء"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008702",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001838",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001838",
+        "options": [
+          "primary (school)",
+          "he got sick",
+          "needed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008703",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001838",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ابْتِدَائِيّ",
+        "word": "w-001838",
+        "prompt": "meaning",
+        "extra": [
+          "طِّ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008704",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001839",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001839",
+        "options": [
+          "secondary (school)",
+          "breath",
+          "he wove"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008705",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001839",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثَانَوِيّ",
+        "word": "w-001839",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "لّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008706",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001840",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001840",
+        "options": [
+          "kindergarten",
+          "brush",
+          "unknown"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008707",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001840",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَوْضَة",
+        "word": "w-001840",
+        "prompt": "meaning",
+        "extra": [
+          "آ",
+          "حُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008708",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001841",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001841",
+        "options": [
+          "opening",
+          "he took",
+          "except"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008709",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001841",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "افْتِتَاح",
+        "word": "w-001841",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "نّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008710",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001842",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001842",
+        "options": [
+          "the early part (of)",
+          "he breathed",
+          "night"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008711",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001842",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَوَائِل",
+        "word": "w-001842",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008712",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001843",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001843",
+        "options": [
+          "the last part (of)",
+          "last",
+          "book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008713",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001843",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَوَاخِر",
+        "word": "w-001843",
+        "prompt": "meaning",
+        "extra": [
+          "دَ",
+          "قًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008714",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001844",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001844",
+        "options": [
+          "place",
+          "closing",
+          "dinar (money)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008715",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001844",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرْتَبَة",
+        "word": "w-001844",
+        "prompt": "meaning",
+        "extra": [
+          "طُ",
+          "يُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008716",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002554",
+        "options": [
+          "The school year begins on the first of September.",
+          "This is a yearly celebration.",
+          "The weekly timetable is on the wall."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008717",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000639",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002555",
+        "options": [
+          "The holiday is on the fifth of January.",
+          "The weekly timetable is on the wall.",
+          "May you be well every year!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008718",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002556",
+        "options": [
+          "Sami is in the third class and Layla is in the sixth class.",
+          "Eid is a happy occasion.",
+          "Today is the tenth of May."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008719",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002557",
+        "options": [
+          "Today is the tenth of May.",
+          "This is the ninth day of the trip.",
+          "The graduation party is in early July."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008720",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000017",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002558",
+        "options": [
+          "The seventh lesson is easier than the eighth lesson.",
+          "The school year begins on the first of September.",
+          "Eid is a happy occasion."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008721",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002559",
+        "options": [
+          "This is the ninth day of the trip.",
+          "May you be well every year!",
+          "Sami is in the third class and Layla is in the sixth class."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008722",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001828",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002560",
+        "options": [
+          "The primary stage is six years.",
+          "Sami is in the third class and Layla is in the sixth class.",
+          "May you be well every year!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008723",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001839",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002561",
+        "options": [
+          "My big brother is at secondary school.",
+          "A quarter of the year has finished.",
+          "The opening of the new library is on Saturday."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008724",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002554"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008725",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000639",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002555"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008726",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002556"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008727",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002557"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008728",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000239",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002572",
+        "gap": 2,
+        "options": [
+          "سَعِيدَةٌ",
+          "الْقَادِمِ",
+          "دِيسَمْبِرَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008729",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000683",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002573",
+        "gap": 2,
+        "options": [
+          "السَّنَةِ",
+          "صَفٍّ",
+          "مَايُو"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008730",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001844",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002574",
+        "gap": 2,
+        "options": [
+          "بِالْمَرْتَبَةِ",
+          "هٰذِهِ",
+          "السَّادِسِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008731",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001831",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002575",
+        "gap": 1,
+        "options": [
+          "عَامٍ",
+          "بَدَأَتِ",
+          "جَاءَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008732",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002576",
+        "options": [
+          "On the first of September the school year began. Layla went into the sixth class, which is the last class in the primary stage.",
+          "In the first week the teacher hung the calendar on the wall and said: this is our year.",
+          "Then came the winter holiday: two weeks at the grandmother's house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008733",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002577",
+        "options": [
+          "In the first week the teacher hung the calendar on the wall and said: this is our year.",
+          "Layla took her certificate. Third place! The principal shook her hand and congratulated her.",
+          "In early June was the last test, and on the twentieth of it the graduation party."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008734",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002578",
+        "options": [
+          "On the tenth of October was the school trip to the forest.",
+          "On the first of September the school year began. Layla went into the sixth class, which is the last class in the primary stage.",
+          "Layla took her certificate. Third place! The principal shook her hand and congratulated her."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008735",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001843",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002579",
+        "options": [
+          "In late December came the first test. Layla was worried, but she passed.",
+          "In early June was the last test, and on the twentieth of it the graduation party.",
+          "On the first of September the school year began. Layla went into the sixth class, which is the last class in the primary stage."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008736",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002576",
+          "s-002577",
+          "s-002578",
+          "s-002579",
+          "s-002580",
+          "s-002581",
+          "s-002582",
+          "s-002583",
+          "s-002584",
+          "s-002585"
+        ],
+        "question": "When did the school year begin?",
+        "options": [
+          "On the first of September",
+          "On the tenth of October",
+          "In early June"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008737",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002576",
+          "s-002577",
+          "s-002578",
+          "s-002579",
+          "s-002580",
+          "s-002581",
+          "s-002582",
+          "s-002583",
+          "s-002584",
+          "s-002585"
+        ],
+        "question": "What happened on the tenth of October?",
+        "options": [
+          "The school trip to the forest",
+          "The first test",
+          "The graduation party"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008738",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002576",
+          "s-002577",
+          "s-002578",
+          "s-002579",
+          "s-002580",
+          "s-002581",
+          "s-002582",
+          "s-002583",
+          "s-002584",
+          "s-002585"
+        ],
+        "question": "What did Layla do at the yearly celebration?",
+        "options": [
+          "She read her story to the whole school",
+          "She planted a tree",
+          "She took her certificate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008739",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002576",
+          "s-002577",
+          "s-002578",
+          "s-002579",
+          "s-002580",
+          "s-002581",
+          "s-002582",
+          "s-002583",
+          "s-002584",
+          "s-002585"
+        ],
+        "question": "What place did Layla get?",
+        "options": [
+          "Third",
+          "First",
+          "Tenth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008740",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001827",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002576",
+          "s-002577",
+          "s-002578",
+          "s-002579",
+          "s-002580",
+          "s-002581",
+          "s-002582",
+          "s-002583",
+          "s-002584",
+          "s-002585"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008741",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001637",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001637",
+        "options": [
+          "delay",
+          "much loved",
+          "he ran"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008742",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001665",
+        "options": [
+          "it struck",
+          "during",
+          "burnt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008743",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001619",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001619",
+        "options": [
+          "he put in",
+          "pasture",
+          "age"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008744",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001653",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001653",
+        "options": [
+          "farming",
+          "trunk (of a tree)",
+          "walking"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008745",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002328",
+        "options": [
+          "Every week Sami planted one seedling by the road, and carried the water in a small bucket.",
+          "The farmer complained of the drought.",
+          "The father laughed a lot. As for the result, it was lovely: he went back home and ate breakfast with the family in peace."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008746",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002541",
+        "options": [
+          "Waiting for your reply.",
+          "The mother went to buy bread.",
+          "The seller closes the shop in the evening."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008747",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000724",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002284",
+        "options": [
+          "Yesterday I visited the desert, and today I am on a ship in a faraway sea.",
+          "After the rain, the whole road is mud.",
+          "The news made the whole family sad."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008748",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001601",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَافَعَ",
+        "word": "w-001601",
+        "prompt": "meaning",
+        "extra": [
+          "نُ",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008749",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001773",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذَكَاء",
+        "word": "w-001773",
+        "prompt": "meaning",
+        "extra": [
+          "نً",
+          "لُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008750",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001807",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِلَّا",
+        "word": "w-001807",
+        "prompt": "meaning",
+        "extra": [
+          "وَ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

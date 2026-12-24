@@ -1,0 +1,2178 @@
+{
+  "id": "u135",
+  "section": 5,
+  "title": "Review: verb families",
+  "goal": "Read a story that uses the three verb families and the action nouns.",
+  "guide": "This unit brings back the doubled-middle family (أَجَّلَ, هَنَّأَ), the long-ا family (نَاقَشَ, لَاحَظَ) and the أَ family (أَخْرَجَ, أَدْرَكَ).\n\nFive new words help tell the story: عَقْرَبٌ, the hand of a clock (the same word means a scorpion); دَقَّ, \"it struck\"; تُرْسٌ, a cog; تَحَرَّكَ, \"it moved\"; and سَاعَاتِيٌّ, a clockmaker.\n\nIn the timed reading, read the story aloud twice.",
+  "lamp": "★",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001664",
+      "w-001665",
+      "w-001666",
+      "w-001667",
+      "w-001668"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002288",
+      "ar": "عَقْرَبُ السَّاعَةِ الصَّغِيرُ عَلَى الرَّقْمِ ثَلَاثَةٍ.",
+      "plain": "عقرب الساعة الصغير على الرقم ثلاثة.",
+      "en": [
+        "The small hand of the clock is on the number three."
+      ],
+      "words": [
+        "w-001664",
+        "w-000225",
+        "w-000108",
+        "w-000155",
+        "w-000603",
+        "w-000290"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002289",
+      "ar": "دَقَّتِ السَّاعَةُ خَمْسَ مَرَّاتٍ.",
+      "plain": "دقت الساعة خمس مرات.",
+      "en": [
+        "The clock struck five times."
+      ],
+      "words": [
+        "w-001665",
+        "w-000225",
+        "w-000292",
+        "w-000898"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002290",
+      "ar": "فِي السَّاعَةِ الْقَدِيمَةِ تُرْسٌ صَغِيرٌ وَتُرْسٌ كَبِيرٌ.",
+      "plain": "في الساعة القديمة ترس صغير وترس كبير.",
+      "en": [
+        "In the old clock are a small cog and a big cog."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000142",
+        "w-001666",
+        "w-000108",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002291",
+      "ar": "تَحَرَّكَ الْقِطَارُ بِهُدُوءٍ.",
+      "plain": "تحرك القطار بهدوء.",
+      "en": [
+        "The train moved off quietly."
+      ],
+      "words": [
+        "w-001667",
+        "w-000848",
+        "w-000761"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002292",
+      "ar": "أَصْلَحَ السَّاعَاتِيُّ سَاعَةَ جَدِّي.",
+      "plain": "أصلح الساعاتي ساعة جدي.",
+      "en": [
+        "The clockmaker fixed my grandfather's watch."
+      ],
+      "words": [
+        "w-001015",
+        "w-001668",
+        "w-000225",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002293",
+      "ar": "فِي مَيْدَانِ الْمَدِينَةِ بُرْجٌ قَدِيمٌ، وَفِي الْبُرْجِ سَاعَةٌ كَبِيرَةٌ.",
+      "plain": "في ميدان المدينة برج قديم، وفي البرج ساعة كبيرة.",
+      "en": [
+        "In the town square is an old tower, and in the tower is a big clock."
+      ],
+      "words": [
+        "w-000110",
+        "w-000835",
+        "w-000152",
+        "w-000837",
+        "w-000142",
+        "w-000225",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002294",
+      "ar": "كُلَّ سَاعَةٍ تَدُقُّ السَّاعَةُ، وَيَسْمَعُ كُلُّ النَّاسِ صَوْتَهَا.",
+      "plain": "كل ساعة تدق الساعة، ويسمع كل الناس صوتها.",
+      "en": [
+        "Every hour the clock strikes, and all the people hear its sound."
+      ],
+      "words": [
+        "w-000358",
+        "w-000225",
+        "w-001665",
+        "w-000749",
+        "w-000338",
+        "w-000612"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002295",
+      "ar": "فِي يَوْمٍ مِنَ الْأَيَّامِ تَوَقَّفَتِ السَّاعَةُ. الْعَقْرَبُ الْكَبِيرُ لَا يَتَحَرَّكُ.",
+      "plain": "في يوم من الأيام توقفت الساعة. العقرب الكبير لا يتحرك.",
+      "en": [
+        "One day the clock stopped. The big hand does not move."
+      ],
+      "words": [
+        "w-000110",
+        "w-000040",
+        "w-000018",
+        "w-000866",
+        "w-000225",
+        "w-001664",
+        "w-000107",
+        "w-000175",
+        "w-001667"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002296",
+      "ar": "تَأَخَّرَ الْخَبَّازُ، وَتَأَخَّرَتِ الْحَافِلَةُ، وَأَجَّلَ الْمُدِيرُ الِامْتِحَانَ.",
+      "plain": "تأخر الخباز، وتأخرت الحافلة، وأجل المدير الامتحان.",
+      "en": [
+        "The baker was late, the bus was late, and the principal put off the test."
+      ],
+      "words": [
+        "w-000709",
+        "w-000328",
+        "w-000669",
+        "w-001576",
+        "w-000335",
+        "w-000617"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002297",
+      "ar": "نَاقَشَ النَّاسُ الْمُشْكِلَةَ فِي الْمَيْدَانِ. قَالَ وَاحِدٌ: نَشْتَرِي سَاعَةً جَدِيدَةً! قَالَ آخَرُ: هٰذَا غَالٍ جِدًّا.",
+      "plain": "ناقش الناس المشكلة في الميدان. قال واحد: نشتري ساعة جديدة! قال آخر: هذا غال جدا.",
+      "en": [
+        "The people discussed the problem in the square. One said: we buy a new clock! Another said: that is very expensive."
+      ],
+      "words": [
+        "w-001590",
+        "w-000338",
+        "w-000923",
+        "w-000110",
+        "w-000835",
+        "w-000104",
+        "w-000288",
+        "w-000521",
+        "w-000225",
+        "w-000141",
+        "w-000167",
+        "w-000197",
+        "w-001494",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002298",
+      "ar": "ثُمَّ وَصَلَ سَاعَاتِيٌّ عَجُوزٌ وَمَعَهُ حَفِيدَتُهُ لَيْلَى.",
+      "plain": "ثم وصل ساعاتي عجوز ومعه حفيدته ليلى.",
+      "en": [
+        "Then an elderly clockmaker arrived with his granddaughter Layla."
+      ],
+      "words": [
+        "w-000189",
+        "w-000196",
+        "w-001668",
+        "w-000350",
+        "w-000036",
+        "w-000347",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002299",
+      "ar": "فَحَصَ السَّاعَاتِيُّ السَّاعَةَ لِسَاعَاتٍ، لٰكِنْ لَمْ يُدْرِكِ السَّبَبَ.",
+      "plain": "فحص الساعاتي الساعة لساعات، لكن لم يدرك السبب.",
+      "en": [
+        "The clockmaker examined the clock for hours, but he did not work out the reason."
+      ],
+      "words": [
+        "w-000802",
+        "w-001668",
+        "w-000225",
+        "w-000200",
+        "w-001056",
+        "w-001628",
+        "w-001638"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002300",
+      "ar": "لَاحَظَتْ لَيْلَى شَيْئًا صَغِيرًا بَيْنَ تُرْسٍ وَتُرْسٍ: عُشَّ طَائِرٍ!",
+      "plain": "لاحظت ليلى شيئا صغيرا بين ترس وترس: عش طائر!",
+      "en": [
+        "Layla noticed something small between one cog and another: a bird's nest!"
+      ],
+      "words": [
+        "w-001592",
+        "w-000160",
+        "w-000380",
+        "w-000108",
+        "w-000218",
+        "w-001666",
+        "w-000957",
+        "w-000249"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002301",
+      "ar": "أَخْرَجَ السَّاعَاتِيُّ الْعُشَّ بِهُدُوءٍ وَوَضَعَهُ عَلَى شَجَرَةٍ قَرِيبَةٍ.",
+      "plain": "أخرج الساعاتي العش بهدوء ووضعه على شجرة قريبة.",
+      "en": [
+        "The clockmaker took the nest out gently and put it in a nearby tree."
+      ],
+      "words": [
+        "w-001618",
+        "w-001668",
+        "w-000957",
+        "w-000761",
+        "w-000286",
+        "w-000155",
+        "w-000043",
+        "w-000145"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002302",
+      "ar": "تَحَرَّكَ الْعَقْرَبُ، وَدَقَّتِ السَّاعَةُ! قَالَ السَّاعَاتِيُّ: هَنِّئُوا لَيْلَى! مُلَاحَظَةٌ صَغِيرَةٌ أَصْلَحَتْ سَاعَةً كَبِيرَةً.",
+      "plain": "تحرك العقرب، ودقت الساعة! قال الساعاتي: هنئوا ليلى! ملاحظة صغيرة أصلحت ساعة كبيرة.",
+      "en": [
+        "The hand moved, and the clock struck! The clockmaker said: congratulate Layla! One small remark fixed a big clock."
+      ],
+      "words": [
+        "w-001667",
+        "w-001664",
+        "w-001665",
+        "w-000225",
+        "w-000104",
+        "w-001668",
+        "w-001575",
+        "w-000160",
+        "w-001581",
+        "w-000108",
+        "w-001015",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u135.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008023",
+        "x-0008024",
+        "x-0008025",
+        "x-0008026",
+        "x-0008027",
+        "x-0008028",
+        "x-0008029",
+        "x-0008030",
+        "x-0008031",
+        "x-0008032"
+      ]
+    },
+    {
+      "id": "u135.2",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0008033",
+        "x-0008034",
+        "x-0008035",
+        "x-0008036",
+        "x-0008037",
+        "x-0008038",
+        "x-0008039",
+        "x-0008040",
+        "x-0008041",
+        "x-0008042"
+      ]
+    },
+    {
+      "id": "u135.3",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0008043",
+        "x-0008044",
+        "x-0008045",
+        "x-0008046",
+        "x-0008047",
+        "x-0008048",
+        "x-0008049",
+        "x-0008050",
+        "x-0008051",
+        "x-0008052"
+      ]
+    },
+    {
+      "id": "u135.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008053",
+        "x-0008054",
+        "x-0008055",
+        "x-0008056",
+        "x-0008057",
+        "x-0008058",
+        "x-0008059"
+      ]
+    },
+    {
+      "id": "u135.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008060",
+        "x-0008061",
+        "x-0008062",
+        "x-0008063",
+        "x-0008064",
+        "x-0008065"
+      ]
+    },
+    {
+      "id": "u135.6",
+      "title": "Story: The broken clock",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008066",
+        "x-0008067",
+        "x-0008068",
+        "x-0008069",
+        "x-0008070",
+        "x-0008071",
+        "x-0008072",
+        "x-0008073",
+        "x-0008074",
+        "x-0008075"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0008023",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001664",
+        "options": [
+          "hand (of a clock)",
+          "driver",
+          "alley"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008024",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَقْرَب",
+        "word": "w-001664",
+        "prompt": "meaning",
+        "extra": [
+          "حْ",
+          "بْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008025",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001665",
+        "options": [
+          "it struck",
+          "lift",
+          "dear"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008026",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَقَّ",
+        "word": "w-001665",
+        "prompt": "meaning",
+        "extra": [
+          "ه",
+          "مً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008027",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001666",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001666",
+        "options": [
+          "cog",
+          "screen",
+          "five"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008028",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001666",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تُرْس",
+        "word": "w-001666",
+        "prompt": "meaning",
+        "extra": [
+          "ئَ",
+          "غ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008029",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001667",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001667",
+        "options": [
+          "it moved",
+          "he stopped",
+          "riyal (money)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008030",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001667",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَحَرَّكَ",
+        "word": "w-001667",
+        "prompt": "meaning",
+        "extra": [
+          "وْ",
+          "سُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008031",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001668",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001668",
+        "options": [
+          "clockmaker",
+          "he gave",
+          "earth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008032",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001668",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَاعَاتِيّ",
+        "word": "w-001668",
+        "prompt": "meaning",
+        "extra": [
+          "ذَّ",
+          "لً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008033",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001619",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001619",
+        "options": [
+          "he put in",
+          "where",
+          "after"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008034",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001629",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001629",
+        "options": [
+          "he received",
+          "clothes",
+          "purple"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008035",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001573",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001573",
+        "options": [
+          "he believed",
+          "reader",
+          "seventh"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008036",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001650",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001650",
+        "options": [
+          "watching",
+          "he rode",
+          "he drove"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008037",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000200",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002246",
+        "options": [
+          "But the uncle made a mistake: he wrote a wrong house number.",
+          "Layla got a certificate at the end of the year.",
+          "After the break he reminds the pupils about the homework."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008038",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001254",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002258",
+        "options": [
+          "No eating or drinking in the library.",
+          "Did you like the party?",
+          "Sami did not believe the news."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008039",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000146",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002200",
+        "options": [
+          "Thank you for the help!",
+          "Did you like the party?",
+          "At the door he handed her the bag. She said: thank you! Wait a moment."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008040",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001615",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَعْلَنَ",
+        "word": "w-001615",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "كَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008041",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001633",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُرْس",
+        "word": "w-001633",
+        "prompt": "meaning",
+        "extra": [
+          "ب",
+          "ن"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008042",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001649",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَفْكِير",
+        "word": "w-001649",
+        "prompt": "meaning",
+        "extra": [
+          "هَ",
+          "جِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008043",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001609",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001609",
+        "options": [
+          "things",
+          "state",
+          "turn!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008044",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001627",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001627",
+        "options": [
+          "he gave as a gift",
+          "project",
+          "behind"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008045",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001645",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001645",
+        "options": [
+          "learning by heart",
+          "he chose",
+          "Adam (a boy's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008046",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001578",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001578",
+        "options": [
+          "he tore",
+          "slippery",
+          "I was"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008047",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000173",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002182",
+        "options": [
+          "Layla asked: are you tired, Dad?",
+          "She gave him a small cake.",
+          "The mountain trip is a big adventure."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008048",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000724",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002284",
+        "options": [
+          "Yesterday I visited the desert, and today I am on a ship in a faraway sea.",
+          "Layla handed the old lady her walking stick.",
+          "My father teaches the Arabic language."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008049",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001578",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002166",
+        "options": [
+          "The child tore a page from the notebook.",
+          "This address is wrong.",
+          "She said: I do not want to trouble you, my boy."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008050",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001640",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَشْي",
+        "word": "w-001640",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "ذِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008051",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001624",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَحْزَنَ",
+        "word": "w-001624",
+        "prompt": "meaning",
+        "extra": [
+          "وِ",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008052",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001635",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُرْسِل",
+        "word": "w-001635",
+        "prompt": "meaning",
+        "extra": [
+          "ف",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008053",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002288",
+        "options": [
+          "The small hand of the clock is on the number three.",
+          "In the old clock are a small cog and a big cog.",
+          "The clock struck five times."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008054",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002289",
+        "options": [
+          "The clock struck five times.",
+          "In the old clock are a small cog and a big cog.",
+          "The clockmaker fixed my grandfather's watch."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008055",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001666",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002290",
+        "options": [
+          "In the old clock are a small cog and a big cog.",
+          "The small hand of the clock is on the number three.",
+          "The clockmaker fixed my grandfather's watch."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008056",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001667",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002291",
+        "options": [
+          "The train moved off quietly.",
+          "The clock struck five times.",
+          "The small hand of the clock is on the number three."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008057",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001668",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002292",
+        "options": [
+          "The clockmaker fixed my grandfather's watch.",
+          "The train moved off quietly.",
+          "The clock struck five times."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008058",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002288"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008059",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002289"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008060",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001666",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002290"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008061",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001667",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002291"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008062",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002289",
+        "gap": 0,
+        "options": [
+          "دَقَّتِ",
+          "الْمُشْكِلَةَ",
+          "وَصَلَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008063",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001666",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002290",
+        "gap": 3,
+        "options": [
+          "تُرْسٌ",
+          "نَشْتَرِي",
+          "كَبِيرَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008064",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001667",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002291",
+        "gap": 0,
+        "options": [
+          "تَحَرَّكَ",
+          "وَاحِدٌ",
+          "صَغِيرَةٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008065",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001668",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002292",
+        "gap": 1,
+        "options": [
+          "السَّاعَاتِيُّ",
+          "الْمَدِينَةِ",
+          "مِنَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008066",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002293",
+        "options": [
+          "In the town square is an old tower, and in the tower is a big clock.",
+          "The clockmaker examined the clock for hours, but he did not work out the reason.",
+          "The people discussed the problem in the square. One said: we buy a new clock! Another said: that is very expensive."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008067",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001665",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002294",
+        "options": [
+          "Every hour the clock strikes, and all the people hear its sound.",
+          "The clockmaker examined the clock for hours, but he did not work out the reason.",
+          "The clockmaker took the nest out gently and put it in a nearby tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008068",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002295",
+        "options": [
+          "One day the clock stopped. The big hand does not move.",
+          "Every hour the clock strikes, and all the people hear its sound.",
+          "The people discussed the problem in the square. One said: we buy a new clock! Another said: that is very expensive."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008069",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000709",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002296",
+        "options": [
+          "The baker was late, the bus was late, and the principal put off the test.",
+          "The clockmaker examined the clock for hours, but he did not work out the reason.",
+          "The hand moved, and the clock struck! The clockmaker said: congratulate Layla! One small remark fixed a big clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008070",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ],
+        "question": "What happened when the clock stopped?",
+        "options": [
+          "People and buses were late",
+          "Nobody noticed",
+          "The tower fell down"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008071",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ],
+        "question": "Why did the people not buy a new clock?",
+        "options": [
+          "It was very expensive",
+          "They did not want one",
+          "The shop was closed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008072",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ],
+        "question": "What had stopped the clock?",
+        "options": [
+          "A bird's nest between the cogs",
+          "A broken hand",
+          "Old oil"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008073",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ],
+        "question": "Who found the reason?",
+        "options": [
+          "Layla",
+          "The clockmaker",
+          "The baker"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008074",
+      "type": "timed-reading",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008075",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001664",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002293",
+          "s-002294",
+          "s-002295",
+          "s-002296",
+          "s-002297",
+          "s-002298",
+          "s-002299",
+          "s-002300",
+          "s-002301",
+          "s-002302"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

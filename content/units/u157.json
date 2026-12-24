@@ -1,0 +1,3441 @@
+{
+  "id": "u157",
+  "section": 6,
+  "title": "A mystery",
+  "goal": "Read a mystery and find the clues in the text.",
+  "guide": "A mystery story asks a question at the start and answers it at the end. In between, the writer hides clues.\n\nA clue is a small detail that does not seem to matter. A window that is open. A feather. A scratch. When a mystery tells you something small, remember it.\n\nMysteries also give you false trails. Someone is accused, and then turns out to be innocent. Notice the words: المتهم, \"the accused\", بريء, \"innocent\", أنكر, \"he denied\", اعترف, \"he admitted\".\n\nRead like the detective in the story. After each part, stop and ask: what do I know now? Who could it be? Then read on and see whether you were right.",
+  "lamp": "لغز",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002039",
+      "w-002040",
+      "w-002041",
+      "w-002042",
+      "w-002043",
+      "w-002044",
+      "w-002045",
+      "w-002046",
+      "w-002047",
+      "w-002048",
+      "w-002049",
+      "w-002050",
+      "w-002051",
+      "w-002052",
+      "w-002053",
+      "w-002054",
+      "w-002055",
+      "w-002056"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002948",
+      "ar": "فَتَّشَ سَامِي كُلَّ غُرْفَةٍ فِي الْبَيْتِ.",
+      "plain": "فتش سامي كل غرفة في البيت.",
+      "en": [
+        "Sami searched every room in the house."
+      ],
+      "words": [
+        "w-002039",
+        "w-000112",
+        "w-000358",
+        "w-000151",
+        "w-000110",
+        "w-000125"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002949",
+      "ar": "عَلَى الزُّجَاجِ بَصْمَةُ يَدٍ صَغِيرَةٍ.",
+      "plain": "على الزجاج بصمة يد صغيرة.",
+      "en": [
+        "On the glass is the print of a small hand."
+      ],
+      "words": [
+        "w-000155",
+        "w-001000",
+        "w-002040",
+        "w-000034",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002950",
+      "ar": "شَكَّتِ الْمُعَلِّمَةُ فِي الْجَوَابِ.",
+      "plain": "شكت المعلمة في الجواب.",
+      "en": [
+        "The teacher doubted the answer."
+      ],
+      "words": [
+        "w-002041",
+        "w-000134",
+        "w-000110",
+        "w-000613"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002951",
+      "ar": "الْقِطُّ هُوَ الْمُتَّهَمُ الْأَوَّلُ.",
+      "plain": "القط هو المتهم الأول.",
+      "en": [
+        "The cat is the first suspect."
+      ],
+      "words": [
+        "w-000133",
+        "w-000032",
+        "w-002042",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002952",
+      "ar": "الْقِطُّ بَرِيءٌ، لَمْ يَأْكُلْ شَيْئًا.",
+      "plain": "القط بريء، لم يأكل شيئا.",
+      "en": [
+        "The cat is innocent",
+        " it did not eat anything."
+      ],
+      "words": [
+        "w-000133",
+        "w-002043",
+        "w-001056",
+        "w-000044",
+        "w-000380"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002953",
+      "ar": "اعْتَرَفَ الْوَلَدُ بِالْخَطَأِ.",
+      "plain": "اعترف الولد بالخطأ.",
+      "en": [
+        "The boy admitted the mistake."
+      ],
+      "words": [
+        "w-002044",
+        "w-000021",
+        "w-000615"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002954",
+      "ar": "كَذَبَ اللِّصُّ عَلَى الْحَارِسِ.",
+      "plain": "كذب اللص على الحارس.",
+      "en": [
+        "The thief lied to the guard."
+      ],
+      "words": [
+        "w-002045",
+        "w-000998",
+        "w-000155",
+        "w-000654"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002955",
+      "ar": "نَظَرَ الْمُحَقِّقُ إِلَى الْبَصْمَةِ بِعَدَسَةٍ مُكَبِّرَةٍ.",
+      "plain": "نظر المحقق إلى البصمة بعدسة مكبرة.",
+      "en": [
+        "The detective looked at the print with a magnifying lens."
+      ],
+      "words": [
+        "w-000088",
+        "w-001275",
+        "w-000161",
+        "w-002040",
+        "w-002046",
+        "w-002047"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002956",
+      "ar": "مَنْ سَرَقَ الْكَعْكَةَ؟",
+      "plain": "من سرق الكعكة؟",
+      "en": [
+        "Who stole the cake?"
+      ],
+      "words": [
+        "w-000235",
+        "w-002048",
+        "w-000533"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002957",
+      "ar": "يُحِبُّ هٰذَا الطَّائِرُ كُلَّ شَيْءٍ لَامِعٍ.",
+      "plain": "يحب هذا الطائر كل شيء لامع.",
+      "en": [
+        "This bird loves everything shiny."
+      ],
+      "words": [
+        "w-000543",
+        "w-000197",
+        "w-000249",
+        "w-000358",
+        "w-000380",
+        "w-002049"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002958",
+      "ar": "عَلَى الطَّاوِلَةِ خَدْشٌ جَدِيدٌ.",
+      "plain": "على الطاولة خدش جديد.",
+      "en": [
+        "On the table is a new scratch."
+      ],
+      "words": [
+        "w-000155",
+        "w-000223",
+        "w-002050",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002959",
+      "ar": "تَتَبَّعَ الصَّيَّادُ أَثَرَ الْأَرْنَبِ.",
+      "plain": "تتبع الصياد أثر الأرنب.",
+      "en": [
+        "The hunter followed the rabbit's track."
+      ],
+      "words": [
+        "w-002051",
+        "w-001223",
+        "w-001849",
+        "w-000046"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002960",
+      "ar": "كَتَبَتْ لَيْلَى كُلَّ تَفْصِيلٍ فِي دَفْتَرِهَا.",
+      "plain": "كتبت ليلى كل تفصيل في دفترها.",
+      "en": [
+        "Layla wrote every detail in her notebook."
+      ],
+      "words": [
+        "w-000005",
+        "w-000160",
+        "w-000358",
+        "w-002052",
+        "w-000110",
+        "w-000273"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002961",
+      "ar": "أَنْكَرَ الْوَلَدُ أَنَّهُ كَسَرَ الْكُوبَ.",
+      "plain": "أنكر الولد أنه كسر الكوب.",
+      "en": [
+        "The boy denied that he broke the cup."
+      ],
+      "words": [
+        "w-002053",
+        "w-000021",
+        "w-001109",
+        "w-000014",
+        "w-000478"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002962",
+      "ar": "هٰذِهِ هِيَ الْحَقِيقَةُ.",
+      "plain": "هذه هي الحقيقة.",
+      "en": [
+        "This is the truth."
+      ],
+      "words": [
+        "w-000198",
+        "w-000202",
+        "w-001001"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002963",
+      "ar": "الْفَانُوسُ مَفْقُودٌ مُنْذُ أَمْسِ.",
+      "plain": "الفانوس مفقود منذ أمس.",
+      "en": [
+        "The lantern has been missing since yesterday."
+      ],
+      "words": [
+        "w-001339",
+        "w-000450",
+        "w-001152",
+        "w-000724"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002964",
+      "ar": "وَجَدْتُ رِيشَةً سَوْدَاءَ عَلَى النَّافِذَةِ.",
+      "plain": "وجدت ريشة سوداء على النافذة.",
+      "en": [
+        "I found a black feather on the window."
+      ],
+      "words": [
+        "w-000025",
+        "w-002054",
+        "w-000256",
+        "w-000155",
+        "w-000224"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002965",
+      "ar": "فِي الشَّجَرَةِ عُشٌّ كَبِيرٌ.",
+      "plain": "في الشجرة عش كبير.",
+      "en": [
+        "In the tree is a big nest."
+      ],
+      "words": [
+        "w-000110",
+        "w-000043",
+        "w-000957",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002966",
+      "ar": "لَمَعَ الْخَاتَمُ فِي الشَّمْسِ.",
+      "plain": "لمع الخاتم في الشمس.",
+      "en": [
+        "The ring shone in the sun."
+      ],
+      "words": [
+        "w-002055",
+        "w-000373",
+        "w-000110",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002967",
+      "ar": "عَلَى الْقَمِيصِ بُقْعَةُ حِبْرٍ.",
+      "plain": "على القميص بقعة حبر.",
+      "en": [
+        "On the shirt is a spot of ink."
+      ],
+      "words": [
+        "w-000155",
+        "w-000366",
+        "w-001073",
+        "w-001185"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002968",
+      "ar": "مَا نَتِيجَةُ الِامْتِحَانِ؟",
+      "plain": "ما نتيجة الامتحان؟",
+      "en": [
+        "What is the result of the test?"
+      ],
+      "words": [
+        "w-000221",
+        "w-001734",
+        "w-000617"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002969",
+      "ar": "الْمُحَقِّقُ رَجُلٌ دَقِيقٌ.",
+      "plain": "المحقق رجل دقيق.",
+      "en": [
+        "The detective is a careful man."
+      ],
+      "words": [
+        "w-001275",
+        "w-000023",
+        "w-000488"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002970",
+      "ar": "صَدَّقَتِ الْأُمُّ كَلَامَ ابْنِهَا.",
+      "plain": "صدقت الأم كلام ابنها.",
+      "en": [
+        "The mother believed what her son said."
+      ],
+      "words": [
+        "w-001573",
+        "w-000131",
+        "w-000178",
+        "w-000192"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002971",
+      "ar": "لِكُلِّ مُشْكِلَةٍ سَبَبٌ.",
+      "plain": "لكل مشكلة سبب.",
+      "en": [
+        "Every problem has a cause."
+      ],
+      "words": [
+        "w-000358",
+        "w-000923",
+        "w-001638"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002972",
+      "ar": "الْعَقْعَقُ طَائِرٌ أَسْوَدُ وَأَبْيَضُ.",
+      "plain": "العقعق طائر أسود وأبيض.",
+      "en": [
+        "The magpie is a black and white bird."
+      ],
+      "words": [
+        "w-002056",
+        "w-000249",
+        "w-000256",
+        "w-000084"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002973",
+      "ar": "هٰذَا خَطَأٌ صَغِيرٌ.",
+      "plain": "هذا خطأ صغير.",
+      "en": [
+        "This is a small mistake."
+      ],
+      "words": [
+        "w-000197",
+        "w-000615",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002974",
+      "ar": "فِي صَبَاحِ يَوْمِ السَّبْتِ صَاحَ الْجَدُّ: أَيْنَ فَانُوسِي الصَّغِيرُ اللَّامِعُ؟ كَانَ عَلَى النَّافِذَةِ أَمْسِ!",
+      "plain": "في صباح يوم السبت صاح الجد: أين فانوسي الصغير اللامع؟ كان على النافذة أمس!",
+      "en": [
+        "On Saturday morning the grandfather called out: where is my small shiny lantern? It was on the window yesterday!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000209",
+        "w-000040",
+        "w-000539",
+        "w-001765",
+        "w-000132",
+        "w-000261",
+        "w-001339",
+        "w-000108",
+        "w-002049",
+        "w-001329",
+        "w-000155",
+        "w-000224",
+        "w-000724"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002975",
+      "ar": "قَالَتْ لَيْلَى: لَا تَقْلَقْ يَا جَدِّي. أَنَا الْمُحَقِّقَةُ! ثُمَّ أَحْضَرَتْ دَفْتَرًا وَعَدَسَةً مُكَبِّرَةً.",
+      "plain": "قالت ليلى: لا تقلق يا جدي. أنا المحققة! ثم أحضرت دفترا وعدسة مكبرة.",
+      "en": [
+        "Layla said: do not worry, Grandpa. I am the detective! Then she fetched a notebook and a magnifying lens."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-000175",
+        "w-000912",
+        "w-000316",
+        "w-000132",
+        "w-000203",
+        "w-001275",
+        "w-000189",
+        "w-000605",
+        "w-000273",
+        "w-002046",
+        "w-002047"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002976",
+      "ar": "الْمُتَّهَمُ الْأَوَّلُ: سَامِي. قَالَتْ: أَنْتَ تُحِبُّ الْفَوَانِيسَ! أَنْكَرَ سَامِي: كُنْتُ فِي الْمَلْعَبِ كُلَّ الْمَسَاءِ، وَعِنْدِي شَاهِدٌ: آدَمُ.",
+      "plain": "المتهم الأول: سامي. قالت: أنت تحب الفوانيس! أنكر سامي: كنت في الملعب كل المساء، وعندي شاهد: آدم.",
+      "en": [
+        "The first suspect: Sami. She said: you love lanterns! Sami denied it: I was at the playground all evening, and I have a witness: Adam."
+      ],
+      "words": [
+        "w-002042",
+        "w-000604",
+        "w-000112",
+        "w-000104",
+        "w-000204",
+        "w-000543",
+        "w-001339",
+        "w-002053",
+        "w-000019",
+        "w-000110",
+        "w-000091",
+        "w-000358",
+        "w-000174",
+        "w-000037",
+        "w-001214",
+        "w-000394"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002977",
+      "ar": "الْمُتَّهَمُ الثَّانِي: الْقِطُّ. لٰكِنَّ الْفَانُوسَ ثَقِيلٌ، وَالْقِطُّ لَا يَحْمِلُ شَيْئًا.",
+      "plain": "المتهم الثاني: القط. لكن الفانوس ثقيل، والقط لا يحمل شيئا.",
+      "en": [
+        "The second suspect: the cat. But the lantern is heavy, and the cat does not carry anything."
+      ],
+      "words": [
+        "w-002042",
+        "w-000686",
+        "w-000133",
+        "w-000200",
+        "w-001339",
+        "w-000277",
+        "w-000175",
+        "w-000468",
+        "w-000380"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002978",
+      "ar": "فَتَّشَتْ لَيْلَى الْغُرْفَةَ بِالْعَدَسَةِ. لَمْ تَكُنْ عَلَى الزُّجَاجِ بَصْمَةٌ. لٰكِنَّهَا وَجَدَتْ ثَلَاثَةَ تَفَاصِيلَ صَغِيرَةٍ.",
+      "plain": "فتشت ليلى الغرفة بالعدسة. لم تكن على الزجاج بصمة. لكنها وجدت ثلاثة تفاصيل صغيرة.",
+      "en": [
+        "Layla searched the room with the lens. There was no print on the glass. But she found three small details."
+      ],
+      "words": [
+        "w-002039",
+        "w-000160",
+        "w-000151",
+        "w-002046",
+        "w-001056",
+        "w-001329",
+        "w-000155",
+        "w-001000",
+        "w-002040",
+        "w-000200",
+        "w-000025",
+        "w-000290",
+        "w-002052",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002979",
+      "ar": "الْأَوَّلُ: النَّافِذَةُ مَفْتُوحَةٌ. الثَّانِي: خَدْشٌ صَغِيرٌ عَلَى الْخَشَبِ. الثَّالِثُ: رِيشَةٌ سَوْدَاءُ طَوِيلَةٌ.",
+      "plain": "الأول: النافذة مفتوحة. الثاني: خدش صغير على الخشب. الثالث: ريشة سوداء طويلة.",
+      "en": [
+        "The first: the window is open. The second: a small scratch on the wood. The third: a long black feather."
+      ],
+      "words": [
+        "w-000604",
+        "w-000224",
+        "w-001006",
+        "w-000686",
+        "w-002050",
+        "w-000108",
+        "w-000155",
+        "w-000063",
+        "w-000692",
+        "w-002054",
+        "w-000256",
+        "w-000191"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002980",
+      "ar": "قَالَ سَامِي: رِيشَةٌ؟ إِذَنِ اللِّصُّ طَائِرٌ! ضَحِكَتْ لَيْلَى: لَا أُصَدِّقُ ذٰلِكَ. لٰكِنَّ الْمُحَقِّقَ الدَّقِيقَ يَتَتَبَّعُ كُلَّ أَثَرٍ.",
+      "plain": "قال سامي: ريشة؟ إذن اللص طائر! ضحكت ليلى: لا أصدق ذلك. لكن المحقق الدقيق يتتبع كل أثر.",
+      "en": [
+        "Sami said: a feather? Then the thief is a bird! Layla laughed: I do not believe that. But the careful detective follows every trail."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-002054",
+        "w-001719",
+        "w-000998",
+        "w-000249",
+        "w-000081",
+        "w-000160",
+        "w-000175",
+        "w-001573",
+        "w-000199",
+        "w-000200",
+        "w-001275",
+        "w-000488",
+        "w-002051",
+        "w-000358",
+        "w-001849"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002981",
+      "ar": "خَرَجَتْ لَيْلَى مَعَ سَامِي إِلَى الْحَدِيقَةِ. تَحْتَ الشَّجَرَةِ الْكَبِيرَةِ وَجَدَتْ رِيشَةً أُخْرَى.",
+      "plain": "خرجت ليلى مع سامي إلى الحديقة. تحت الشجرة الكبيرة وجدت ريشة أخرى.",
+      "en": [
+        "Layla went out with Sami to the garden. Under the big tree she found another feather."
+      ],
+      "words": [
+        "w-000058",
+        "w-000160",
+        "w-000036",
+        "w-000112",
+        "w-000161",
+        "w-000153",
+        "w-000262",
+        "w-000043",
+        "w-000107",
+        "w-000025",
+        "w-002054",
+        "w-001080"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002982",
+      "ar": "نَظَرَتْ إِلَى أَعْلَى الشَّجَرَةِ. فِي الْعُشِّ شَيْءٌ يَلْمَعُ فِي الشَّمْسِ!",
+      "plain": "نظرت إلى أعلى الشجرة. في العش شيء يلمع في الشمس!",
+      "en": [
+        "She looked to the top of the tree. In the nest something was shining in the sun!"
+      ],
+      "words": [
+        "w-000088",
+        "w-000161",
+        "w-001320",
+        "w-000043",
+        "w-000110",
+        "w-000957",
+        "w-000380",
+        "w-002055",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002983",
+      "ar": "صَعِدَ سَامِي السُّلَّمَ وَنَظَرَ فِي الْعُشِّ: الْفَانُوسُ، وَمِلْعَقَةٌ، وَخَاتَمُ الْجَدَّةِ الْمَفْقُودُ مُنْذُ شَهْرٍ!",
+      "plain": "صعد سامي السلم ونظر في العش: الفانوس، وملعقة، وخاتم الجدة المفقود منذ شهر!",
+      "en": [
+        "Sami went up the ladder and looked in the nest: the lantern, a spoon, and the grandmother's ring, missing for a month!"
+      ],
+      "words": [
+        "w-000429",
+        "w-000112",
+        "w-001942",
+        "w-000088",
+        "w-000110",
+        "w-000957",
+        "w-001339",
+        "w-000480",
+        "w-000373",
+        "w-000154",
+        "w-000450",
+        "w-001152",
+        "w-000684"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002984",
+      "ar": "عَلَى الشَّجَرَةِ وَقَفَ عَقْعَقٌ يَنْظُرُ إِلَيْهِمْ. لَمْ يَعْتَرِفْ، وَلَمْ يُنْكِرْ.",
+      "plain": "على الشجرة وقف عقعق ينظر إليهم. لم يعترف، ولم ينكر.",
+      "en": [
+        "On the tree stood a magpie looking at them. It did not admit it, and it did not deny it."
+      ],
+      "words": [
+        "w-000155",
+        "w-000043",
+        "w-000319",
+        "w-002056",
+        "w-000088",
+        "w-000161",
+        "w-001056",
+        "w-002044",
+        "w-002053"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002985",
+      "ar": "كَتَبَتْ لَيْلَى فِي دَفْتَرِهَا: النَّتِيجَةُ: اللِّصُّ عَقْعَقٌ يُحِبُّ كُلَّ شَيْءٍ لَامِعٍ. سَامِي بَرِيءٌ. الْقِطُّ بَرِيءٌ.",
+      "plain": "كتبت ليلى في دفترها: النتيجة: اللص عقعق يحب كل شيء لامع. سامي بريء. القط بريء.",
+      "en": [
+        "Layla wrote in her notebook: conclusion: the thief is a magpie that loves everything shiny. Sami is innocent. The cat is innocent."
+      ],
+      "words": [
+        "w-000005",
+        "w-000160",
+        "w-000110",
+        "w-000273",
+        "w-001734",
+        "w-000998",
+        "w-002056",
+        "w-000543",
+        "w-000358",
+        "w-000380",
+        "w-002049",
+        "w-000112",
+        "w-002043",
+        "w-000133"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002986",
+      "ar": "قَالَ الْجَدُّ: وَأَنَا شَكَكْتُ فِي نَفْسِي! شُكْرًا يَا لَيْلَى.",
+      "plain": "قال الجد: وأنا شككت في نفسي! شكرا يا ليلى.",
+      "en": [
+        "The grandfather said: and I doubted myself! Thank you, Layla."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000203",
+        "w-002041",
+        "w-000110",
+        "w-001197",
+        "w-000146",
+        "w-000316",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u157.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009575",
+        "x-0009576",
+        "x-0009577",
+        "x-0009578",
+        "x-0009579",
+        "x-0009580",
+        "x-0009581",
+        "x-0009582",
+        "x-0009583"
+      ]
+    },
+    {
+      "id": "u157.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009584",
+        "x-0009585",
+        "x-0009586",
+        "x-0009587",
+        "x-0009588",
+        "x-0009589",
+        "x-0009590",
+        "x-0009591",
+        "x-0009592"
+      ]
+    },
+    {
+      "id": "u157.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009593",
+        "x-0009594",
+        "x-0009595",
+        "x-0009596",
+        "x-0009597",
+        "x-0009598",
+        "x-0009599",
+        "x-0009600",
+        "x-0009601"
+      ]
+    },
+    {
+      "id": "u157.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009602",
+        "x-0009603",
+        "x-0009604",
+        "x-0009605",
+        "x-0009606",
+        "x-0009607",
+        "x-0009608",
+        "x-0009609",
+        "x-0009610"
+      ]
+    },
+    {
+      "id": "u157.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009611",
+        "x-0009612",
+        "x-0009613",
+        "x-0009614",
+        "x-0009615",
+        "x-0009616",
+        "x-0009617",
+        "x-0009618"
+      ]
+    },
+    {
+      "id": "u157.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009619",
+        "x-0009620",
+        "x-0009621",
+        "x-0009622",
+        "x-0009623",
+        "x-0009624",
+        "x-0009625",
+        "x-0009626"
+      ]
+    },
+    {
+      "id": "u157.7",
+      "title": "Story: Who took the lantern?",
+      "kind": "lesson",
+      "exercises": [
+        "x-0009627",
+        "x-0009628",
+        "x-0009629",
+        "x-0009630",
+        "x-0009631",
+        "x-0009632",
+        "x-0009633",
+        "x-0009634",
+        "x-0009635"
+      ]
+    },
+    {
+      "id": "u157.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0009636",
+        "x-0009637",
+        "x-0009638",
+        "x-0009639",
+        "x-0009640",
+        "x-0009641",
+        "x-0009642",
+        "x-0009643",
+        "x-0009644",
+        "x-0009645"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0009575",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002039",
+        "options": [
+          "he searched",
+          "he likes",
+          "tent"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009576",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَتَّشَ",
+        "word": "w-002039",
+        "prompt": "meaning",
+        "extra": [
+          "خَ",
+          "طْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009577",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002040",
+        "options": [
+          "fingerprint",
+          "Wednesday",
+          "skirt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009578",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002040",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَصْمَة",
+        "word": "w-002040",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "ثِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009579",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002041",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002041",
+        "options": [
+          "he doubted",
+          "stronger",
+          "useful"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009580",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002041",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَكَّ",
+        "word": "w-002041",
+        "prompt": "meaning",
+        "extra": [
+          "ث",
+          "مَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009581",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002042",
+        "options": [
+          "accused",
+          "he decorated",
+          "amount (of money)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009582",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَّهَم",
+        "word": "w-002042",
+        "prompt": "meaning",
+        "extra": [
+          "رْ",
+          "كَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009583",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002043",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002043",
+        "options": [
+          "innocent",
+          "mirage",
+          "he fried"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009584",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002043",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَرِيء",
+        "word": "w-002043",
+        "prompt": "meaning",
+        "extra": [
+          "آ",
+          "لٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009585",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002044",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002044",
+        "options": [
+          "he admitted",
+          "better",
+          "he phoned"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009586",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002044",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اعْتَرَفَ",
+        "word": "w-002044",
+        "prompt": "meaning",
+        "extra": [
+          "رّ",
+          "ذَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009587",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002045",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002045",
+        "options": [
+          "he lied",
+          "winner",
+          "scholar"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009588",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002045",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَذَبَ",
+        "word": "w-002045",
+        "prompt": "meaning",
+        "extra": [
+          "فِ",
+          "وْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009589",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002046",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002046",
+        "options": [
+          "lens",
+          "March",
+          "new"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009590",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002046",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَدَسَة",
+        "word": "w-002046",
+        "prompt": "meaning",
+        "extra": [
+          "س",
+          "غَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009591",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002047",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002047",
+        "options": [
+          "magnifying",
+          "a cold",
+          "he forgave"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009592",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002047",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُكَبِّر",
+        "word": "w-002047",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "غَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009593",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002048",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002048",
+        "options": [
+          "he stole",
+          "butcher",
+          "he turned (something)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009594",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002048",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَرَقَ",
+        "word": "w-002048",
+        "prompt": "meaning",
+        "extra": [
+          "كَّ",
+          "مُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009595",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002049",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002049",
+        "options": [
+          "shiny",
+          "fort",
+          "he whispered"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009596",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002049",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَامِع",
+        "word": "w-002049",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "ثَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009597",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002050",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002050",
+        "options": [
+          "scratch",
+          "dawn (and the dawn prayer)",
+          "cheese"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009598",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002050",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَدْش",
+        "word": "w-002050",
+        "prompt": "meaning",
+        "extra": [
+          "دَ",
+          "قِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009599",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002051",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002051",
+        "options": [
+          "he followed (a trail)",
+          "speech",
+          "article"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009600",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002051",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَتَبَّعَ",
+        "word": "w-002051",
+        "prompt": "meaning",
+        "extra": [
+          "بّ",
+          "تُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009601",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002052",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002052",
+        "options": [
+          "detail",
+          "adventure",
+          "sign"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009602",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002052",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَفْصِيل",
+        "word": "w-002052",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "وِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009603",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002053",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002053",
+        "options": [
+          "he denied",
+          "it rose",
+          "he visited"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009604",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002053",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَنْكَرَ",
+        "word": "w-002053",
+        "prompt": "meaning",
+        "extra": [
+          "نِ",
+          "خَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009605",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002054",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002054",
+        "options": [
+          "feather",
+          "value",
+          "he cooked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009606",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002054",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيشَة",
+        "word": "w-002054",
+        "prompt": "meaning",
+        "extra": [
+          "دَ",
+          "خَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009607",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002055",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002055",
+        "options": [
+          "it shone",
+          "ribbon",
+          "shape"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009608",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002055",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَمَعَ",
+        "word": "w-002055",
+        "prompt": "meaning",
+        "extra": [
+          "زُ",
+          "غُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009609",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002056",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002056",
+        "options": [
+          "magpie",
+          "Morocco",
+          "gold"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009610",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002056",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَقْعَق",
+        "word": "w-002056",
+        "prompt": "meaning",
+        "extra": [
+          "ض",
+          "ة"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009611",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002948",
+        "options": [
+          "Sami searched every room in the house.",
+          "The lantern has been missing since yesterday.",
+          "This is a small mistake."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009612",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002949",
+        "options": [
+          "On the glass is the print of a small hand.",
+          "The hunter followed the rabbit's track.",
+          "The detective is a careful man."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009613",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002041",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002950",
+        "options": [
+          "The teacher doubted the answer.",
+          "Layla wrote every detail in her notebook.",
+          "Who stole the cake?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009614",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002951",
+        "options": [
+          "The cat is the first suspect.",
+          "This is the truth.",
+          "In the tree is a big nest."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009615",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002043",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002952",
+        "options": [
+          "The cat is innocent",
+          "This is the truth.",
+          "The detective looked at the print with a magnifying lens."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009616",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002044",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002953",
+        "options": [
+          "The boy admitted the mistake.",
+          "Who stole the cake?",
+          "The boy denied that he broke the cup."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009617",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002045",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002954",
+        "options": [
+          "The thief lied to the guard.",
+          "This is the truth.",
+          "I found a black feather on the window."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009618",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002955",
+        "options": [
+          "The detective looked at the print with a magnifying lens.",
+          "This bird loves everything shiny.",
+          "The teacher doubted the answer."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009619",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002948"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009620",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002949"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009621",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002041",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002950"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009622",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002951"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009623",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000192",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002970",
+        "gap": 3,
+        "options": [
+          "ابْنِهَا",
+          "وَعِنْدِي",
+          "رِيشَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009624",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001638",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002971",
+        "gap": 2,
+        "options": [
+          "سَبَبٌ",
+          "نَظَرَ",
+          "لَامِعٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009625",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002056",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002972",
+        "gap": 0,
+        "options": [
+          "الْعَقْعَقُ",
+          "نَتِيجَةُ",
+          "جَدِيدٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009626",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000108",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002973",
+        "gap": 2,
+        "options": [
+          "صَغِيرٌ",
+          "الْبَصْمَةِ",
+          "يُحِبُّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009627",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002049",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002974",
+        "options": [
+          "On Saturday morning the grandfather called out: where is my small shiny lantern? It was on the window yesterday!",
+          "Layla said: do not worry, Grandpa. I am the detective! Then she fetched a notebook and a magnifying lens.",
+          "Sami said: a feather? Then the thief is a bird! Layla laughed: I do not believe that. But the careful detective follows every trail."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009628",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002046",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002975",
+        "options": [
+          "Layla said: do not worry, Grandpa. I am the detective! Then she fetched a notebook and a magnifying lens.",
+          "On Saturday morning the grandfather called out: where is my small shiny lantern? It was on the window yesterday!",
+          "Sami said: a feather? Then the thief is a bird! Layla laughed: I do not believe that. But the careful detective follows every trail."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009629",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002976",
+        "options": [
+          "The first suspect: Sami. She said: you love lanterns! Sami denied it: I was at the playground all evening, and I have a witness: Adam.",
+          "She looked to the top of the tree. In the nest something was shining in the sun!",
+          "The grandfather said: and I doubted myself! Thank you, Layla."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009630",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002977",
+        "options": [
+          "The second suspect: the cat. But the lantern is heavy, and the cat does not carry anything.",
+          "On Saturday morning the grandfather called out: where is my small shiny lantern? It was on the window yesterday!",
+          "Layla said: do not worry, Grandpa. I am the detective! Then she fetched a notebook and a magnifying lens."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009631",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002974",
+          "s-002975",
+          "s-002976",
+          "s-002977",
+          "s-002978",
+          "s-002979",
+          "s-002980",
+          "s-002981",
+          "s-002982",
+          "s-002983",
+          "s-002984",
+          "s-002985",
+          "s-002986"
+        ],
+        "question": "What was missing?",
+        "options": [
+          "The grandfather's small lantern",
+          "The grandmother's necklace",
+          "Layla's notebook"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009632",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002974",
+          "s-002975",
+          "s-002976",
+          "s-002977",
+          "s-002978",
+          "s-002979",
+          "s-002980",
+          "s-002981",
+          "s-002982",
+          "s-002983",
+          "s-002984",
+          "s-002985",
+          "s-002986"
+        ],
+        "question": "Who was Sami's witness?",
+        "options": [
+          "Adam",
+          "The cat",
+          "The grandfather"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009633",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002974",
+          "s-002975",
+          "s-002976",
+          "s-002977",
+          "s-002978",
+          "s-002979",
+          "s-002980",
+          "s-002981",
+          "s-002982",
+          "s-002983",
+          "s-002984",
+          "s-002985",
+          "s-002986"
+        ],
+        "question": "Which clue pointed to a bird?",
+        "options": [
+          "A long black feather",
+          "A handprint on the glass",
+          "A spot of ink"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009634",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002974",
+          "s-002975",
+          "s-002976",
+          "s-002977",
+          "s-002978",
+          "s-002979",
+          "s-002980",
+          "s-002981",
+          "s-002982",
+          "s-002983",
+          "s-002984",
+          "s-002985",
+          "s-002986"
+        ],
+        "question": "Where was the lantern found?",
+        "options": [
+          "In a nest in the big tree",
+          "Under the bed",
+          "At the playground"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009635",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002039",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002974",
+          "s-002975",
+          "s-002976",
+          "s-002977",
+          "s-002978",
+          "s-002979",
+          "s-002980",
+          "s-002981",
+          "s-002982",
+          "s-002983",
+          "s-002984",
+          "s-002985",
+          "s-002986"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009636",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002000",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002000",
+        "options": [
+          "he borrowed",
+          "it rose",
+          "much loved"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009637",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001924",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001924",
+        "options": [
+          "whistle (the sound)",
+          "rent (لِلْإِيجَارِ: for rent)",
+          "one time"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009638",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001889",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001889",
+        "options": [
+          "sighting",
+          "vowel marking",
+          "head"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009639",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001913",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001913",
+        "options": [
+          "secret (hidden)",
+          "agreement",
+          "head"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009640",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002031",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002913",
+        "options": [
+          "The caravan travelled all night.",
+          "The exhibition was held in the city's garden.",
+          "The father brought a bag of food and said: this is for our neighbour who is in need. Eid is for everyone."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009641",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000173",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002698",
+        "options": [
+          "The child asked with curiosity: what is this?",
+          "The king owned a big palace.",
+          "The house that the grandfather lives in is old, and in its courtyard are a well and an olive tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009642",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000991",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002929",
+        "options": [
+          "The moon disappeared behind the clouds.",
+          "The sun appeared on the horizon.",
+          "The aunt put the henna on Layla's hand, and the grandfather lit the incense."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009643",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001938",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دِين",
+        "word": "w-001938",
+        "prompt": "meaning",
+        "extra": [
+          "يً",
+          "ذْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009644",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002009",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَصْوِيت",
+        "word": "w-002009",
+        "prompt": "meaning",
+        "extra": [
+          "سَّ",
+          "تُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009645",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001883",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِنَّاء",
+        "word": "w-001883",
+        "prompt": "meaning",
+        "extra": [
+          "سُ",
+          "طْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

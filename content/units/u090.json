@@ -1,0 +1,1968 @@
+{
+  "id": "u090",
+  "section": 4,
+  "title": "Review: my day",
+  "goal": "Read a story about a very wet day.",
+  "guide": "This unit brings back the morning and the evening, parts of the body, and clothes.\n\nThree new words help tell the story: مَاطِرٌ, \"rainy\"; مُبْتَلٌّ, \"wet\"; and بِرْكَةٌ, a puddle or a pool.\n\nIn the timed reading, read the story aloud twice.",
+  "lamp": "★",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000825",
+      "w-000826",
+      "w-000827"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000980",
+      "ar": "الْيَوْمُ مَاطِرٌ. أَيْنَ الْمِظَلَّةُ؟",
+      "plain": "اليوم ماطر. أين المظلة؟",
+      "en": [
+        "Today is rainy. Where is the umbrella?"
+      ],
+      "words": [
+        "w-000040",
+        "w-000825",
+        "w-000261",
+        "w-000371"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000981",
+      "ar": "حِذَائِي مُبْتَلٌّ.",
+      "plain": "حذائي مبتل.",
+      "en": [
+        "My shoes are wet."
+      ],
+      "words": [
+        "w-000365",
+        "w-000826"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000982",
+      "ar": "قَفَزَ الطِّفْلُ فِي الْبِرْكَةِ.",
+      "plain": "قفز الطفل في البركة.",
+      "en": [
+        "The child jumped in the puddle."
+      ],
+      "words": [
+        "w-000664",
+        "w-000070",
+        "w-000110",
+        "w-000827"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000983",
+      "ar": "الْمَلَابِسُ الْمُبْتَلَّةُ فِي الْغَسَّالَةِ.",
+      "plain": "الملابس المبتلة في الغسالة.",
+      "en": [
+        "The wet clothes are in the washing machine."
+      ],
+      "words": [
+        "w-000285",
+        "w-000826",
+        "w-000110",
+        "w-000454"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000984",
+      "ar": "اسْتَيْقَظَ سَامِي وَنَظَرَ مِنَ النَّافِذَةِ. الْيَوْمُ مَاطِرٌ!",
+      "plain": "استيقظ سامي ونظر من النافذة. اليوم ماطر!",
+      "en": [
+        "Sami woke up and looked out of the window. Today is rainy!"
+      ],
+      "words": [
+        "w-000298",
+        "w-000112",
+        "w-000088",
+        "w-000018",
+        "w-000224",
+        "w-000040",
+        "w-000825"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000985",
+      "ar": "قَالَتِ الْأُمُّ: الْمِعْطَفُ وَالْقُبَّعَةُ وَالْمِظَلَّةُ يَا سَامِي!",
+      "plain": "قالت الأم: المعطف والقبعة والمظلة يا سامي!",
+      "en": [
+        "The mother said: the coat, the hat and the umbrella, Sami!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-000367",
+        "w-000368",
+        "w-000371",
+        "w-000316",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000986",
+      "ar": "لَبِسَ سَامِي مِعْطَفًا أَصْفَرَ وَحِذَاءً أَسْوَدَ، لٰكِنْ نَسِيَ الْمِظَلَّةَ.",
+      "plain": "لبس سامي معطفا أصفر وحذاء أسود، لكن نسي المظلة.",
+      "en": [
+        "Sami put on a yellow coat and black shoes, but he forgot the umbrella."
+      ],
+      "words": [
+        "w-000300",
+        "w-000112",
+        "w-000367",
+        "w-000255",
+        "w-000365",
+        "w-000256",
+        "w-000200",
+        "w-000383",
+        "w-000371"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000987",
+      "ar": "فِي الطَّرِيقِ إِلَى الْمَدْرَسَةِ رَأَى سَامِي بِرْكَةً كَبِيرَةً.",
+      "plain": "في الطريق إلى المدرسة رأى سامي بركة كبيرة.",
+      "en": [
+        "On the way to school Sami saw a big puddle."
+      ],
+      "words": [
+        "w-000110",
+        "w-000187",
+        "w-000161",
+        "w-000148",
+        "w-000431",
+        "w-000112",
+        "w-000827",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000988",
+      "ar": "قَفَزَ سَامِي فِي الْبِرْكَةِ. الْمَاءُ بَارِدٌ!",
+      "plain": "قفز سامي في البركة. الماء بارد!",
+      "en": [
+        "Sami jumped in the puddle. The water is cold!"
+      ],
+      "words": [
+        "w-000664",
+        "w-000112",
+        "w-000110",
+        "w-000827",
+        "w-000170",
+        "w-000105"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000989",
+      "ar": "فِي الْمَدْرَسَةِ قَالَتِ الْمُعَلِّمَةُ: سَامِي! أَنْتَ مُبْتَلٌّ مِنْ رَأْسِكَ إِلَى قَدَمِكَ!",
+      "plain": "في المدرسة قالت المعلمة: سامي! أنت مبتل من رأسك إلى قدمك!",
+      "en": [
+        "At school the teacher said: Sami! You are wet from your head to your foot!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000148",
+        "w-000104",
+        "w-000134",
+        "w-000112",
+        "w-000204",
+        "w-000826",
+        "w-000018",
+        "w-000781",
+        "w-000161",
+        "w-000656"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000990",
+      "ar": "خَلَعَ سَامِي الْحِذَاءَ وَالْجَوْرَبَ وَجَلَسَ فِي مَكَانٍ دَافِئٍ.",
+      "plain": "خلع سامي الحذاء والجورب وجلس في مكان دافئ.",
+      "en": [
+        "Sami took off the shoes and the socks and sat in a warm place."
+      ],
+      "words": [
+        "w-000823",
+        "w-000112",
+        "w-000365",
+        "w-000369",
+        "w-000024",
+        "w-000110",
+        "w-000184",
+        "w-000759"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000991",
+      "ar": "فِي الْمَسَاءِ قَالَ سَامِي: يُؤْلِمُنِي رَأْسِي وَعِنْدِي سُعَالٌ.",
+      "plain": "في المساء قال سامي: يؤلمني رأسي وعندي سعال.",
+      "en": [
+        "In the evening Sami said: my head hurts and I have a cough."
+      ],
+      "words": [
+        "w-000110",
+        "w-000174",
+        "w-000104",
+        "w-000112",
+        "w-000801",
+        "w-000781",
+        "w-000037",
+        "w-000797"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000992",
+      "ar": "قَالَتِ الْأُمُّ: عِنْدَكَ زُكَامٌ! الْآنَ تَسْتَحِمُّ بِمَاءٍ سَاخِنٍ، ثُمَّ تَلْبَسُ الْبِيجَامَا وَتَنَامُ بَاكِرًا.",
+      "plain": "قالت الأم: عندك زكام! الآن تستحم بماء ساخن، ثم تلبس البيجاما وتنام باكرا.",
+      "en": [
+        "The mother said: you have a cold! Now you have a hot shower, then you put on your pyjamas and go to sleep early."
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-000037",
+        "w-000798",
+        "w-000183",
+        "w-000763",
+        "w-000170",
+        "w-000493",
+        "w-000189",
+        "w-000300",
+        "w-000770",
+        "w-000103",
+        "w-000306"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000993",
+      "ar": "قَالَ سَامِي: غَدًا آخُذُ الْمِظَلَّةَ، وَلَا أَقْفِزُ فِي الْبِرْكَةِ!",
+      "plain": "قال سامي: غدا آخذ المظلة، ولا أقفز في البركة!",
+      "en": [
+        "Sami said: tomorrow I am taking the umbrella, and I am not jumping in the puddle!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000725",
+        "w-000301",
+        "w-000371",
+        "w-000175",
+        "w-000664",
+        "w-000110",
+        "w-000827"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u090.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004713",
+        "x-0004714",
+        "x-0004715",
+        "x-0004716",
+        "x-0004717",
+        "x-0004718"
+      ]
+    },
+    {
+      "id": "u090.2",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004719",
+        "x-0004720",
+        "x-0004721",
+        "x-0004722",
+        "x-0004723",
+        "x-0004724",
+        "x-0004725",
+        "x-0004726",
+        "x-0004727",
+        "x-0004728"
+      ]
+    },
+    {
+      "id": "u090.3",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004729",
+        "x-0004730",
+        "x-0004731",
+        "x-0004732",
+        "x-0004733",
+        "x-0004734",
+        "x-0004735",
+        "x-0004736",
+        "x-0004737",
+        "x-0004738"
+      ]
+    },
+    {
+      "id": "u090.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004739",
+        "x-0004740",
+        "x-0004741",
+        "x-0004742",
+        "x-0004743",
+        "x-0004744"
+      ]
+    },
+    {
+      "id": "u090.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004745",
+        "x-0004746",
+        "x-0004747",
+        "x-0004748",
+        "x-0004749"
+      ]
+    },
+    {
+      "id": "u090.6",
+      "title": "Story: The rainy day",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004750",
+        "x-0004751",
+        "x-0004752",
+        "x-0004753",
+        "x-0004754",
+        "x-0004755",
+        "x-0004756",
+        "x-0004757",
+        "x-0004758",
+        "x-0004759"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004713",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000825",
+        "options": [
+          "rainy",
+          "aunt (mother's sister)",
+          "price"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004714",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَاطِر",
+        "word": "w-000825",
+        "prompt": "meaning",
+        "extra": [
+          "كُ",
+          "ظُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004715",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000826",
+        "options": [
+          "wet",
+          "he weighed",
+          "he got sick"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004716",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُبْتَلّ",
+        "word": "w-000826",
+        "prompt": "meaning",
+        "extra": [
+          "دَ",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004717",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000827",
+        "options": [
+          "puddle",
+          "table",
+          "headscarf"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004718",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بِرْكَة",
+        "word": "w-000827",
+        "prompt": "meaning",
+        "extra": [
+          "د",
+          "ضَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004719",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000808",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000808",
+        "options": [
+          "glove",
+          "man",
+          "April"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004720",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000755",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000755",
+        "options": [
+          "teeth",
+          "elderly",
+          "tomatoes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004721",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000804",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000804",
+        "options": [
+          "dress",
+          "dining table",
+          "glasses"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004722",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000806",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000806",
+        "options": [
+          "headscarf",
+          "ear",
+          "brush"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004723",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000970",
+        "options": [
+          "Today is the day of Eid. Layla asks: what shall I wear, Mum?",
+          "The mother's headscarf is blue and beautiful.",
+          "I clean my teeth with the brush and the toothpaste."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004724",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000070",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000906",
+        "options": [
+          "The children go to sleep early.",
+          "We go to sleep at nine o'clock.",
+          "The doctor said: no. Rest in bed for three days, and hot soup."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004725",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000807",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000957",
+        "options": [
+          "The scarf is grey and the hat is grey.",
+          "Sami has a shower quickly.",
+          "Sami said: my head hurts and my throat hurts."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004726",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000764",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَشَّطَ",
+        "word": "w-000764",
+        "prompt": "meaning",
+        "extra": [
+          "خْ",
+          "ضُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004727",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000778",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَكَى",
+        "word": "w-000778",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "مُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004728",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000807",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وِشَاح",
+        "word": "w-000807",
+        "prompt": "meaning",
+        "extra": [
+          "تُّ",
+          "ذٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004729",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000797",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000797",
+        "options": [
+          "cough",
+          "Saturday",
+          "stairs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004730",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000772",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000772",
+        "options": [
+          "dream",
+          "language",
+          "cheap"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004731",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000800",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000800",
+        "options": [
+          "rest",
+          "end",
+          "he knew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004732",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000786",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000786",
+        "options": [
+          "arm",
+          "player",
+          "scholar"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004733",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000929",
+        "options": [
+          "I am sick today. I have a temperature.",
+          "This jacket is loose. I want a smaller size.",
+          "Sami wakes up at last. He has a quick shower and puts on the school uniform."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004734",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000946",
+        "options": [
+          "The doctor said: you have a cold. This medicine is for you: a spoonful in the morning and a spoonful in the evening.",
+          "This is a lovely dream.",
+          "The mother says: come on, Sami! Breakfast is ready."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004735",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000115",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000883",
+        "options": [
+          "The mother says: come on, Sami! Breakfast is ready.",
+          "Sami asked: and do I go to school tomorrow?",
+          "I wash my face with warm water."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004736",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000789",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَتِف",
+        "word": "w-000789",
+        "prompt": "meaning",
+        "extra": [
+          "شَّ",
+          "كَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004737",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000823",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَلَعَ",
+        "word": "w-000823",
+        "prompt": "meaning",
+        "extra": [
+          "طُ",
+          "سَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004738",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000811",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِزَام",
+        "word": "w-000811",
+        "prompt": "meaning",
+        "extra": [
+          "مّ",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004739",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000980",
+        "options": [
+          "Today is rainy. Where is the umbrella?",
+          "The child jumped in the puddle.",
+          "My shoes are wet."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004740",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000981",
+        "options": [
+          "My shoes are wet.",
+          "The wet clothes are in the washing machine.",
+          "Today is rainy. Where is the umbrella?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004741",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000982",
+        "options": [
+          "The child jumped in the puddle.",
+          "The wet clothes are in the washing machine.",
+          "Today is rainy. Where is the umbrella?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004742",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000983",
+        "options": [
+          "The wet clothes are in the washing machine.",
+          "My shoes are wet.",
+          "Today is rainy. Where is the umbrella?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004743",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000980"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004744",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000982"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004745",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000983"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004746",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000980",
+        "gap": 1,
+        "options": [
+          "مَاطِرٌ",
+          "وَالْجَوْرَبَ",
+          "أَصْفَرَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004747",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000981",
+        "gap": 1,
+        "options": [
+          "مُبْتَلٌّ",
+          "الْآنَ",
+          "رَأْسِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004748",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000982",
+        "gap": 3,
+        "options": [
+          "الْبِرْكَةِ",
+          "سَامِي",
+          "النَّافِذَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004749",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000826",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000983",
+        "gap": 1,
+        "options": [
+          "الْمُبْتَلَّةُ",
+          "كَبِيرَةً",
+          "بَارِدٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004750",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000984",
+        "options": [
+          "Sami woke up and looked out of the window. Today is rainy!",
+          "Sami jumped in the puddle. The water is cold!",
+          "At school the teacher said: Sami! You are wet from your head to your foot!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004751",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000985",
+        "options": [
+          "The mother said: the coat, the hat and the umbrella, Sami!",
+          "The mother said: you have a cold! Now you have a hot shower, then you put on your pyjamas and go to sleep early.",
+          "Sami woke up and looked out of the window. Today is rainy!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004752",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000300",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000986",
+        "options": [
+          "Sami put on a yellow coat and black shoes, but he forgot the umbrella.",
+          "Sami woke up and looked out of the window. Today is rainy!",
+          "The mother said: the coat, the hat and the umbrella, Sami!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004753",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000827",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000987",
+        "options": [
+          "On the way to school Sami saw a big puddle.",
+          "Sami woke up and looked out of the window. Today is rainy!",
+          "At school the teacher said: Sami! You are wet from your head to your foot!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004754",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ],
+        "question": "What did Sami forget?",
+        "options": [
+          "The umbrella",
+          "The coat",
+          "The hat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004755",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ],
+        "question": "What did Sami jump in?",
+        "options": [
+          "A big puddle",
+          "The river",
+          "The garden"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004756",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ],
+        "question": "What did the teacher say?",
+        "options": [
+          "He was wet from head to foot",
+          "He was late",
+          "His answer was excellent"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004757",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ],
+        "question": "What does Sami have in the evening?",
+        "options": [
+          "A headache and a cough",
+          "A tummy ache",
+          "A sore knee"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004758",
+      "type": "timed-reading",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004759",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000825",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000984",
+          "s-000985",
+          "s-000986",
+          "s-000987",
+          "s-000988",
+          "s-000989",
+          "s-000990",
+          "s-000991",
+          "s-000992",
+          "s-000993"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

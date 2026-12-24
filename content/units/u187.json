@@ -1,0 +1,2095 @@
+{
+  "id": "u187",
+  "section": 6,
+  "title": "A news report",
+  "goal": "Read a news report and find who, what, when, where and why.",
+  "guide": "A news report answers five questions: من؟ \"who?\", ماذا؟ \"what?\", متى؟ \"when?\", أين؟ \"where?\" and لماذا؟ \"why?\".\n\nThe first sentence of a report usually answers four of them at once. Read it slowly. Everything after it adds detail.\n\nA report starts with the doing word: افتتح رئيس البلدية, \"the mayor opened\". Stories do this too, but in a report it is almost a rule.\n\nA report says where each piece of information came from. Look for قال, \"said\"; ذكر, \"mentioned\"; أضاف, \"added\"; and حسب, \"according to\".\n\nNumbers in a report are often rounded. حوالي means \"about\".\n\nThe report ends with an ordinary person's words. Many do.\n\nAfter reading, cover the passage and try to answer the five questions from memory.\n\nThis report is made up. The first line says so.",
+  "lamp": "مكتبة",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002443",
+      "w-002444",
+      "w-002445",
+      "w-002446",
+      "w-002447",
+      "w-002448",
+      "w-002449"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003682",
+      "ar": "كَتَبَ الْمُرَاسِلُ الْخَبَرَ.",
+      "plain": "كتب المراسل الخبر.",
+      "en": [
+        "The reporter wrote the report."
+      ],
+      "words": [
+        "w-000005",
+        "w-002443",
+        "w-000997"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003683",
+      "ar": "حَسَبَ الْمُعَلِّمِ، الِامْتِحَانُ سَهْلٌ.",
+      "plain": "حسب المعلم، الامتحان سهل.",
+      "en": [
+        "According to the teacher, the exam is easy."
+      ],
+      "words": [
+        "w-002444",
+        "w-000134",
+        "w-000617",
+        "w-000033"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003684",
+      "ar": "ذَكَرَ أَبِي أَنَّهُ مُسَافِرٌ غَدًا.",
+      "plain": "ذكر أبي أنه مسافر غدا.",
+      "en": [
+        "My father mentioned that he is travelling tomorrow."
+      ],
+      "words": [
+        "w-002445",
+        "w-000047",
+        "w-001109",
+        "w-000854",
+        "w-000725"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003685",
+      "ar": "بَنَى مُتَبَرِّعٌ هٰذِهِ الْمَدْرَسَةَ.",
+      "plain": "بنى متبرع هذه المدرسة.",
+      "en": [
+        "A donor built this school."
+      ],
+      "words": [
+        "w-000157",
+        "w-002446",
+        "w-000198",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003686",
+      "ar": "فِي الصَّفِّ حَوَالَيْ ثَلَاثِينَ طَالِبًا.",
+      "plain": "في الصف حوالي ثلاثين طالبا.",
+      "en": [
+        "In the class there are about thirty students."
+      ],
+      "words": [
+        "w-000110",
+        "w-000402",
+        "w-002447",
+        "w-000672",
+        "w-000207"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003687",
+      "ar": "مَا مَصْدَرُ هٰذَا الْخَبَرِ؟",
+      "plain": "ما مصدر هذا الخبر؟",
+      "en": [
+        "What is the source of this news?"
+      ],
+      "words": [
+        "w-000221",
+        "w-002448",
+        "w-000197",
+        "w-000997"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003688",
+      "ar": "حَصَلَ أَخِي عَلَى جَائِزَةٍ.",
+      "plain": "حصل أخي على جائزة.",
+      "en": [
+        "My brother got a prize."
+      ],
+      "words": [
+        "w-002449",
+        "w-000062",
+        "w-000155",
+        "w-001054"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003689",
+      "ar": "هٰذَا خَبَرٌ مِنَ الْخَيَالِ، مِنْ صَحِيفَةِ «أَخْبَارُ الزَّيْتُونِ».",
+      "plain": "هذا خبر من الخيال، من صحيفة «أخبار الزيتون».",
+      "en": [
+        "This is a report from the imagination, from the newspaper \"Olive Town News\"."
+      ],
+      "words": [
+        "w-000197",
+        "w-000997",
+        "w-000018",
+        "w-001186",
+        "w-002435",
+        "w-000768",
+        "w-000528"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003690",
+      "ar": "مَدِينَةُ الزَّيْتُونِ، مِنْ مُرَاسِلِ الصَّحِيفَةِ.",
+      "plain": "مدينة الزيتون، من مراسل الصحيفة.",
+      "en": [
+        "Olive Town, from the newspaper's reporter."
+      ],
+      "words": [
+        "w-000152",
+        "w-000528",
+        "w-000018",
+        "w-002443",
+        "w-002435"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003691",
+      "ar": "افْتَتَحَ رَئِيسُ الْبَلَدِيَّةِ صَبَاحَ السَّبْتِ مَكْتَبَةً عَامَّةً جَدِيدَةً فِي وَسَطِ الْمَدِينَةِ.",
+      "plain": "افتتح رئيس البلدية صباح السبت مكتبة عامة جديدة في وسط المدينة.",
+      "en": [
+        "The mayor opened a new public library in the town centre on Saturday morning."
+      ],
+      "words": [
+        "w-001986",
+        "w-002004",
+        "w-002402",
+        "w-000209",
+        "w-000539",
+        "w-000437",
+        "w-000843",
+        "w-000141",
+        "w-000110",
+        "w-000444",
+        "w-000152"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003692",
+      "ar": "حَضَرَ الِافْتِتَاحَ حَوَالَيْ 300 شَخْصٍ مِنْ سُكَّانِ الْمَدِينَةِ، وَبَيْنَهُمْ طُلَّابٌ وَمُعَلِّمُونَ.",
+      "plain": "حضر الافتتاح حوالي 300 شخص من سكان المدينة، وبينهم طلاب ومعلمون.",
+      "en": [
+        "About 300 people from among the town's residents attended the opening, and among them were students and teachers."
+      ],
+      "words": [
+        "w-001124",
+        "w-001841",
+        "w-002447",
+        "w-000337",
+        "w-000018",
+        "w-001203",
+        "w-000152",
+        "w-000218",
+        "w-000179",
+        "w-000134"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003693",
+      "ar": "فِي الْمَكْتَبَةِ 20,000 كِتَابٍ، وَقَاعَةٌ لِلْقِرَاءَةِ، وَقِسْمٌ لِلْأَطْفَالِ.",
+      "plain": "في المكتبة 20,000 كتاب، وقاعة للقراءة، وقسم للأطفال.",
+      "en": [
+        "In the library there are 20,000 books, a reading hall, and a section for children."
+      ],
+      "words": [
+        "w-000110",
+        "w-000437",
+        "w-000101",
+        "w-002180",
+        "w-000645",
+        "w-002437",
+        "w-000070"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003694",
+      "ar": "لِمَاذَا بُنِيَتْ؟ قَالَ رَئِيسُ الْبَلَدِيَّةِ: «كَانَتِ الْمَكْتَبَةُ الْقَدِيمَةُ صَغِيرَةً، وَعَدَدُ الْقُرَّاءِ يَزِيدُ كُلَّ سَنَةٍ».",
+      "plain": "لماذا بنيت؟ قال رئيس البلدية: «كانت المكتبة القديمة صغيرة، وعدد القراء يزيد كل سنة».",
+      "en": [
+        "Why was it built? The mayor said: \"The old library was small, and the number of readers grows every year.\""
+      ],
+      "words": [
+        "w-000269",
+        "w-001956",
+        "w-000104",
+        "w-002004",
+        "w-002402",
+        "w-001329",
+        "w-000437",
+        "w-000142",
+        "w-000108",
+        "w-000681",
+        "w-001195",
+        "w-001513",
+        "w-000358",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003695",
+      "ar": "وَحَسَبَ مَصْدَرٍ فِي الْبَلَدِيَّةِ، جَاءَ نِصْفُ تَكْلِفَةِ الْبِنَاءِ مِنْ مُتَبَرِّعِينَ مِنَ الْمَدِينَةِ.",
+      "plain": "وحسب مصدر في البلدية، جاء نصف تكلفة البناء من متبرعين من المدينة.",
+      "en": [
+        "And according to a source at the council, half the cost of the building came from donors from the town."
+      ],
+      "words": [
+        "w-002444",
+        "w-002448",
+        "w-000110",
+        "w-002402",
+        "w-000404",
+        "w-000570",
+        "w-001501",
+        "w-002251",
+        "w-000018",
+        "w-002446",
+        "w-000152"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003696",
+      "ar": "وَذَكَرَتْ مُدِيرَةُ الْمَكْتَبَةِ أَنَّ الْمَكْتَبَةَ مَفْتُوحَةٌ كُلَّ يَوْمٍ مِنَ التَّاسِعَةِ صَبَاحًا إِلَى الثَّامِنَةِ مَسَاءً، وَأَنَّ الدُّخُولَ مَجَّانِيٌّ.",
+      "plain": "وذكرت مديرة المكتبة أن المكتبة مفتوحة كل يوم من التاسعة صباحا إلى الثامنة مساء، وأن الدخول مجاني.",
+      "en": [
+        "And the library's director mentioned that the library is open every day from nine in the morning to eight in the evening, and that entry is free."
+      ],
+      "words": [
+        "w-002445",
+        "w-000335",
+        "w-000437",
+        "w-001109",
+        "w-001006",
+        "w-000358",
+        "w-000040",
+        "w-000018",
+        "w-000698",
+        "w-000209",
+        "w-000161",
+        "w-000697",
+        "w-000174",
+        "w-001441",
+        "w-001503"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003697",
+      "ar": "وَأَضَافَتْ: «نُرِيدُ أَنْ يَحْصُلَ كُلُّ طِفْلٍ فِي الْمَدِينَةِ عَلَى بِطَاقَةِ مَكْتَبَةٍ قَبْلَ آخِرِ السَّنَةِ».",
+      "plain": "وأضافت: «نريد أن يحصل كل طفل في المدينة على بطاقة مكتبة قبل آخر السنة».",
+      "en": [
+        "And she added: \"We want every child in the town to get a library card before the end of the year.\""
+      ],
+      "words": [
+        "w-000586",
+        "w-000544",
+        "w-001109",
+        "w-002449",
+        "w-000358",
+        "w-000070",
+        "w-000110",
+        "w-000152",
+        "w-000155",
+        "w-001111",
+        "w-000437",
+        "w-000217",
+        "w-000167",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003698",
+      "ar": "قَالَتْ هُدَى، وَهِيَ طَالِبَةٌ عُمْرُهَا عَشْرُ سَنَوَاتٍ: «أَحْسَنُ شَيْءٍ هُوَ قِسْمُ الْأَطْفَالِ. فِيهِ كَرَاسِيُّ عَلَى شَكْلِ حَيَوَانَاتٍ!»",
+      "plain": "قالت هدى، وهي طالبة عمرها عشر سنوات: «أحسن شيء هو قسم الأطفال. فيه كراسي على شكل حيوانات!»",
+      "en": [
+        "Huda, a student ten years old, said: \"The best thing is the children's section. It has chairs in the shape of animals!\""
+      ],
+      "words": [
+        "w-000104",
+        "w-001871",
+        "w-000202",
+        "w-000207",
+        "w-000682",
+        "w-000297",
+        "w-000683",
+        "w-002154",
+        "w-000380",
+        "w-000032",
+        "w-002437",
+        "w-000070",
+        "w-000110",
+        "w-000222",
+        "w-000155",
+        "w-001190",
+        "w-000244"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u187.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011463",
+        "x-0011464",
+        "x-0011465",
+        "x-0011466",
+        "x-0011467",
+        "x-0011468",
+        "x-0011469"
+      ]
+    },
+    {
+      "id": "u187.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011470",
+        "x-0011471",
+        "x-0011472",
+        "x-0011473",
+        "x-0011474",
+        "x-0011475",
+        "x-0011476"
+      ]
+    },
+    {
+      "id": "u187.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011477",
+        "x-0011478",
+        "x-0011479",
+        "x-0011480",
+        "x-0011481",
+        "x-0011482",
+        "x-0011483",
+        "x-0011484"
+      ]
+    },
+    {
+      "id": "u187.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011485",
+        "x-0011486",
+        "x-0011487",
+        "x-0011488",
+        "x-0011489",
+        "x-0011490",
+        "x-0011491"
+      ]
+    },
+    {
+      "id": "u187.5",
+      "title": "Story: A new library opens",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011492",
+        "x-0011493",
+        "x-0011494",
+        "x-0011495",
+        "x-0011496",
+        "x-0011497",
+        "x-0011498",
+        "x-0011499",
+        "x-0011500"
+      ]
+    },
+    {
+      "id": "u187.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011501",
+        "x-0011502",
+        "x-0011503",
+        "x-0011504",
+        "x-0011505",
+        "x-0011506",
+        "x-0011507",
+        "x-0011508",
+        "x-0011509",
+        "x-0011510"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011463",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002443",
+        "options": [
+          "reporter",
+          "he grew up",
+          "oil"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011464",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُرَاسِل",
+        "word": "w-002443",
+        "prompt": "meaning",
+        "extra": [
+          "ن",
+          "لْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011465",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002444",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002444",
+        "options": [
+          "according to",
+          "Oman",
+          "wise"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011466",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002444",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَسَبَ",
+        "word": "w-002444",
+        "prompt": "meaning",
+        "extra": [
+          "أُ",
+          "يَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011467",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002445",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002445",
+        "options": [
+          "he mentioned",
+          "he explained",
+          "ripe"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011468",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002445",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذَكَرَ",
+        "word": "w-002445",
+        "prompt": "meaning",
+        "extra": [
+          "جُ",
+          "تَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011469",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002446",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002446",
+        "options": [
+          "donor",
+          "treasure",
+          "discount"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011470",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002446",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَبَرِّع",
+        "word": "w-002446",
+        "prompt": "meaning",
+        "extra": [
+          "ظَّ",
+          "تُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011471",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002447",
+        "options": [
+          "about",
+          "intersection",
+          "ladle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011472",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَوَالَيْ",
+        "word": "w-002447",
+        "prompt": "meaning",
+        "extra": [
+          "صَ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011473",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002448",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002448",
+        "options": [
+          "source",
+          "plumber",
+          "clean"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011474",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002448",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَصْدَر",
+        "word": "w-002448",
+        "prompt": "meaning",
+        "extra": [
+          "ئَ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011475",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002449",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002449",
+        "options": [
+          "he got (حَصَلَ عَلَى: he got)",
+          "parcel",
+          "photographer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011476",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002449",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَصَلَ",
+        "word": "w-002449",
+        "prompt": "meaning",
+        "extra": [
+          "زُ",
+          "ظّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011477",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003682",
+        "options": [
+          "The reporter wrote the report.",
+          "In the class there are about thirty students.",
+          "What is the source of this news?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011478",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002444",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003683",
+        "options": [
+          "According to the teacher, the exam is easy.",
+          "My father mentioned that he is travelling tomorrow.",
+          "My brother got a prize."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011479",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002445",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003684",
+        "options": [
+          "My father mentioned that he is travelling tomorrow.",
+          "A donor built this school.",
+          "The reporter wrote the report."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011480",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002446",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003685",
+        "options": [
+          "A donor built this school.",
+          "The reporter wrote the report.",
+          "According to the teacher, the exam is easy."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011481",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003686",
+        "options": [
+          "In the class there are about thirty students.",
+          "A donor built this school.",
+          "My brother got a prize."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011482",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002448",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003687",
+        "options": [
+          "What is the source of this news?",
+          "According to the teacher, the exam is easy.",
+          "My father mentioned that he is travelling tomorrow."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011483",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002449",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003688",
+        "options": [
+          "My brother got a prize.",
+          "According to the teacher, the exam is easy.",
+          "The reporter wrote the report."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011484",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003682"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011485",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002444",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003683"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011486",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002445",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003684"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011487",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002446",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003685"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011488",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002446",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003685",
+        "gap": 1,
+        "options": [
+          "مُتَبَرِّعٌ",
+          "الْقُرَّاءِ",
+          "مَجَّانِيٌّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011489",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003686",
+        "gap": 2,
+        "options": [
+          "حَوَالَيْ",
+          "كُلَّ",
+          "صَبَاحًا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011490",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002448",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003687",
+        "gap": 1,
+        "options": [
+          "مَصْدَرُ",
+          "كِتَابٍ",
+          "طِفْلٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011491",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002449",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003688",
+        "gap": 0,
+        "options": [
+          "حَصَلَ",
+          "الْخَبَرَ",
+          "طُلَّابٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011492",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003689",
+        "options": [
+          "This is a report from the imagination, from the newspaper \"Olive Town News\".",
+          "Why was it built? The mayor said: \"The old library was small, and the number of readers grows every year.\"",
+          "In the library there are 20,000 books, a reading hall, and a section for children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011493",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003690",
+        "options": [
+          "Olive Town, from the newspaper's reporter.",
+          "And according to a source at the council, half the cost of the building came from donors from the town.",
+          "In the library there are 20,000 books, a reading hall, and a section for children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011494",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001986",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003691",
+        "options": [
+          "The mayor opened a new public library in the town centre on Saturday morning.",
+          "And she added: \"We want every child in the town to get a library card before the end of the year.\"",
+          "Huda, a student ten years old, said: \"The best thing is the children's section. It has chairs in the shape of animals!\""
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011495",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003692",
+        "options": [
+          "About 300 people from among the town's residents attended the opening, and among them were students and teachers.",
+          "And she added: \"We want every child in the town to get a library card before the end of the year.\"",
+          "This is a report from the imagination, from the newspaper \"Olive Town News\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011496",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003689",
+          "s-003690",
+          "s-003691",
+          "s-003692",
+          "s-003693",
+          "s-003694",
+          "s-003695",
+          "s-003696",
+          "s-003697",
+          "s-003698"
+        ],
+        "question": "Who opened the library, and when?",
+        "options": [
+          "The mayor, on Saturday morning",
+          "The library's director, on Sunday",
+          "A donor, last year"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011497",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003689",
+          "s-003690",
+          "s-003691",
+          "s-003692",
+          "s-003693",
+          "s-003694",
+          "s-003695",
+          "s-003696",
+          "s-003697",
+          "s-003698"
+        ],
+        "question": "Why was the new library built?",
+        "options": [
+          "The old one was small and the number of readers grows every year",
+          "The old one was closed by the council",
+          "The town had no library"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011498",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003689",
+          "s-003690",
+          "s-003691",
+          "s-003692",
+          "s-003693",
+          "s-003694",
+          "s-003695",
+          "s-003696",
+          "s-003697",
+          "s-003698"
+        ],
+        "question": "Where did half the building cost come from?",
+        "options": [
+          "From donors from the town",
+          "From the schools",
+          "From selling books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011499",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003689",
+          "s-003690",
+          "s-003691",
+          "s-003692",
+          "s-003693",
+          "s-003694",
+          "s-003695",
+          "s-003696",
+          "s-003697",
+          "s-003698"
+        ],
+        "question": "About how many people attended?",
+        "options": [
+          "About 300",
+          "About 20,000",
+          "About ten"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011500",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003689",
+          "s-003690",
+          "s-003691",
+          "s-003692",
+          "s-003693",
+          "s-003694",
+          "s-003695",
+          "s-003696",
+          "s-003697",
+          "s-003698"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011501",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002372",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002372",
+        "options": [
+          "he cooled (something)",
+          "joining",
+          "clear"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011502",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002409",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002409",
+        "options": [
+          "it stretched",
+          "precious",
+          "he pumped"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011503",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002415",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002415",
+        "options": [
+          "Libya",
+          "easy",
+          "accused"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011504",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002338",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002338",
+        "options": [
+          "Venus",
+          "Saturday",
+          "half"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011505",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000018",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003581",
+        "options": [
+          "On the one hand, you talk on the phone with a friend in a far-off country. On the other hand, the family may sit together with each one looking at their own screen.",
+          "The village drinks from the groundwater.",
+          "We take energy from food."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011506",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002419",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003617",
+        "options": [
+          "Syria and Jordan are part of the Levant.",
+          "Most of the rain falls over the sea, not over the land.",
+          "The sound came from the direction of the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011507",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000364",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003657",
+        "options": [
+          "We drew a big map from the ocean to the gulf, and each class wrote the name of its state on it.",
+          "The farmer stores the wheat.",
+          "The kitchen is at the bottom of the house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011508",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002430",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَنَوِّع",
+        "word": "w-002430",
+        "prompt": "meaning",
+        "extra": [
+          "هٰ",
+          "كْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011509",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002348",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضَخَّ",
+        "word": "w-002348",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "يٌّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011510",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002405",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَلّ",
+        "word": "w-002405",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

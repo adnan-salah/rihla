@@ -1,0 +1,3577 @@
+{
+  "id": "u118",
+  "section": 5,
+  "title": "There is, there was",
+  "goal": "Read what is in a place now, and what used to be there.",
+  "guide": "There are three common ways to say \"there is\".\n\nهُنَاكَ at the start of the sentence: هُنَاكَ سُوقٌ قَدِيمٌ, \"there is an old market\".\n\nيُوجَدُ, or تُوجَدُ for a feminine thing: تُوجَدُ نَافُورَةٌ فِي السَّاحَةِ, \"there is a fountain in the square\".\n\nOr simply the place first: فِي السَّاحَةِ نَافُورَةٌ.\n\nFor \"there was\", put كَانَ in front, or كَانَتْ for a feminine thing: كَانَ هُنَاكَ سُورٌ, \"there was a wall\"; كَانَتْ هُنَاكَ قَلْعَةٌ, \"there was a fort\".\n\nFor \"there is not\": لَيْسَ هُنَاكَ or لَا يُوجَدُ.\n\nكَانَ means \"was\". You will meet it in this one job for now. Unit 137 shows everything else it can do.",
+  "lamp": "كَانَ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001329",
+      "w-001330",
+      "w-001331",
+      "w-001332",
+      "w-001333",
+      "w-001334",
+      "w-001335",
+      "w-001336",
+      "w-001337",
+      "w-001338",
+      "w-001339",
+      "w-001340",
+      "w-001341",
+      "w-001342",
+      "w-001343",
+      "w-001344",
+      "w-001345",
+      "w-001346",
+      "w-001347",
+      "w-001348",
+      "w-001349",
+      "w-001350",
+      "w-001351"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001762",
+      "ar": "هُنَاكَ سُوقٌ قَدِيمٌ فِي وَسَطِ الْمَدِينَةِ.",
+      "plain": "هناك سوق قديم في وسط المدينة.",
+      "en": [
+        "There is an old market in the middle of the city."
+      ],
+      "words": [
+        "w-000260",
+        "w-000114",
+        "w-000142",
+        "w-000110",
+        "w-000444",
+        "w-000152"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001763",
+      "ar": "يُوجَدُ فَانُوسٌ فَوْقَ كُلِّ بَابٍ.",
+      "plain": "يوجد فانوس فوق كل باب.",
+      "en": [
+        "There is a lantern above every door."
+      ],
+      "words": [
+        "w-000475",
+        "w-001339",
+        "w-000263",
+        "w-000358",
+        "w-000100"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001764",
+      "ar": "تُوجَدُ نَافُورَةٌ فِي السَّاحَةِ.",
+      "plain": "توجد نافورة في الساحة.",
+      "en": [
+        "There is a fountain in the square."
+      ],
+      "words": [
+        "w-000475",
+        "w-000838",
+        "w-000110",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001765",
+      "ar": "كَانَ هُنَاكَ سُورٌ قَدِيمٌ أَمَامَ الْقَلْعَةِ.",
+      "plain": "كان هناك سور قديم أمام القلعة.",
+      "en": [
+        "There was an old wall in front of the fort."
+      ],
+      "words": [
+        "w-001329",
+        "w-000260",
+        "w-001334",
+        "w-000142",
+        "w-000166",
+        "w-001335"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001766",
+      "ar": "كَانَتْ هُنَاكَ قَلْعَةٌ عَلَى الْجَبَلِ.",
+      "plain": "كانت هناك قلعة على الجبل.",
+      "en": [
+        "There was a fort on the mountain."
+      ],
+      "words": [
+        "w-001329",
+        "w-000260",
+        "w-001335",
+        "w-000155",
+        "w-000022"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001767",
+      "ar": "لَيْسَ هُنَاكَ مَصْعَدٌ فِي هٰذَا الْمَبْنَى الْأَثَرِيِّ.",
+      "plain": "ليس هناك مصعد في هذا المبنى الأثري.",
+      "en": [
+        "There is no lift in this historic building."
+      ],
+      "words": [
+        "w-000382",
+        "w-000260",
+        "w-001232",
+        "w-000110",
+        "w-000197",
+        "w-000159",
+        "w-001344"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001768",
+      "ar": "لَا يُوجَدُ مَاءٌ فِي الْبِئْرِ الْآنَ.",
+      "plain": "لا يوجد ماء في البئر الآن.",
+      "en": [
+        "There is no water in the well now."
+      ],
+      "words": [
+        "w-000175",
+        "w-000475",
+        "w-000170",
+        "w-000110",
+        "w-000169",
+        "w-000183"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001769",
+      "ar": "الْقَوْسُ فَوْقَ الْبَوَّابَةِ مِنَ الْحَجَرِ.",
+      "plain": "القوس فوق البوابة من الحجر.",
+      "en": [
+        "The arch above the gate is of stone."
+      ],
+      "words": [
+        "w-001336",
+        "w-000263",
+        "w-001049",
+        "w-000018",
+        "w-001337"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001770",
+      "ar": "هٰذَا فَانُوسٌ مِنَ النُّحَاسِ.",
+      "plain": "هذا فانوس من النحاس.",
+      "en": [
+        "This is a lantern made of copper."
+      ],
+      "words": [
+        "w-000197",
+        "w-001339",
+        "w-000018",
+        "w-001340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001771",
+      "ar": "النَّحَّاسُ يَصْنَعُ فَانُوسًا جَدِيدًا.",
+      "plain": "النحاس يصنع فانوسا جديدا.",
+      "en": [
+        "The coppersmith is making a new lantern."
+      ],
+      "words": [
+        "w-001330",
+        "w-001014",
+        "w-001339",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001772",
+      "ar": "أَرْضُ السَّاحَةِ مِنَ الرُّخَامِ.",
+      "plain": "أرض الساحة من الرخام.",
+      "en": [
+        "The floor of the yard is marble."
+      ],
+      "words": [
+        "w-000080",
+        "w-000595",
+        "w-000018",
+        "w-001331"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001773",
+      "ar": "هٰذَا الدَّرْبُ ضَيِّقٌ وَطَوِيلٌ.",
+      "plain": "هذا الدرب ضيق وطويل.",
+      "en": [
+        "This lane is narrow and long."
+      ],
+      "words": [
+        "w-000197",
+        "w-001332",
+        "w-000424",
+        "w-000191"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001774",
+      "ar": "فِي الْحَارَةِ مَحَلٌّ يَبِيعُ الْفَخَّارَ.",
+      "plain": "في الحارة محل يبيع الفخار.",
+      "en": [
+        "In the quarter is a shop that sells pottery."
+      ],
+      "words": [
+        "w-000110",
+        "w-001333",
+        "w-001246",
+        "w-000522",
+        "w-001341"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001775",
+      "ar": "الْعَطَّارُ يَبِيعُ التَّوَابِلَ.",
+      "plain": "العطار يبيع التوابل.",
+      "en": [
+        "The spice seller sells spices."
+      ],
+      "words": [
+        "w-001342",
+        "w-000522",
+        "w-001343"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001776",
+      "ar": "عُمْرُ هٰذَا الْمَسْجِدِ خَمْسَةُ قُرُونٍ.",
+      "plain": "عمر هذا المسجد خمسة قرون.",
+      "en": [
+        "This mosque is five centuries old."
+      ],
+      "words": [
+        "w-000682",
+        "w-000197",
+        "w-000093",
+        "w-000292",
+        "w-001345"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001777",
+      "ar": "كَانَ هُنَاكَ خَانٌ كَبِيرٌ فِي الْمَاضِي.",
+      "plain": "كان هناك خان كبير في الماضي.",
+      "en": [
+        "There was a big inn in the past."
+      ],
+      "words": [
+        "w-001329",
+        "w-000260",
+        "w-001347",
+        "w-000107",
+        "w-000110",
+        "w-001008"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001778",
+      "ar": "تَجَوَّلْنَا فِي الْحَارَةِ الْقَدِيمَةِ سَاعَتَيْنِ.",
+      "plain": "تجولنا في الحارة القديمة ساعتين.",
+      "en": [
+        "We strolled around the old quarter for two hours."
+      ],
+      "words": [
+        "w-001351",
+        "w-000110",
+        "w-001333",
+        "w-000142",
+        "w-000225"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001779",
+      "ar": "النَّجَّارُ يُحِبُّ حِرْفَتَهُ.",
+      "plain": "النجار يحب حرفته.",
+      "en": [
+        "The carpenter loves his craft."
+      ],
+      "words": [
+        "w-000332",
+        "w-000543",
+        "w-001346"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001780",
+      "ar": "الْمِئْذَنَةُ أَعْلَى مِنَ الْقُبَّةِ.",
+      "plain": "المئذنة أعلى من القبة.",
+      "en": [
+        "The minaret is higher than the dome."
+      ],
+      "words": [
+        "w-000890",
+        "w-001320",
+        "w-000018",
+        "w-000891"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001781",
+      "ar": "وَصَلَتِ الْقَافِلَةُ وَمَعَهَا بِضَاعَةٌ كَثِيرَةٌ.",
+      "plain": "وصلت القافلة ومعها بضاعة كثيرة.",
+      "en": [
+        "The caravan arrived with a lot of goods."
+      ],
+      "words": [
+        "w-000196",
+        "w-001349",
+        "w-000036",
+        "w-001350",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001782",
+      "ar": "التَّاجِرُ يَبِيعُ سَجَّادَةً جَمِيلَةً.",
+      "plain": "التاجر يبيع سجادة جميلة.",
+      "en": [
+        "The merchant is selling a beautiful rug."
+      ],
+      "words": [
+        "w-001348",
+        "w-000522",
+        "w-000280",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001783",
+      "ar": "هٰذَا بَيْتٌ حَجَرِيٌّ قَدِيمٌ ذُو بَابٍ كَبِيرٍ.",
+      "plain": "هذا بيت حجري قديم ذو باب كبير.",
+      "en": [
+        "This is an old stone house with a big door."
+      ],
+      "words": [
+        "w-000197",
+        "w-000125",
+        "w-001338",
+        "w-000142",
+        "w-001279",
+        "w-000100",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001784",
+      "ar": "هَلْ يُوجَدُ مَتْحَفٌ هُنَا؟ نَعَمْ، هُنَاكَ مَتْحَفٌ صَغِيرٌ.",
+      "plain": "هل يوجد متحف هنا؟ نعم، هناك متحف صغير.",
+      "en": [
+        "Is there a museum here? Yes, there is a small museum."
+      ],
+      "words": [
+        "w-000266",
+        "w-000475",
+        "w-000833",
+        "w-000259",
+        "w-000213",
+        "w-000260",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001785",
+      "ar": "كَانَتْ هُنَاكَ حَدِيقَةٌ. الْآنَ هُنَاكَ فُنْدُقٌ.",
+      "plain": "كانت هناك حديقة. الآن هناك فندق.",
+      "en": [
+        "There was a garden. Now there is a hotel."
+      ],
+      "words": [
+        "w-001329",
+        "w-000260",
+        "w-000153",
+        "w-000183",
+        "w-001142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001786",
+      "ar": "يَوْمَ السَّبْتِ تَجَوَّلْتُ مَعَ جَدِّي فِي الْحَارَةِ الْقَدِيمَةِ.",
+      "plain": "يوم السبت تجولت مع جدي في الحارة القديمة.",
+      "en": [
+        "On Saturday I strolled with my grandfather around the old quarter."
+      ],
+      "words": [
+        "w-000040",
+        "w-000539",
+        "w-001351",
+        "w-000036",
+        "w-000132",
+        "w-000110",
+        "w-001333",
+        "w-000142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001787",
+      "ar": "دَخَلْنَا مِنْ بَوَّابَةٍ حَجَرِيَّةٍ ذَاتِ قَوْسٍ كَبِيرٍ.",
+      "plain": "دخلنا من بوابة حجرية ذات قوس كبير.",
+      "en": [
+        "We went in through a stone gate with a big arch."
+      ],
+      "words": [
+        "w-000059",
+        "w-000018",
+        "w-001049",
+        "w-001338",
+        "w-001280",
+        "w-001336",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001788",
+      "ar": "قَالَ جَدِّي: فِي الْمَاضِي كَانَ هُنَاكَ سُورٌ، وَكَانَتْ هُنَاكَ سَبْعُ بَوَّابَاتٍ.",
+      "plain": "قال جدي: في الماضي كان هناك سور، وكانت هناك سبع بوابات.",
+      "en": [
+        "My grandfather said: in the past there was a wall, and there were seven gates."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000110",
+        "w-001008",
+        "w-001329",
+        "w-000260",
+        "w-001334",
+        "w-000294",
+        "w-001049"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001789",
+      "ar": "مَشَيْنَا فِي زُقَاقٍ ضَيِّقٍ. هُنَاكَ عَطَّارٌ يَبِيعُ التَّوَابِلَ، وَمَحَلٌّ صَغِيرٌ لِلْفَخَّارِ.",
+      "plain": "مشينا في زقاق ضيق. هناك عطار يبيع التوابل، ومحل صغير للفخار.",
+      "en": [
+        "We walked down a narrow alley. There is a spice seller selling spices, and a little shop for pottery."
+      ],
+      "words": [
+        "w-000156",
+        "w-000110",
+        "w-000907",
+        "w-000424",
+        "w-000260",
+        "w-001342",
+        "w-000522",
+        "w-001343",
+        "w-001246",
+        "w-000108",
+        "w-001341"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001790",
+      "ar": "سَأَلْتُ: وَمَا هٰذَا الْمَبْنَى الْكَبِيرُ يَا جَدِّي؟",
+      "plain": "سألت: وما هذا المبنى الكبير يا جدي؟",
+      "en": [
+        "I asked: and what is this big building, Grandpa?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000221",
+        "w-000197",
+        "w-000159",
+        "w-000107",
+        "w-000316",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001791",
+      "ar": "قَالَ: كَانَ هُنَا خَانٌ. فِي الْخَانِ نَامَ التُّجَّارُ، وَنَامَتْ جِمَالُ الْقَافِلَةِ فِي السَّاحَةِ.",
+      "plain": "قال: كان هنا خان. في الخان نام التجار، ونامت جمال القافلة في الساحة.",
+      "en": [
+        "He said: there was an inn here. The merchants slept in the inn, and the camels of the caravan slept in the yard."
+      ],
+      "words": [
+        "w-000104",
+        "w-001329",
+        "w-000259",
+        "w-001347",
+        "w-000110",
+        "w-000103",
+        "w-001348",
+        "w-000119",
+        "w-001349",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001792",
+      "ar": "الْآنَ الْخَانُ مَتْحَفٌ، وَفِي السَّاحَةِ نَافُورَةٌ.",
+      "plain": "الآن الخان متحف، وفي الساحة نافورة.",
+      "en": [
+        "Now the inn is a museum, and in the yard is a fountain."
+      ],
+      "words": [
+        "w-000183",
+        "w-001347",
+        "w-000833",
+        "w-000110",
+        "w-000595",
+        "w-000838"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001793",
+      "ar": "قَالَ جَدِّي: وَهُنَاكَ، تَحْتَ الْفَانُوسِ، كَانَ دُكَّانُ النُّحَاسِ. فِي شَبَابِي عَمِلْتُ هُنَاكَ.",
+      "plain": "قال جدي: وهناك، تحت الفانوس، كان دكان النحاس. في شبابي عملت هناك.",
+      "en": [
+        "My grandfather said: and there, under the lantern, was the copper shop. In my youth I worked there."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000260",
+        "w-000262",
+        "w-001339",
+        "w-001329",
+        "w-000135",
+        "w-001340",
+        "w-000110",
+        "w-001300",
+        "w-000341"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001794",
+      "ar": "نَظَرْتُ إِلَى الدُّكَّانِ. الْيَوْمَ هُوَ مَحَلٌّ يَبِيعُ الْهَوَاتِفَ!",
+      "plain": "نظرت إلى الدكان. اليوم هو محل يبيع الهواتف!",
+      "en": [
+        "I looked at the shop. Today it is a shop that sells phones!"
+      ],
+      "words": [
+        "w-000088",
+        "w-000161",
+        "w-000135",
+        "w-000040",
+        "w-000032",
+        "w-001246",
+        "w-000522",
+        "w-000226"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001795",
+      "ar": "ضَحِكَ جَدِّي: الْحَارَةُ قَدِيمَةٌ، لٰكِنِ الْحَيَاةُ جَدِيدَةٌ كُلَّ يَوْمٍ.",
+      "plain": "ضحك جدي: الحارة قديمة، لكن الحياة جديدة كل يوم.",
+      "en": [
+        "My grandfather laughed: the quarter is old, but life is new every day."
+      ],
+      "words": [
+        "w-000081",
+        "w-000132",
+        "w-001333",
+        "w-000142",
+        "w-000200",
+        "w-001167",
+        "w-000141",
+        "w-000358",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u118.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006736",
+        "x-0006737",
+        "x-0006738",
+        "x-0006739",
+        "x-0006740",
+        "x-0006741",
+        "x-0006742",
+        "x-0006743",
+        "x-0006744",
+        "x-0006745"
+      ]
+    },
+    {
+      "id": "u118.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006746",
+        "x-0006747",
+        "x-0006748",
+        "x-0006749",
+        "x-0006750",
+        "x-0006751",
+        "x-0006752",
+        "x-0006753",
+        "x-0006754"
+      ]
+    },
+    {
+      "id": "u118.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006755",
+        "x-0006756",
+        "x-0006757",
+        "x-0006758",
+        "x-0006759",
+        "x-0006760",
+        "x-0006761",
+        "x-0006762",
+        "x-0006763"
+      ]
+    },
+    {
+      "id": "u118.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006764",
+        "x-0006765",
+        "x-0006766",
+        "x-0006767",
+        "x-0006768",
+        "x-0006769",
+        "x-0006770",
+        "x-0006771",
+        "x-0006772"
+      ]
+    },
+    {
+      "id": "u118.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006773",
+        "x-0006774",
+        "x-0006775",
+        "x-0006776",
+        "x-0006777",
+        "x-0006778",
+        "x-0006779",
+        "x-0006780",
+        "x-0006781"
+      ]
+    },
+    {
+      "id": "u118.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006782",
+        "x-0006783",
+        "x-0006784",
+        "x-0006785",
+        "x-0006786",
+        "x-0006787",
+        "x-0006788",
+        "x-0006789"
+      ]
+    },
+    {
+      "id": "u118.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006790",
+        "x-0006791",
+        "x-0006792",
+        "x-0006793",
+        "x-0006794",
+        "x-0006795",
+        "x-0006796",
+        "x-0006797"
+      ]
+    },
+    {
+      "id": "u118.8",
+      "title": "Story: The old quarter",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006798",
+        "x-0006799",
+        "x-0006800",
+        "x-0006801",
+        "x-0006802",
+        "x-0006803",
+        "x-0006804",
+        "x-0006805",
+        "x-0006806"
+      ]
+    },
+    {
+      "id": "u118.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0006807",
+        "x-0006808",
+        "x-0006809",
+        "x-0006810",
+        "x-0006811",
+        "x-0006812",
+        "x-0006813",
+        "x-0006814",
+        "x-0006815",
+        "x-0006816"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0006736",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001329",
+        "options": [
+          "he was",
+          "he got used to",
+          "wrapped"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006737",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَانَ",
+        "word": "w-001329",
+        "prompt": "meaning",
+        "extra": [
+          "ئ",
+          "ظُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006738",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001330",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001330",
+        "options": [
+          "coppersmith",
+          "seventh",
+          "boat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006739",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001330",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَحَّاس",
+        "word": "w-001330",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "جِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006740",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001331",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001331",
+        "options": [
+          "marble",
+          "author",
+          "fishing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006741",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001331",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُخَام",
+        "word": "w-001331",
+        "prompt": "meaning",
+        "extra": [
+          "ذ",
+          "طِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006742",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001332",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001332",
+        "options": [
+          "lane",
+          "spoon",
+          "he sat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006743",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001332",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَرْب",
+        "word": "w-001332",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006744",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001333",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001333",
+        "options": [
+          "quarter (of an old town)",
+          "lightning",
+          "he woke up"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006745",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001333",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَارَة",
+        "word": "w-001333",
+        "prompt": "meaning",
+        "extra": [
+          "غْ",
+          "ذْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006746",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001334",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001334",
+        "options": [
+          "town wall",
+          "soap",
+          "until"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006747",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001334",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سُور",
+        "word": "w-001334",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "طُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006748",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001335",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001335",
+        "options": [
+          "fort",
+          "airport",
+          "fifty"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006749",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001335",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَلْعَة",
+        "word": "w-001335",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006750",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001336",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001336",
+        "options": [
+          "arch",
+          "hair",
+          "clean"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006751",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001336",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَوْس",
+        "word": "w-001336",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "لَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006752",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001337",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001337",
+        "options": [
+          "stone",
+          "he noticed",
+          "he said"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006753",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001337",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَجَر",
+        "word": "w-001337",
+        "prompt": "meaning",
+        "extra": [
+          "يِ",
+          "زَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006754",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001338",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001338",
+        "options": [
+          "made of stone",
+          "on foot",
+          "goods"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006755",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001338",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَجَرِيّ",
+        "word": "w-001338",
+        "prompt": "meaning",
+        "extra": [
+          "وً",
+          "ت"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006756",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001339",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001339",
+        "options": [
+          "lantern",
+          "he moved (something)",
+          "he discovered"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006757",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001339",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَانُوس",
+        "word": "w-001339",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "ك"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006758",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001340",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001340",
+        "options": [
+          "copper",
+          "made",
+          "prize"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006759",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001340",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نُحَاس",
+        "word": "w-001340",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "طِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006760",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001341",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001341",
+        "options": [
+          "pottery",
+          "yesterday",
+          "mountain"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006761",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001341",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَخَّار",
+        "word": "w-001341",
+        "prompt": "meaning",
+        "extra": [
+          "شَ",
+          "تْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006762",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001342",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001342",
+        "options": [
+          "spice seller",
+          "port",
+          "corn"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006763",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001342",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَطَّار",
+        "word": "w-001342",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "هْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006764",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001343",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001343",
+        "options": [
+          "spices",
+          "nose",
+          "I was"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006765",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001343",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَوَابِل",
+        "word": "w-001343",
+        "prompt": "meaning",
+        "extra": [
+          "وِ",
+          "صّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006766",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001344",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001344",
+        "options": [
+          "historic",
+          "hammer",
+          "come on"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006767",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001344",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَثَرِيّ",
+        "word": "w-001344",
+        "prompt": "meaning",
+        "extra": [
+          "صُ",
+          "زّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006768",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001345",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001345",
+        "options": [
+          "century",
+          "daytime",
+          "he paid"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006769",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001345",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَرْن",
+        "word": "w-001345",
+        "prompt": "meaning",
+        "extra": [
+          "سّ",
+          "فَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006770",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001346",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001346",
+        "options": [
+          "craft",
+          "proud",
+          "firewood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006771",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001346",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِرْفَة",
+        "word": "w-001346",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "ظُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006772",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001347",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001347",
+        "options": [
+          "inn (for travelling merchants)",
+          "rock",
+          "autumn"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006773",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001347",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَان",
+        "word": "w-001347",
+        "prompt": "meaning",
+        "extra": [
+          "خِّ",
+          "ؤَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006774",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001348",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001348",
+        "options": [
+          "merchant",
+          "he raced (with others)",
+          "bottle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006775",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001348",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَاجِر",
+        "word": "w-001348",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "حَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006776",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001349",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001349",
+        "options": [
+          "caravan",
+          "book",
+          "he drank"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006777",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001349",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَافِلَة",
+        "word": "w-001349",
+        "prompt": "meaning",
+        "extra": [
+          "شَّ",
+          "طَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006778",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001350",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001350",
+        "options": [
+          "goods",
+          "cough",
+          "humble"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006779",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001350",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بِضَاعَة",
+        "word": "w-001350",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "صَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006780",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001351",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001351",
+        "options": [
+          "he strolled around",
+          "on foot",
+          "why"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006781",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001351",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَجَوَّلَ",
+        "word": "w-001351",
+        "prompt": "meaning",
+        "extra": [
+          "بِّ",
+          "مْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006782",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001762",
+        "options": [
+          "There is an old market in the middle of the city.",
+          "The spice seller sells spices.",
+          "The merchant is selling a beautiful rug."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006783",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001339",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001763",
+        "options": [
+          "There is a lantern above every door.",
+          "There was a fort on the mountain.",
+          "The spice seller sells spices."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006784",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000475",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001764",
+        "options": [
+          "There is a fountain in the square.",
+          "This is an old stone house with a big door.",
+          "Is there a museum here? Yes, there is a small museum."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006785",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001765",
+        "options": [
+          "There was an old wall in front of the fort.",
+          "The floor of the yard is marble.",
+          "There is a fountain in the square."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006786",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001766",
+        "options": [
+          "There was a fort on the mountain.",
+          "The spice seller sells spices.",
+          "There is no lift in this historic building."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006787",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001344",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001767",
+        "options": [
+          "There is no lift in this historic building.",
+          "The minaret is higher than the dome.",
+          "There was an old wall in front of the fort."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006788",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001768",
+        "options": [
+          "There is no water in the well now.",
+          "This lane is narrow and long.",
+          "The merchant is selling a beautiful rug."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006789",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001336",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001769",
+        "options": [
+          "The arch above the gate is of stone.",
+          "We strolled around the old quarter for two hours.",
+          "There is an old market in the middle of the city."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006790",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001762"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006791",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001339",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001763"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006792",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000475",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001764"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006793",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001765"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006794",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001348",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001782",
+        "gap": 0,
+        "options": [
+          "التَّاجِرُ",
+          "كَبِيرٌ",
+          "ضَيِّقٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006795",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001338",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001783",
+        "gap": 2,
+        "options": [
+          "حَجَرِيٌّ",
+          "فَانُوسٌ",
+          "الْحَيَاةُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006796",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000108",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001784",
+        "gap": 7,
+        "options": [
+          "صَغِيرٌ",
+          "سُوقٌ",
+          "وَطَوِيلٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006797",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001785",
+        "gap": 0,
+        "options": [
+          "كَانَتْ",
+          "قَوْسٍ",
+          "مَصْعَدٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006798",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001351",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001786",
+        "options": [
+          "On Saturday I strolled with my grandfather around the old quarter.",
+          "My grandfather said: in the past there was a wall, and there were seven gates.",
+          "We walked down a narrow alley. There is a spice seller selling spices, and a little shop for pottery."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006799",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001338",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001787",
+        "options": [
+          "We went in through a stone gate with a big arch.",
+          "Now the inn is a museum, and in the yard is a fountain.",
+          "My grandfather said: in the past there was a wall, and there were seven gates."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006800",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001788",
+        "options": [
+          "My grandfather said: in the past there was a wall, and there were seven gates.",
+          "My grandfather laughed: the quarter is old, but life is new every day.",
+          "My grandfather said: and there, under the lantern, was the copper shop. In my youth I worked there."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006801",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001342",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001789",
+        "options": [
+          "We walked down a narrow alley. There is a spice seller selling spices, and a little shop for pottery.",
+          "We went in through a stone gate with a big arch.",
+          "I asked: and what is this big building, Grandpa?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006802",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001786",
+          "s-001787",
+          "s-001788",
+          "s-001789",
+          "s-001790",
+          "s-001791",
+          "s-001792",
+          "s-001793",
+          "s-001794",
+          "s-001795"
+        ],
+        "question": "How many gates were there in the past?",
+        "options": [
+          "Seven",
+          "Five",
+          "Two"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006803",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001786",
+          "s-001787",
+          "s-001788",
+          "s-001789",
+          "s-001790",
+          "s-001791",
+          "s-001792",
+          "s-001793",
+          "s-001794",
+          "s-001795"
+        ],
+        "question": "What is the inn now?",
+        "options": [
+          "A museum",
+          "A hotel",
+          "A phone shop"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006804",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001786",
+          "s-001787",
+          "s-001788",
+          "s-001789",
+          "s-001790",
+          "s-001791",
+          "s-001792",
+          "s-001793",
+          "s-001794",
+          "s-001795"
+        ],
+        "question": "Where did the grandfather work when he was young?",
+        "options": [
+          "In the copper shop",
+          "In the inn",
+          "At the spice seller's"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006805",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001786",
+          "s-001787",
+          "s-001788",
+          "s-001789",
+          "s-001790",
+          "s-001791",
+          "s-001792",
+          "s-001793",
+          "s-001794",
+          "s-001795"
+        ],
+        "question": "What does the old copper shop sell today?",
+        "options": [
+          "Phones",
+          "Pottery",
+          "Spices"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006806",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000260",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001786",
+          "s-001787",
+          "s-001788",
+          "s-001789",
+          "s-001790",
+          "s-001791",
+          "s-001792",
+          "s-001793",
+          "s-001794",
+          "s-001795"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006807",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001325",
+        "options": [
+          "eagle",
+          "thing",
+          "museum"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006808",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001093",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001093",
+        "options": [
+          "actor",
+          "airport",
+          "yes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006809",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001324",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001324",
+        "options": [
+          "snail",
+          "subject",
+          "he was glad"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006810",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001107",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001107",
+        "options": [
+          "certain",
+          "understood",
+          "asleep"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006811",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000081",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001609",
+        "options": [
+          "The class laughed. Sami said: the sleeper! And he looked at Adam.",
+          "The picture is clear.",
+          "Life in the countryside is quiet and different from life in the city."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006812",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000090",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001612",
+        "options": [
+          "The desk is the place of writing, and the school is the place of study.",
+          "Yesterday the father booked the tickets, and tomorrow we will travel.",
+          "The teacher said: good! And now a hard question. Who searches for information?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006813",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001133",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001480",
+        "options": [
+          "The flight attendant is kind. She gave the children juice.",
+          "The baker has a big black moustache.",
+          "We will not begin before five o'clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006814",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001105",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُهِمّ",
+        "word": "w-001105",
+        "prompt": "meaning",
+        "extra": [
+          "يً",
+          "فَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006815",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001249",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَزَنَ",
+        "word": "w-001249",
+        "prompt": "meaning",
+        "extra": [
+          "ظّ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006816",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001288",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَحِيف",
+        "word": "w-001288",
+        "prompt": "meaning",
+        "extra": [
+          "ح",
+          "صّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

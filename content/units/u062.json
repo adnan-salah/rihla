@@ -1,0 +1,2909 @@
+{
+  "id": "u062",
+  "section": 4,
+  "title": "Family",
+  "goal": "Talk about the people in a family, and tell he-words from she-words.",
+  "guide": "Every Arabic noun is a he-word or a she-word. Most she-words end in ة: جَدَّةٌ, عَمَّةٌ, خَالَةٌ, مَدْرَسَةٌ. Words for women and girls are she-words even without it: أُمٌّ, أُخْتٌ, بِنْتٌ. A few other words are she-words too and just have to be learnt, such as شَمْسٌ (sun), أَرْضٌ (earth), يَدٌ (hand) and عَيْنٌ (eye).\n\nA describing word copies its noun: أَخٌ كَبِيرٌ but أُخْتٌ كَبِيرَةٌ. So does \"this\": هٰذَا أَخِي, هٰذِهِ أُخْتِي. Add ة to زَوْجٌ (husband) for زَوْجَةٌ (wife), to حَفِيدٌ for a granddaughter, and to ابْنٌ for ابْنَةٌ, a daughter.\n\nTo compare two people use أَكْبَرُ مِنْ, \"bigger than\" or \"older than\", and أَصْغَرُ مِنْ, \"smaller than\" or \"younger than\". These two do not change for a she-word.",
+  "lamp": "ـة",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000346",
+      "w-000347",
+      "w-000348",
+      "w-000349",
+      "w-000350",
+      "w-000351",
+      "w-000352",
+      "w-000353",
+      "w-000354",
+      "w-000355",
+      "w-000356",
+      "w-000357",
+      "w-000358",
+      "w-000359",
+      "w-000360",
+      "w-000361",
+      "w-000362",
+      "w-000363",
+      "w-000364"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000275",
+      "ar": "هٰذَا أَخِي وَهٰذِهِ أُخْتِي.",
+      "plain": "هذا أخي وهذه أختي.",
+      "en": [
+        "This is my brother and this is my sister."
+      ],
+      "words": [
+        "w-000197",
+        "w-000062",
+        "w-000198",
+        "w-000228"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000276",
+      "ar": "الْجَدُّ عَجُوزٌ وَالْحَفِيدُ شَابٌّ.",
+      "plain": "الجد عجوز والحفيد شاب.",
+      "en": [
+        "The grandfather is elderly and the grandson is a young man."
+      ],
+      "words": [
+        "w-000132",
+        "w-000350",
+        "w-000347",
+        "w-000349"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000277",
+      "ar": "الزَّوْجُ مُهَنْدِسٌ وَالزَّوْجَةُ طَبِيبَةٌ.",
+      "plain": "الزوج مهندس والزوجة طبيبة.",
+      "en": [
+        "The husband is an engineer and the wife is a doctor."
+      ],
+      "words": [
+        "w-000346",
+        "w-000325",
+        "w-000324"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000278",
+      "ar": "سَامِي أَكْبَرُ مِنْ لَيْلَى.",
+      "plain": "سامي أكبر من ليلى.",
+      "en": [
+        "Sami is older than Layla."
+      ],
+      "words": [
+        "w-000112",
+        "w-000353",
+        "w-000018",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000279",
+      "ar": "لَيْلَى أَصْغَرُ مِنْ سَامِي.",
+      "plain": "ليلى أصغر من سامي.",
+      "en": [
+        "Layla is younger than Sami."
+      ],
+      "words": [
+        "w-000160",
+        "w-000354",
+        "w-000018",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000280",
+      "ar": "الرَّضِيعُ صَغِيرٌ جِدًّا.",
+      "plain": "الرضيع صغير جدا.",
+      "en": [
+        "The baby is very small."
+      ],
+      "words": [
+        "w-000348",
+        "w-000108",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000281",
+      "ar": "الْعَمَّةُ مُتَزَوِّجَةٌ وَالْخَالَةُ مُتَزَوِّجَةٌ أَيْضًا.",
+      "plain": "العمة متزوجة والخالة متزوجة أيضا.",
+      "en": [
+        "The father's sister is married and the mother's sister is married too."
+      ],
+      "words": [
+        "w-000231",
+        "w-000355",
+        "w-000230",
+        "w-000342"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000282",
+      "ar": "الْوَالِدَانِ فِي الْبَيْتِ مَعَ الرَّضِيعِ.",
+      "plain": "الوالدان في البيت مع الرضيع.",
+      "en": [
+        "The parents are at home with the baby."
+      ],
+      "words": [
+        "w-000352",
+        "w-000110",
+        "w-000125",
+        "w-000036",
+        "w-000348"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000283",
+      "ar": "الْجَدَّةُ طَيِّبَةٌ وَكَرِيمَةٌ.",
+      "plain": "الجدة طيبة وكريمة.",
+      "en": [
+        "The grandmother is kind-hearted and generous."
+      ],
+      "words": [
+        "w-000154",
+        "w-000361",
+        "w-000362"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000284",
+      "ar": "عَاشَ الْجَدُّ فِي الْمَزْرَعَةِ.",
+      "plain": "عاش الجد في المزرعة.",
+      "en": [
+        "The grandfather lived on the farm."
+      ],
+      "words": [
+        "w-000363",
+        "w-000132",
+        "w-000110",
+        "w-000250"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000285",
+      "ar": "مَهَا بِنْتٌ وَحِيدَةٌ.",
+      "plain": "مها بنت وحيدة.",
+      "en": [
+        "Maha is an only daughter."
+      ],
+      "words": [
+        "w-000106",
+        "w-000015",
+        "w-000356"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000286",
+      "ar": "سَامِي مِثْلُ الْوَالِدِ: طَوِيلٌ وَقَوِيٌّ.",
+      "plain": "سامي مثل الوالد: طويل وقوي.",
+      "en": [
+        "Sami is like the father: tall and strong."
+      ],
+      "words": [
+        "w-000112",
+        "w-000359",
+        "w-000233",
+        "w-000191",
+        "w-000242"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000287",
+      "ar": "الْأَهْلُ مَعًا فِي بَيْتِ الْجَدِّ.",
+      "plain": "الأهل معا في بيت الجد.",
+      "en": [
+        "The family are together at the grandfather's house."
+      ],
+      "words": [
+        "w-000351",
+        "w-000357",
+        "w-000110",
+        "w-000125",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000288",
+      "ar": "فِي الْعَائِلَةِ طِفْلٌ وَاحِدٌ فَقَطْ.",
+      "plain": "في العائلة طفل واحد فقط.",
+      "en": [
+        "In the family there is only one child."
+      ],
+      "words": [
+        "w-000110",
+        "w-000232",
+        "w-000070",
+        "w-000288",
+        "w-000360"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000289",
+      "ar": "رَسَمَ سَامِي شَجَرَةَ الْعَائِلَةِ.",
+      "plain": "رسم سامي شجرة العائلة.",
+      "en": [
+        "Sami drew the family tree."
+      ],
+      "words": [
+        "w-000364",
+        "w-000112",
+        "w-000043",
+        "w-000232"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000290",
+      "ar": "فِي الشَّجَرَةِ الْجَدُّ وَالْجَدَّةُ.",
+      "plain": "في الشجرة الجد والجدة.",
+      "en": [
+        "In the tree are the grandfather and the grandmother."
+      ],
+      "words": [
+        "w-000110",
+        "w-000043",
+        "w-000132",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000291",
+      "ar": "الْوَالِدُ ابْنُ الْجَدِّ وَالْجَدَّةِ.",
+      "plain": "الوالد ابن الجد والجدة.",
+      "en": [
+        "The father is the son of the grandfather and the grandmother."
+      ],
+      "words": [
+        "w-000233",
+        "w-000192",
+        "w-000132",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000292",
+      "ar": "الْعَمَّةُ أُخْتُ الْوَالِدِ، وَهِيَ مُتَزَوِّجَةٌ.",
+      "plain": "العمة أخت الوالد، وهي متزوجة.",
+      "en": [
+        "The aunt is the father's sister, and she is married."
+      ],
+      "words": [
+        "w-000231",
+        "w-000228",
+        "w-000233",
+        "w-000202",
+        "w-000355"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000293",
+      "ar": "زَوْجُ الْعَمَّةِ نَجَّارٌ مَاهِرٌ.",
+      "plain": "زوج العمة نجار ماهر.",
+      "en": [
+        "The aunt's husband is a skilful carpenter."
+      ],
+      "words": [
+        "w-000346",
+        "w-000231",
+        "w-000332",
+        "w-000344"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000294",
+      "ar": "سَامِي حَفِيدُ الْجَدِّ، وَلَيْلَى حَفِيدَةُ الْجَدِّ أَيْضًا.",
+      "plain": "سامي حفيد الجد، وليلى حفيدة الجد أيضا.",
+      "en": [
+        "Sami is the grandfather's grandson, and Layla is the grandfather's granddaughter too."
+      ],
+      "words": [
+        "w-000112",
+        "w-000347",
+        "w-000132",
+        "w-000160",
+        "w-000342"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000295",
+      "ar": "سَامِي أَكْبَرُ مِنْ لَيْلَى، وَالرَّضِيعُ أَصْغَرُ طِفْلٍ فِي الْعَائِلَةِ.",
+      "plain": "سامي أكبر من ليلى، والرضيع أصغر طفل في العائلة.",
+      "en": [
+        "Sami is older than Layla, and the baby is the youngest child in the family."
+      ],
+      "words": [
+        "w-000112",
+        "w-000353",
+        "w-000018",
+        "w-000160",
+        "w-000348",
+        "w-000354",
+        "w-000070",
+        "w-000110",
+        "w-000232"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000296",
+      "ar": "قَالَتِ الْجَدَّةُ: هٰذِهِ شَجَرَةٌ جَمِيلَةٌ! كُلُّ الْأَهْلِ مَعًا.",
+      "plain": "قالت الجدة: هذه شجرة جميلة! كل الأهل معا.",
+      "en": [
+        "The grandmother said: this is a beautiful tree! The whole family together."
+      ],
+      "words": [
+        "w-000104",
+        "w-000154",
+        "w-000198",
+        "w-000043",
+        "w-000111",
+        "w-000358",
+        "w-000351",
+        "w-000357"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u062.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002759",
+        "x-0002760",
+        "x-0002761",
+        "x-0002762",
+        "x-0002763",
+        "x-0002764",
+        "x-0002765",
+        "x-0002766",
+        "x-0002767",
+        "x-0002768"
+      ]
+    },
+    {
+      "id": "u062.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002769",
+        "x-0002770",
+        "x-0002771",
+        "x-0002772",
+        "x-0002773",
+        "x-0002774",
+        "x-0002775",
+        "x-0002776",
+        "x-0002777"
+      ]
+    },
+    {
+      "id": "u062.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002778",
+        "x-0002779",
+        "x-0002780",
+        "x-0002781",
+        "x-0002782",
+        "x-0002783",
+        "x-0002784",
+        "x-0002785",
+        "x-0002786",
+        "x-0002787"
+      ]
+    },
+    {
+      "id": "u062.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002788",
+        "x-0002789",
+        "x-0002790",
+        "x-0002791",
+        "x-0002792",
+        "x-0002793",
+        "x-0002794",
+        "x-0002795",
+        "x-0002796"
+      ]
+    },
+    {
+      "id": "u062.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002797",
+        "x-0002798",
+        "x-0002799",
+        "x-0002800",
+        "x-0002801",
+        "x-0002802",
+        "x-0002803",
+        "x-0002804"
+      ]
+    },
+    {
+      "id": "u062.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002805",
+        "x-0002806",
+        "x-0002807",
+        "x-0002808",
+        "x-0002809",
+        "x-0002810",
+        "x-0002811",
+        "x-0002812"
+      ]
+    },
+    {
+      "id": "u062.7",
+      "title": "Passage: A family tree",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002813",
+        "x-0002814",
+        "x-0002815",
+        "x-0002816",
+        "x-0002817",
+        "x-0002818",
+        "x-0002819",
+        "x-0002820"
+      ]
+    },
+    {
+      "id": "u062.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0002821",
+        "x-0002822",
+        "x-0002823",
+        "x-0002824",
+        "x-0002825",
+        "x-0002826",
+        "x-0002827",
+        "x-0002828",
+        "x-0002829",
+        "x-0002830"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0002759",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000346",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000346",
+        "options": [
+          "husband (with ة: wife)",
+          "nine",
+          "work"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002760",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000346",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَوْج",
+        "word": "w-000346",
+        "prompt": "meaning",
+        "extra": [
+          "وَ",
+          "تِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002761",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000347",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000347",
+        "options": [
+          "grandson (with ة: granddaughter)",
+          "moon",
+          "he drew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002762",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000347",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَفِيد",
+        "word": "w-000347",
+        "prompt": "meaning",
+        "extra": [
+          "دْ",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002763",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000348",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000348",
+        "options": [
+          "baby",
+          "that",
+          "seven"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002764",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000348",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَضِيع",
+        "word": "w-000348",
+        "prompt": "meaning",
+        "extra": [
+          "مِ",
+          "غَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002765",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000349",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000349",
+        "options": [
+          "young man",
+          "place",
+          "family"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002766",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000349",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَابّ",
+        "word": "w-000349",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "قِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002767",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000350",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000350",
+        "options": [
+          "elderly",
+          "above",
+          "four"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002768",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000350",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَجُوز",
+        "word": "w-000350",
+        "prompt": "meaning",
+        "extra": [
+          "طُ",
+          "رِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002769",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000351",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000351",
+        "options": [
+          "family",
+          "beans",
+          "books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002770",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000351",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَهْل",
+        "word": "w-000351",
+        "prompt": "meaning",
+        "extra": [
+          "بَ",
+          "غُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002771",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000352",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000352",
+        "options": [
+          "parents",
+          "he left behind",
+          "he knew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002772",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000352",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَالِدَانِ",
+        "word": "w-000352",
+        "prompt": "meaning",
+        "extra": [
+          "عْ",
+          "عَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002773",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000353",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000353",
+        "options": [
+          "bigger",
+          "house",
+          "beauty"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002774",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000353",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَكْبَر",
+        "word": "w-000353",
+        "prompt": "meaning",
+        "extra": [
+          "هٰ",
+          "نَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002775",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000354",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000354",
+        "options": [
+          "smaller",
+          "shade",
+          "juice"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002776",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000354",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَصْغَر",
+        "word": "w-000354",
+        "prompt": "meaning",
+        "extra": [
+          "فَّ",
+          "ؤَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002777",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000355",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000355",
+        "options": [
+          "married",
+          "that",
+          "trees"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002778",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000355",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَزَوِّج",
+        "word": "w-000355",
+        "prompt": "meaning",
+        "extra": [
+          "لِ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002779",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000356",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000356",
+        "options": [
+          "only",
+          "sister",
+          "Mr"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002780",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000356",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَحِيد",
+        "word": "w-000356",
+        "prompt": "meaning",
+        "extra": [
+          "أَ",
+          "بَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002781",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000357",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000357",
+        "options": [
+          "together",
+          "because",
+          "car"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002782",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000357",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَعًا",
+        "word": "w-000357",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002783",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000358",
+        "options": [
+          "all",
+          "window",
+          "stairs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002784",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كُلّ",
+        "word": "w-000358",
+        "prompt": "meaning",
+        "extra": [
+          "نْ",
+          "خُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002785",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000359",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000359",
+        "options": [
+          "like",
+          "bigger",
+          "Maha (a girl's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002786",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000359",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِثْلُ",
+        "word": "w-000359",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "طْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002787",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000360",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000360",
+        "options": [
+          "only",
+          "back",
+          "strong"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002788",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000360",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَقَطْ",
+        "word": "w-000360",
+        "prompt": "meaning",
+        "extra": [
+          "زُ",
+          "لً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002789",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000361",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000361",
+        "options": [
+          "good",
+          "son",
+          "he slept"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002790",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000361",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَيِّب",
+        "word": "w-000361",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "أُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002791",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000362",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000362",
+        "options": [
+          "generous",
+          "strong",
+          "liver"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002792",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000362",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَرِيم",
+        "word": "w-000362",
+        "prompt": "meaning",
+        "extra": [
+          "هِ",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002793",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000363",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000363",
+        "options": [
+          "he lived",
+          "(used when calling someone)",
+          "green"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002794",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000363",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَاشَ",
+        "word": "w-000363",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "فِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002795",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000364",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000364",
+        "options": [
+          "he drew",
+          "bigger",
+          "bread"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002796",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000364",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَسَمَ",
+        "word": "w-000364",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "قَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002797",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000275",
+        "options": [
+          "This is my brother and this is my sister.",
+          "Sami is older than Layla.",
+          "The grandfather lived on the farm."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002798",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000350",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000276",
+        "options": [
+          "The grandfather is elderly and the grandson is a young man.",
+          "In the family there is only one child.",
+          "The baby is very small."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002799",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000346",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000277",
+        "options": [
+          "The husband is an engineer and the wife is a doctor.",
+          "This is my brother and this is my sister.",
+          "The grandfather is elderly and the grandson is a young man."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002800",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000353",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000278",
+        "options": [
+          "Sami is older than Layla.",
+          "The father's sister is married and the mother's sister is married too.",
+          "The family are together at the grandfather's house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002801",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000354",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000279",
+        "options": [
+          "Layla is younger than Sami.",
+          "The husband is an engineer and the wife is a doctor.",
+          "The baby is very small."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002802",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000348",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000280",
+        "options": [
+          "The baby is very small.",
+          "The father's sister is married and the mother's sister is married too.",
+          "The grandfather is elderly and the grandson is a young man."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002803",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000355",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000281",
+        "options": [
+          "The father's sister is married and the mother's sister is married too.",
+          "In the family there is only one child.",
+          "The grandfather is elderly and the grandson is a young man."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002804",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000352",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000282",
+        "options": [
+          "The parents are at home with the baby.",
+          "The father's sister is married and the mother's sister is married too.",
+          "Sami is like the father: tall and strong."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002805",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000275"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002806",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000350",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000276"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002807",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000346",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000277"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002808",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000353",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000278"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002809",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000356",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000285",
+        "gap": 2,
+        "options": [
+          "وَحِيدَةٌ",
+          "جِدًّا",
+          "أَيْضًا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002810",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000359",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000286",
+        "gap": 1,
+        "options": [
+          "مِثْلُ",
+          "ابْنُ",
+          "شَجَرَةَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002811",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000351",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000287",
+        "gap": 0,
+        "options": [
+          "الْأَهْلُ",
+          "كُلُّ",
+          "الْبَيْتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002812",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000360",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000288",
+        "gap": 4,
+        "options": [
+          "فَقَطْ",
+          "سَامِي",
+          "الْوَالِدُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002813",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000364",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000289",
+        "options": [
+          "Sami drew the family tree.",
+          "The father is the son of the grandfather and the grandmother.",
+          "The grandmother said: this is a beautiful tree! The whole family together."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002814",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000290",
+        "options": [
+          "In the tree are the grandfather and the grandmother.",
+          "The grandmother said: this is a beautiful tree! The whole family together.",
+          "Sami is the grandfather's grandson, and Layla is the grandfather's granddaughter too."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002815",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000233",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000291",
+        "options": [
+          "The father is the son of the grandfather and the grandmother.",
+          "The aunt's husband is a skilful carpenter.",
+          "The aunt is the father's sister, and she is married."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002816",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000355",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000292",
+        "options": [
+          "The aunt is the father's sister, and she is married.",
+          "The aunt's husband is a skilful carpenter.",
+          "Sami is older than Layla, and the baby is the youngest child in the family."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002817",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000289",
+          "s-000290",
+          "s-000291",
+          "s-000292",
+          "s-000293",
+          "s-000294",
+          "s-000295",
+          "s-000296"
+        ],
+        "question": "What did Sami draw?",
+        "options": [
+          "The family tree",
+          "A farm",
+          "A car"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002818",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000289",
+          "s-000290",
+          "s-000291",
+          "s-000292",
+          "s-000293",
+          "s-000294",
+          "s-000295",
+          "s-000296"
+        ],
+        "question": "What is the aunt's husband?",
+        "options": [
+          "A carpenter",
+          "A doctor",
+          "A farmer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002819",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000289",
+          "s-000290",
+          "s-000291",
+          "s-000292",
+          "s-000293",
+          "s-000294",
+          "s-000295",
+          "s-000296"
+        ],
+        "question": "Who is the youngest child in the family?",
+        "options": [
+          "The baby",
+          "Sami",
+          "Layla"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002820",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000289",
+          "s-000290",
+          "s-000291",
+          "s-000292",
+          "s-000293",
+          "s-000294",
+          "s-000295",
+          "s-000296"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002821",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000307",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000307",
+        "options": [
+          "rice",
+          "he cleaned",
+          "clock"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002822",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000280",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000280",
+        "options": [
+          "rug",
+          "apples",
+          "he"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002823",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000331",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000331",
+        "options": [
+          "cook",
+          "far",
+          "who"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002824",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000282",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000282",
+        "options": [
+          "mirror",
+          "cupboard",
+          "side (بِجَانِبِ: beside)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002825",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000261",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000210",
+        "options": [
+          "Where is my notebook?",
+          "Mrs Maha is a doctor too.",
+          "What did Sami eat?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002826",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000273",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000214",
+        "options": [
+          "The notebook is there, beside the lamp.",
+          "He put the pillow on the bed.",
+          "When did the father go to the market?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002827",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000301",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000228",
+        "options": [
+          "Sami took the bag and went to the school.",
+          "In my bag are my book, my notebook and my pen.",
+          "Layla, is this your ruler?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002828",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000319",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَقَفَ",
+        "word": "w-000319",
+        "prompt": "meaning",
+        "extra": [
+          "ف",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002829",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000306",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَاكِرًا",
+        "word": "w-000306",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "طُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002830",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000324",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَبِيب",
+        "word": "w-000324",
+        "prompt": "meaning",
+        "extra": [
+          "ى",
+          "مَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

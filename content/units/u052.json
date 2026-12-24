@@ -1,0 +1,1751 @@
+{
+  "id": "u052",
+  "section": 3,
+  "title": "Asking questions",
+  "goal": "Read and understand question words.",
+  "guide": "هَلْ turns a sentence into a yes-or-no question: هَلْ هٰذَا كِتَابٌ؟ \"Is this a book?\" The answer starts with نَعَمْ (yes) or لَا (no).\n\nOther question words: مَا and مَاذَا (what), مَنْ (who), أَيْنَ (where), مَتَى (when), لِمَاذَا (why) and كَمْ (how many). After كَمْ the thing counted ends in ـًا. The Arabic question mark faces the other way: ؟",
+  "lamp": "هَلْ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000266",
+      "w-000267",
+      "w-000268",
+      "w-000269",
+      "w-000270",
+      "w-000271"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000185",
+      "ar": "هَلْ هٰذَا كِتَابُ سَامِي؟",
+      "plain": "هل هذا كتاب سامي؟",
+      "en": [
+        "Is this Sami's book?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000197",
+        "w-000101",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000186",
+      "ar": "نَعَمْ، هٰذَا كِتَابُ سَامِي.",
+      "plain": "نعم، هذا كتاب سامي.",
+      "en": [
+        "Yes, this is Sami's book."
+      ],
+      "words": [
+        "w-000213",
+        "w-000197",
+        "w-000101",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000187",
+      "ar": "هَلْ أَنْتَ طَالِبٌ؟",
+      "plain": "هل أنت طالب؟",
+      "en": [
+        "Are you a student?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000204",
+        "w-000207"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000188",
+      "ar": "مَنْ هٰذِهِ الْمَرْأَةُ؟",
+      "plain": "من هذه المرأة؟",
+      "en": [
+        "Who is this woman?"
+      ],
+      "words": [
+        "w-000235",
+        "w-000198",
+        "w-000194"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000189",
+      "ar": "هِيَ خَالَةُ لَيْلَى.",
+      "plain": "هي خالة ليلى.",
+      "en": [
+        "She is Layla's aunt."
+      ],
+      "words": [
+        "w-000202",
+        "w-000230",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000190",
+      "ar": "مَاذَا أَكَلَ سَامِي؟",
+      "plain": "ماذا أكل سامي؟",
+      "en": [
+        "What did Sami eat?"
+      ],
+      "words": [
+        "w-000267",
+        "w-000044",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000191",
+      "ar": "مَتَى ذَهَبَ الْوَالِدُ إِلَى السُّوقِ؟",
+      "plain": "متى ذهب الوالد إلى السوق؟",
+      "en": [
+        "When did the father go to the market?"
+      ],
+      "words": [
+        "w-000268",
+        "w-000064",
+        "w-000233",
+        "w-000161",
+        "w-000114"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000192",
+      "ar": "لِمَاذَا الطِّفْلُ حَزِينٌ؟",
+      "plain": "لماذا الطفل حزين؟",
+      "en": [
+        "Why is the child sad?"
+      ],
+      "words": [
+        "w-000269",
+        "w-000070",
+        "w-000240"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000193",
+      "ar": "لِأَنَّ الْقِطَّةَ بَعِيدَةٌ.",
+      "plain": "لأن القطة بعيدة.",
+      "en": [
+        "Because the cat is far away."
+      ],
+      "words": [
+        "w-000270",
+        "w-000150",
+        "w-000144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000194",
+      "ar": "كَمْ كِتَابًا مَعَ لَيْلَى؟",
+      "plain": "كم كتابا مع ليلى؟",
+      "en": [
+        "How many books does Layla have with her?"
+      ],
+      "words": [
+        "w-000271",
+        "w-000101",
+        "w-000036",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u052.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002248",
+        "x-0002249",
+        "x-0002250",
+        "x-0002251",
+        "x-0002252",
+        "x-0002253"
+      ]
+    },
+    {
+      "id": "u052.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002254",
+        "x-0002255",
+        "x-0002256",
+        "x-0002257",
+        "x-0002258",
+        "x-0002259"
+      ]
+    },
+    {
+      "id": "u052.3",
+      "title": "Build the words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002260",
+        "x-0002261",
+        "x-0002262",
+        "x-0002263",
+        "x-0002264",
+        "x-0002265",
+        "x-0002266",
+        "x-0002267",
+        "x-0002268"
+      ]
+    },
+    {
+      "id": "u052.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002269",
+        "x-0002270",
+        "x-0002271",
+        "x-0002272",
+        "x-0002273",
+        "x-0002274"
+      ]
+    },
+    {
+      "id": "u052.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002275",
+        "x-0002276",
+        "x-0002277",
+        "x-0002278",
+        "x-0002279",
+        "x-0002280"
+      ]
+    },
+    {
+      "id": "u052.6",
+      "title": "Passage",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002281",
+        "x-0002282"
+      ]
+    },
+    {
+      "id": "u052.7",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0002283",
+        "x-0002284",
+        "x-0002285",
+        "x-0002286",
+        "x-0002287",
+        "x-0002288",
+        "x-0002289",
+        "x-0002290",
+        "x-0002291",
+        "x-0002292"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0002248",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000266",
+        "options": [
+          "(starts a yes or no question)",
+          "question",
+          "behind"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002249",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "هَ",
+          "لْ"
+        ],
+        "options": [
+          "هَلْ",
+          "جَانِب",
+          "خَلْفَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002250",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000267",
+        "options": [
+          "what (before a doing word)",
+          "he visits",
+          "night"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002251",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "مَ",
+          "ا",
+          "ذَ",
+          "ا"
+        ],
+        "options": [
+          "مَاذَا",
+          "خَرُوف",
+          "شُبَّاك"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002252",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000268",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000268",
+        "options": [
+          "when",
+          "he built",
+          "lesson"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002253",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000268",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "مَ",
+          "تَ",
+          "ى"
+        ],
+        "options": [
+          "مَتَى",
+          "بَيْت",
+          "عَمَل"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002254",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000269",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000269",
+        "options": [
+          "why",
+          "man",
+          "envelope"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002255",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000269",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "لِ",
+          "مَ",
+          "ا",
+          "ذَ",
+          "ا"
+        ],
+        "options": [
+          "لِمَاذَا",
+          "أَرْنَب",
+          "بَرَد"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002256",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000270",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000270",
+        "options": [
+          "because",
+          "he studied",
+          "eye"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002257",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000270",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "لِ",
+          "أَ",
+          "نَّ"
+        ],
+        "options": [
+          "لِأَنَّ",
+          "عَلِمَ",
+          "سُكَّر"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002258",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000271",
+        "options": [
+          "how many",
+          "writer",
+          "bathroom"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002259",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "كَ",
+          "مْ"
+        ],
+        "options": [
+          "كَمْ",
+          "كَتَبَ",
+          "حَال"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002260",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هَلْ",
+        "word": "w-000266",
+        "prompt": "meaning",
+        "extra": [
+          "مَ",
+          "عَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002261",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَاذَا",
+        "word": "w-000267",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "ج"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002262",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000268",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَتَى",
+        "word": "w-000268",
+        "prompt": "meaning",
+        "extra": [
+          "ه",
+          "ز"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002263",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000269",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لِمَاذَا",
+        "word": "w-000269",
+        "prompt": "meaning",
+        "extra": [
+          "وَ",
+          "قَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002264",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000270",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لِأَنَّ",
+        "word": "w-000270",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "حْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002265",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَمْ",
+        "word": "w-000271",
+        "prompt": "meaning",
+        "extra": [
+          "خ",
+          "رِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002266",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000185",
+        "gap": 0,
+        "options": [
+          "هَلْ",
+          "بَعِيدَةٌ",
+          "هِيَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002267",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000186",
+        "gap": 3,
+        "options": [
+          "سَامِي",
+          "الْقِطَّةَ",
+          "لِأَنَّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002268",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000187",
+        "gap": 0,
+        "options": [
+          "هَلْ",
+          "الْمَرْأَةُ",
+          "نَعَمْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002269",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000185",
+        "options": [
+          "Is this Sami's book?",
+          "How many books does Layla have with her?",
+          "What did Sami eat?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002270",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000213",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000186",
+        "options": [
+          "Yes, this is Sami's book.",
+          "Because the cat is far away.",
+          "When did the father go to the market?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002271",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000187",
+        "options": [
+          "Are you a student?",
+          "She is Layla's aunt.",
+          "Why is the child sad?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002272",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000235",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000188",
+        "options": [
+          "Who is this woman?",
+          "Because the cat is far away.",
+          "What did Sami eat?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002273",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000202",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000189",
+        "options": [
+          "She is Layla's aunt.",
+          "When did the father go to the market?",
+          "Why is the child sad?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002274",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000190",
+        "options": [
+          "What did Sami eat?",
+          "She is Layla's aunt.",
+          "Who is this woman?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002275",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000268",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000191",
+        "options": [
+          "When did the father go to the market?",
+          "What did Sami eat?",
+          "Are you a student?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002276",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000269",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000192",
+        "options": [
+          "Why is the child sad?",
+          "What did Sami eat?",
+          "Yes, this is Sami's book."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002277",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000185"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002278",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000213",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000186"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002279",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000187"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002280",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000235",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000188"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002281",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000185",
+          "s-000186",
+          "s-000187",
+          "s-000188",
+          "s-000189",
+          "s-000190",
+          "s-000191",
+          "s-000192",
+          "s-000193",
+          "s-000194"
+        ],
+        "question": "Who is the woman?",
+        "options": [
+          "Layla's aunt",
+          "Sami's mother",
+          "The teacher"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002282",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000185",
+          "s-000186",
+          "s-000187",
+          "s-000188",
+          "s-000189",
+          "s-000190",
+          "s-000191",
+          "s-000192",
+          "s-000193",
+          "s-000194"
+        ],
+        "question": "Why is the child sad?",
+        "options": [
+          "Because the cat is far away",
+          "Because the book is old",
+          "Because the road is long"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002283",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000239",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000239",
+        "options": [
+          "happy",
+          "Maryam (a girl's name)",
+          "well (for water)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002284",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000205",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000205",
+        "options": [
+          "you (to a girl or woman)",
+          "Egypt",
+          "students"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002285",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000219",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000219",
+        "options": [
+          "about",
+          "cold",
+          "he visits"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002286",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000237",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000237",
+        "options": [
+          "fast",
+          "stairs",
+          "mother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002287",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000101",
+        "options": [
+          "This is Sami.",
+          "The lion is strong and the rabbit is fast.",
+          "The picture is very old."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002288",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000107",
+        "options": [
+          "I am Sami.",
+          "The horse is a strong and fast animal.",
+          "On the table there are a phone and a clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002289",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000245",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000160",
+        "options": [
+          "The cow is big and the lamb is small.",
+          "Hello, Layla!",
+          "Sami sat on the chair and read a book."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002290",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَنَا",
+        "word": "w-000203",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002291",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000253",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَزْرَق",
+        "word": "w-000253",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "طَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002292",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000246",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِصَان",
+        "word": "w-000246",
+        "prompt": "meaning",
+        "extra": [
+          "رَ",
+          "دًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

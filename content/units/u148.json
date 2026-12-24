@@ -1,0 +1,2409 @@
+{
+  "id": "u148",
+  "section": 5,
+  "title": "Reading without the marks",
+  "goal": "Read words you know when their vowel marks are missing.",
+  "guide": "Most Arabic that adults read has no vowel marks. This is called reading without تَشْكِيلٌ.\n\nYou can do it because you already know the words. Three things help.\n\nThe shape of the word. A word that starts with مُـ and has a doubled middle is a doer, like مُعَلِّم. A word that starts with يَـ or تَـ is usually a verb happening now.\n\nThe place in the sentence. A sentence often starts with a verb, and the doer comes next. After فِي or مِنْ comes a noun.\n\nThe سِيَاقٌ, the words around it. Some words look the same without marks. كتب can be كَتَبَ, \"he wrote\", or كُتُبٌ, \"books\". In كتب الولد رسالة it must be \"wrote\", because a boy and a letter follow.\n\nMore pairs like this: درس is دَرَسَ, \"he studied\", or دَرْسٌ, \"a lesson\". شعر is شَعْرٌ, \"hair\", or شَعَرَ, \"he felt\". قدم is قَدَمٌ, \"a foot\", or قَدَّمَ, \"he presented\".\n\nIn this unit the story starts without its marks. Read it, then press \"Show the marks\" to check yourself, and read it again.",
+  "lamp": "كتب",
+  "unmarked": true,
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001891",
+      "w-001892",
+      "w-001893",
+      "w-001894",
+      "w-001895",
+      "w-001896",
+      "w-001897",
+      "w-001898"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002663",
+      "ar": "كَتَبَ الْوَلَدُ رِسَالَةً.",
+      "plain": "كتب الولد رسالة.",
+      "en": [
+        "The boy wrote a letter."
+      ],
+      "words": [
+        "w-000005",
+        "w-000021",
+        "w-001188"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002664",
+      "ar": "فِي الْحَقِيبَةِ كُتُبٌ كَثِيرَةٌ.",
+      "plain": "في الحقيبة كتب كثيرة.",
+      "en": [
+        "There are many books in the bag."
+      ],
+      "words": [
+        "w-000110",
+        "w-000272",
+        "w-000011",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002665",
+      "ar": "دَرَسَ سَامِي الدَّرْسَ.",
+      "plain": "درس سامي الدرس.",
+      "en": [
+        "Sami studied the lesson."
+      ],
+      "words": [
+        "w-000010",
+        "w-000112",
+        "w-000017"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002666",
+      "ar": "دَرَّسَ الْمُعَلِّمُ الصَّفَّ.",
+      "plain": "درس المعلم الصف.",
+      "en": [
+        "The teacher taught the class."
+      ],
+      "words": [
+        "w-001564",
+        "w-000134",
+        "w-000402"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002667",
+      "ar": "شَعْرُ الْبِنْتِ طَوِيلٌ.",
+      "plain": "شعر البنت طويل.",
+      "en": [
+        "The girl's hair is long."
+      ],
+      "words": [
+        "w-000757",
+        "w-000015",
+        "w-000191"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002668",
+      "ar": "شَعَرَ الْوَلَدُ بِالْخَوْفِ.",
+      "plain": "شعر الولد بالخوف.",
+      "en": [
+        "The boy felt fear."
+      ],
+      "words": [
+        "w-000757",
+        "w-000021",
+        "w-001526"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002669",
+      "ar": "فِي قَدَمِ اللَّاعِبِ أَلَمٌ.",
+      "plain": "في قدم اللاعب ألم.",
+      "en": [
+        "There is a pain in the player's foot."
+      ],
+      "words": [
+        "w-000110",
+        "w-000656",
+        "w-000653",
+        "w-000792"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002670",
+      "ar": "قَدَّمَ اللَّاعِبُ هَدِيَّةً.",
+      "plain": "قدم اللاعب هدية.",
+      "en": [
+        "The player presented a gift."
+      ],
+      "words": [
+        "w-001565",
+        "w-000653",
+        "w-000379"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002671",
+      "ar": "السِّيَاقُ يُسَاعِدُ الْقَارِئَ.",
+      "plain": "السياق يساعد القارئ.",
+      "en": [
+        "The context helps the reader."
+      ],
+      "words": [
+        "w-001891",
+        "w-000304",
+        "w-001195"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002672",
+      "ar": "فِي هٰذِهِ الْكَلِمَةِ ثَلَاثُ حَرَكَاتٍ.",
+      "plain": "في هذه الكلمة ثلاث حركات.",
+      "en": [
+        "In this word there are three vowel marks."
+      ],
+      "words": [
+        "w-000110",
+        "w-000198",
+        "w-000600",
+        "w-000290",
+        "w-001894"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002673",
+      "ar": "هٰذَا كِتَابٌ بِلَا تَشْكِيلٍ، وَذٰلِكَ كِتَابٌ مَشْكُولٌ.",
+      "plain": "هذا كتاب بلا تشكيل، وذلك كتاب مشكول.",
+      "en": [
+        "This is a book without vowel marks, and that is a book with vowel marks."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-000175",
+        "w-001892",
+        "w-000199",
+        "w-001893"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002674",
+      "ar": "خَمَّنَتْ لَيْلَى مَعْنَى الْكَلِمَةِ.",
+      "plain": "خمنت ليلى معنى الكلمة.",
+      "en": [
+        "Layla guessed the meaning of the word."
+      ],
+      "words": [
+        "w-001895",
+        "w-000160",
+        "w-001189",
+        "w-000600"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002675",
+      "ar": "اسْتَنْتَجَ سَامِي الْجَوَابَ مِنَ السِّيَاقِ.",
+      "plain": "استنتج سامي الجواب من السياق.",
+      "en": [
+        "Sami worked out the answer from the context."
+      ],
+      "words": [
+        "w-001896",
+        "w-000112",
+        "w-000613",
+        "w-000018",
+        "w-001891"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002676",
+      "ar": "تَأَكَّدْ مِنَ الْجَوَابِ قَبْلَ أَنْ تَكْتُبَ.",
+      "plain": "تأكد من الجواب قبل أن تكتب.",
+      "en": [
+        "Make sure of the answer before you write."
+      ],
+      "words": [
+        "w-001897",
+        "w-000018",
+        "w-000613",
+        "w-000217",
+        "w-001109",
+        "w-000005"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002677",
+      "ar": "تَدَرَّبَتْ مَهَا عَلَى الْقِرَاءَةِ كُلَّ يَوْمٍ.",
+      "plain": "تدربت مها على القراءة كل يوم.",
+      "en": [
+        "Maha practised reading every day."
+      ],
+      "words": [
+        "w-001098",
+        "w-000106",
+        "w-000155",
+        "w-000645",
+        "w-000358",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002678",
+      "ar": "تَقْرَأُ لَيْلَى بِطَلَاقَةٍ.",
+      "plain": "تقرأ ليلى بطلاقة.",
+      "en": [
+        "Layla reads fluently."
+      ],
+      "words": [
+        "w-000172",
+        "w-000160",
+        "w-001898"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002679",
+      "ar": "أَحْضَرَ الْجَدُّ كِتَابًا قَدِيمًا وَقَالَ: يَا سَامِي، اقْرَأْ لَنَا هٰذِهِ الْقِصَّةَ.",
+      "plain": "أحضر الجد كتابا قديما وقال: يا سامي، اقرأ لنا هذه القصة.",
+      "en": [
+        "The grandfather brought an old book and said: Sami, read us this story."
+      ],
+      "words": [
+        "w-000605",
+        "w-000132",
+        "w-000101",
+        "w-000142",
+        "w-000104",
+        "w-000316",
+        "w-000112",
+        "w-000172",
+        "w-000381",
+        "w-000198",
+        "w-000598"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002680",
+      "ar": "فَتَحَ سَامِي الْكِتَابَ وَتَعَجَّبَ: هٰذَا الْكِتَابُ بِلَا تَشْكِيلٍ! لَا أَسْتَطِيعُ.",
+      "plain": "فتح سامي الكتاب وتعجب: هذا الكتاب بلا تشكيل! لا أستطيع.",
+      "en": [
+        "Sami opened the book and was amazed: this book has no vowel marks! I cannot."
+      ],
+      "words": [
+        "w-000056",
+        "w-000112",
+        "w-000101",
+        "w-001781",
+        "w-000197",
+        "w-000175",
+        "w-001892",
+        "w-001126"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002681",
+      "ar": "قَالَ الْجَدُّ: تَسْتَطِيعُ. أَنْتَ تَعْرِفُ هٰذِهِ الْكَلِمَاتِ. اُنْظُرْ إِلَى السِّيَاقِ.",
+      "plain": "قال الجد: تستطيع. أنت تعرف هذه الكلمات. انظر إلى السياق.",
+      "en": [
+        "The grandfather said: you can. You know these words. Look at the context."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-001126",
+        "w-000204",
+        "w-001747",
+        "w-000198",
+        "w-000600",
+        "w-000088",
+        "w-000161",
+        "w-001891"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002682",
+      "ar": "قَرَأَ سَامِي بِبُطْءٍ: كَتَبَ الْوَلَدُ رِسَالَةً. ثُمَّ سَأَلَ: كَتَبَ أَوْ كُتُبٌ؟",
+      "plain": "قرأ سامي ببطء: كتب الولد رسالة. ثم سأل: كتب أو كتب؟",
+      "en": [
+        "Sami read slowly: the boy wrote a letter. Then he asked: \"wrote\" or \"books\"?"
+      ],
+      "words": [
+        "w-000172",
+        "w-000112",
+        "w-001866",
+        "w-000005",
+        "w-000021",
+        "w-001188",
+        "w-000189",
+        "w-000173",
+        "w-000215",
+        "w-000011"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002683",
+      "ar": "قَالَ الْجَدُّ: فَكِّرْ. مَنْ يَكْتُبُ الرِّسَالَةَ؟ الْوَلَدُ. إِذَنْ هِيَ: كَتَبَ.",
+      "plain": "قال الجد: فكر. من يكتب الرسالة؟ الولد. إذن هي: كتب.",
+      "en": [
+        "The grandfather said: think. Who writes the letter? The boy. So then it is: \"wrote\"."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000627",
+        "w-000235",
+        "w-000005",
+        "w-001188",
+        "w-000021",
+        "w-001719",
+        "w-000202"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002684",
+      "ar": "ابْتَسَمَ سَامِي وَتَابَعَ: حَمَلَ الْوَلَدُ الرِّسَالَةَ إِلَى مَكْتَبِ الْبَرِيدِ، وَأَلْصَقَ الطَّابَعَ، وَأَرْسَلَهَا إِلَى جَدِّهِ.",
+      "plain": "ابتسم سامي وتابع: حمل الولد الرسالة إلى مكتب البريد، وألصق الطابع، وأرسلها إلى جده.",
+      "en": [
+        "Sami smiled and went on: the boy carried the letter to the post office, stuck on the stamp, and sent it to his grandfather."
+      ],
+      "words": [
+        "w-000906",
+        "w-000112",
+        "w-001768",
+        "w-000468",
+        "w-000021",
+        "w-001188",
+        "w-000161",
+        "w-000090",
+        "w-000831",
+        "w-001626",
+        "w-001630",
+        "w-001104",
+        "w-000132"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002685",
+      "ar": "كُلُّ جُمْلَةٍ كَانَتْ أَسْهَلَ مِنَ الْجُمْلَةِ الَّتِي قَبْلَهَا.",
+      "plain": "كل جملة كانت أسهل من الجملة التي قبلها.",
+      "en": [
+        "Every sentence was easier than the sentence before it."
+      ],
+      "words": [
+        "w-000358",
+        "w-000601",
+        "w-001329",
+        "w-001313",
+        "w-000018",
+        "w-001670",
+        "w-000217"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002686",
+      "ar": "فِي آخِرِ الصَّفْحَةِ قَرَأَ سَامِي بِطَلَاقَةٍ، وَلَمْ يُلَاحِظْ أَنَّ الْكَلِمَاتِ بِلَا حَرَكَاتٍ.",
+      "plain": "في آخر الصفحة قرأ سامي بطلاقة، ولم يلاحظ أن الكلمات بلا حركات.",
+      "en": [
+        "At the end of the page Sami read fluently, and did not notice that the words had no vowel marks."
+      ],
+      "words": [
+        "w-000110",
+        "w-000167",
+        "w-000599",
+        "w-000172",
+        "w-000112",
+        "w-001898",
+        "w-001056",
+        "w-001592",
+        "w-001109",
+        "w-000600",
+        "w-000175",
+        "w-001894"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002687",
+      "ar": "قَالَتْ لَيْلَى: مَرَّةً أُخْرَى! قَرَأَ سَامِي الْقِصَّةَ نَفْسَهَا مَرَّةً ثَانِيَةً، وَكَانَتْ أَسْهَلَ مِنَ الْمَرَّةِ الْأُولَى.",
+      "plain": "قالت ليلى: مرة أخرى! قرأ سامي القصة نفسها مرة ثانية، وكانت أسهل من المرة الأولى.",
+      "en": [
+        "Layla said: again! Sami read the same story a second time, and it was easier than the first time."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-000898",
+        "w-001080",
+        "w-000172",
+        "w-000112",
+        "w-000598",
+        "w-001197",
+        "w-000686",
+        "w-001329",
+        "w-001313",
+        "w-000018",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002688",
+      "ar": "قَالَ الْجَدُّ: الْحَرَكَاتُ مِثْلُ عَجَلَاتِ الدَّرَّاجَةِ الصَّغِيرَةِ. فِي يَوْمٍ مِنَ الْأَيَّامِ لَا تَحْتَاجُ إِلَيْهَا.",
+      "plain": "قال الجد: الحركات مثل عجلات الدراجة الصغيرة. في يوم من الأيام لا تحتاج إليها.",
+      "en": [
+        "The grandfather said: the vowel marks are like the little wheels on a bicycle. One day you do not need them."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-001894",
+        "w-000359",
+        "w-000860",
+        "w-000374",
+        "w-000108",
+        "w-000110",
+        "w-000040",
+        "w-000018",
+        "w-000175",
+        "w-001746",
+        "w-000161"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u148.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008956",
+        "x-0008957",
+        "x-0008958",
+        "x-0008959",
+        "x-0008960",
+        "x-0008961",
+        "x-0008962",
+        "x-0008963"
+      ]
+    },
+    {
+      "id": "u148.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008964",
+        "x-0008965",
+        "x-0008966",
+        "x-0008967",
+        "x-0008968",
+        "x-0008969",
+        "x-0008970",
+        "x-0008971"
+      ]
+    },
+    {
+      "id": "u148.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008972",
+        "x-0008973",
+        "x-0008974",
+        "x-0008975",
+        "x-0008976",
+        "x-0008977",
+        "x-0008978",
+        "x-0008979"
+      ]
+    },
+    {
+      "id": "u148.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008980",
+        "x-0008981",
+        "x-0008982",
+        "x-0008983",
+        "x-0008984",
+        "x-0008985",
+        "x-0008986",
+        "x-0008987"
+      ]
+    },
+    {
+      "id": "u148.5",
+      "title": "Story: The same story, twice",
+      "kind": "lesson",
+      "exercises": [
+        "x-0008988",
+        "x-0008989",
+        "x-0008990",
+        "x-0008991",
+        "x-0008992",
+        "x-0008993",
+        "x-0008994",
+        "x-0008995",
+        "x-0008996"
+      ]
+    },
+    {
+      "id": "u148.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0008997",
+        "x-0008998",
+        "x-0008999",
+        "x-0009000",
+        "x-0009001",
+        "x-0009002",
+        "x-0009003",
+        "x-0009004",
+        "x-0009005",
+        "x-0009006"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0008956",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001891",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001891",
+        "options": [
+          "context (the words around a word)",
+          "same (نَفْسُ الشَّيْءِ: the same thing)",
+          "entrance"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008957",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001891",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سِيَاق",
+        "word": "w-001891",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008958",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001892",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001892",
+        "options": [
+          "vowel marking",
+          "rabbit",
+          "aunt (father's sister)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008959",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001892",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَشْكِيل",
+        "word": "w-001892",
+        "prompt": "meaning",
+        "extra": [
+          "جِ",
+          "ظّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008960",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001893",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001893",
+        "options": [
+          "written with vowel marks",
+          "faster",
+          "more"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008961",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001893",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَشْكُول",
+        "word": "w-001893",
+        "prompt": "meaning",
+        "extra": [
+          "هِ",
+          "ي"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008962",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001894",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001894",
+        "options": [
+          "vowel mark",
+          "price",
+          "essential"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008963",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001894",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَرَكَة",
+        "word": "w-001894",
+        "prompt": "meaning",
+        "extra": [
+          "يْ",
+          "ئِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008964",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001895",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001895",
+        "options": [
+          "he guessed",
+          "he slipped",
+          "youth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008965",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001895",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَمَّنَ",
+        "word": "w-001895",
+        "prompt": "meaning",
+        "extra": [
+          "لِ",
+          "سُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008966",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001896",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001896",
+        "options": [
+          "he worked out",
+          "often",
+          "thinking"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008967",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001896",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اسْتَنْتَجَ",
+        "word": "w-001896",
+        "prompt": "meaning",
+        "extra": [
+          "ضْ",
+          "ب"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008968",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001897",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001897",
+        "options": [
+          "he made sure",
+          "helmet",
+          "he accepted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008969",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001897",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَأَكَّدَ",
+        "word": "w-001897",
+        "prompt": "meaning",
+        "extra": [
+          "يّ",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008970",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001898",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001898",
+        "options": [
+          "fluency (بِطَلَاقَةٍ: fluently)",
+          "fourth",
+          "coat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008971",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001898",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَلَاقَة",
+        "word": "w-001898",
+        "prompt": "meaning",
+        "extra": [
+          "ك",
+          "فُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008972",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002663",
+        "options": [
+          "The boy wrote a letter.",
+          "Make sure of the answer before you write.",
+          "The boy felt fear."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008973",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002664",
+        "options": [
+          "There are many books in the bag.",
+          "Layla reads fluently.",
+          "Layla guessed the meaning of the word."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008974",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000010",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002665",
+        "options": [
+          "Sami studied the lesson.",
+          "The context helps the reader.",
+          "Maha practised reading every day."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008975",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001564",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002666",
+        "options": [
+          "The teacher taught the class.",
+          "There are many books in the bag.",
+          "The girl's hair is long."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008976",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000757",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002667",
+        "options": [
+          "The girl's hair is long.",
+          "There is a pain in the player's foot.",
+          "The boy felt fear."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008977",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000757",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002668",
+        "options": [
+          "The boy felt fear.",
+          "The context helps the reader.",
+          "The player presented a gift."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008978",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002669",
+        "options": [
+          "There is a pain in the player's foot.",
+          "Maha practised reading every day.",
+          "Sami studied the lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008979",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001565",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002670",
+        "options": [
+          "The player presented a gift.",
+          "Sami studied the lesson.",
+          "This is a book without vowel marks, and that is a book with vowel marks."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008980",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002663"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008981",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002664"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008982",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000010",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002665"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008983",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001564",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002666"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008984",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001896",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002675",
+        "gap": 0,
+        "options": [
+          "اسْتَنْتَجَ",
+          "الْحَرَكَاتُ",
+          "الدَّرْسَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008985",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001897",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002676",
+        "gap": 0,
+        "options": [
+          "تَأَكَّدْ",
+          "رِسَالَةً",
+          "الدَّرْسَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008986",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002677",
+        "gap": 5,
+        "options": [
+          "يَوْمٍ",
+          "أَوْ",
+          "الْكِتَابُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008987",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001898",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002678",
+        "gap": 2,
+        "options": [
+          "بِطَلَاقَةٍ",
+          "السِّيَاقِ",
+          "الْبِنْتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008988",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000605",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002679",
+        "options": [
+          "The grandfather brought an old book and said: Sami, read us this story.",
+          "The grandfather said: think. Who writes the letter? The boy. So then it is: \"wrote\".",
+          "Sami smiled and went on: the boy carried the letter to the post office, stuck on the stamp, and sent it to his grandfather."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008989",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001892",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002680",
+        "options": [
+          "Sami opened the book and was amazed: this book has no vowel marks! I cannot.",
+          "The grandfather said: you can. You know these words. Look at the context.",
+          "Sami smiled and went on: the boy carried the letter to the post office, stuck on the stamp, and sent it to his grandfather."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008990",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001891",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002681",
+        "options": [
+          "The grandfather said: you can. You know these words. Look at the context.",
+          "The grandfather brought an old book and said: Sami, read us this story.",
+          "Sami smiled and went on: the boy carried the letter to the post office, stuck on the stamp, and sent it to his grandfather."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008991",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000172",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002682",
+        "options": [
+          "Sami read slowly: the boy wrote a letter. Then he asked: \"wrote\" or \"books\"?",
+          "Every sentence was easier than the sentence before it.",
+          "Sami opened the book and was amazed: this book has no vowel marks! I cannot."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008992",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002679",
+          "s-002680",
+          "s-002681",
+          "s-002682",
+          "s-002683",
+          "s-002684",
+          "s-002685",
+          "s-002686",
+          "s-002687",
+          "s-002688"
+        ],
+        "question": "What was unusual about the grandfather's book?",
+        "options": [
+          "It had no vowel marks",
+          "It had no pictures",
+          "It was very long"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008993",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002679",
+          "s-002680",
+          "s-002681",
+          "s-002682",
+          "s-002683",
+          "s-002684",
+          "s-002685",
+          "s-002686",
+          "s-002687",
+          "s-002688"
+        ],
+        "question": "How did Sami know the word was \"wrote\" and not \"books\"?",
+        "options": [
+          "A boy and a letter came after it",
+          "His grandfather told him the answer",
+          "It had a mark on it"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008994",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002679",
+          "s-002680",
+          "s-002681",
+          "s-002682",
+          "s-002683",
+          "s-002684",
+          "s-002685",
+          "s-002686",
+          "s-002687",
+          "s-002688"
+        ],
+        "question": "What happened by the end of the page?",
+        "options": [
+          "Sami read fluently without noticing",
+          "Sami gave up",
+          "Layla took the book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008995",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002679",
+          "s-002680",
+          "s-002681",
+          "s-002682",
+          "s-002683",
+          "s-002684",
+          "s-002685",
+          "s-002686",
+          "s-002687",
+          "s-002688"
+        ],
+        "question": "What does the grandfather compare the vowel marks to?",
+        "options": [
+          "The little wheels on a bicycle",
+          "A walking stick",
+          "A pair of glasses"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008996",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002679",
+          "s-002680",
+          "s-002681",
+          "s-002682",
+          "s-002683",
+          "s-002684",
+          "s-002685",
+          "s-002686",
+          "s-002687",
+          "s-002688"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008997",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001789",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001789",
+        "options": [
+          "prince",
+          "trowel",
+          "intersection"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008998",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001675",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001675",
+        "options": [
+          "old man",
+          "pink",
+          "shorter"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0008999",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001703",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001703",
+        "options": [
+          "simple",
+          "hand",
+          "full"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009000",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001769",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001769",
+        "options": [
+          "trick",
+          "sun",
+          "knife"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009001",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000216",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002333",
+        "options": [
+          "Thirty years later the dry road had turned into a green road. And the man who walks along it with his daughter is Sami.",
+          "Sami's nature is quiet.",
+          "The fox tricked the hen."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009002",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001798",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002503",
+        "options": [
+          "The river dried up in the summer.",
+          "The small bird landed on the wire.",
+          "Thirst is harder than hunger."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009003",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000081",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002627",
+        "options": [
+          "Huda laughed: the cinema here is at night: a thousand stars!",
+          "The people waited for the sighting of the new moon.",
+          "Then the rain began, and the umbrella was at home, of course!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009004",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001869",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صِفَة",
+        "word": "w-001869",
+        "prompt": "meaning",
+        "extra": [
+          "وْ",
+          "طُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009005",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001783",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَجْرِبَة",
+        "word": "w-001783",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "و"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0009006",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001774",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَعَقَ",
+        "word": "w-001774",
+        "prompt": "meaning",
+        "extra": [
+          "زِ",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

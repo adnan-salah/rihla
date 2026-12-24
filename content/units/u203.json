@@ -1,0 +1,1687 @@
+{
+  "id": "u203",
+  "section": 7,
+  "title": "Eleven to nineteen with she-words",
+  "goal": "Read the numbers 11 to 19 when they count she-words.",
+  "guide": "In Unit 74 you learnt the numbers 11 to 19 as they are used with he-words: ثلاثة عشر ولدا, \"thirteen boys\".\n\nWith she-words both halves of the number change.\n\nFrom 13 to 19, the first half loses its ة and the second half gains one: ثلاث عشرة بنتا, \"thirteen girls\". Compare the two side by side:\n\nثلاثة عشر ولدا\n\nثلاث عشرة بنتا\n\nEleven and twelve have their own she-forms.\n\nEleven is أحد عشر with he-words and إحدى عشرة with she-words. إحدى is a new word.\n\nTwelve is اثنا عشر with he-words and اثنتا عشرة with she-words.\n\nTwo things stay the same as before. The thing counted is one, not many, and it ends in two fathas: بنتا. And both halves of the number end in a fatha whatever their place in the sentence.\n\nTwelve is the one exception: when it is the thing acted on, or follows a word like في or من, its first half changes its ending. This unit only uses twelve where it keeps its ا, so you do not need that yet.\n\nIt looks back to front, and it is. Arabic speakers learn this rule at school too.",
+  "lamp": "١٣",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002532"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003960",
+      "ar": "فِي الصَّفِّ إِحْدَى عَشْرَةَ بِنْتًا.",
+      "plain": "في الصف إحدى عشرة بنتا.",
+      "en": [
+        "In the class there are eleven girls."
+      ],
+      "words": [
+        "w-000110",
+        "w-000402",
+        "w-002532",
+        "w-000297",
+        "w-000015"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003961",
+      "ar": "فِي الصَّفِّ أَحَدَ عَشَرَ وَلَدًا.",
+      "plain": "في الصف أحد عشر ولدا.",
+      "en": [
+        "In the class there are eleven boys."
+      ],
+      "words": [
+        "w-000110",
+        "w-000402",
+        "w-000564",
+        "w-000297",
+        "w-000021"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003962",
+      "ar": "عَلَى الْجِدَارِ اثْنَتَا عَشْرَةَ صُورَةً.",
+      "plain": "على الجدار اثنتا عشرة صورة.",
+      "en": [
+        "On the wall there are twelve pictures."
+      ],
+      "words": [
+        "w-000155",
+        "w-000415",
+        "w-000289",
+        "w-000297",
+        "w-000227"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003963",
+      "ar": "عَلَى الطَّاوِلَةِ اثْنَا عَشَرَ كِتَابًا.",
+      "plain": "على الطاولة اثنا عشر كتابا.",
+      "en": [
+        "On the table there are twelve books."
+      ],
+      "words": [
+        "w-000155",
+        "w-000223",
+        "w-000289",
+        "w-000297",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003964",
+      "ar": "فِي الشَّارِعِ ثَلَاثَ عَشْرَةَ سَيَّارَةً.",
+      "plain": "في الشارع ثلاث عشرة سيارة.",
+      "en": [
+        "In the street there are thirteen cars."
+      ],
+      "words": [
+        "w-000110",
+        "w-000340",
+        "w-000290",
+        "w-000297",
+        "w-000149"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003965",
+      "ar": "عُمْرُ أُخْتِي خَمْسَ عَشْرَةَ سَنَةً.",
+      "plain": "عمر أختي خمس عشرة سنة.",
+      "en": [
+        "My sister is fifteen years old."
+      ],
+      "words": [
+        "w-000682",
+        "w-000228",
+        "w-000292",
+        "w-000297",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003966",
+      "ar": "قَرَأْتُ سِتَّ عَشْرَةَ صَفْحَةً.",
+      "plain": "قرأت ست عشرة صفحة.",
+      "en": [
+        "I read sixteen pages."
+      ],
+      "words": [
+        "w-000172",
+        "w-000293",
+        "w-000297",
+        "w-000599"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003967",
+      "ar": "فِي الْحَدِيقَةِ ثَمَانِيَ عَشْرَةَ شَجَرَةً.",
+      "plain": "في الحديقة ثماني عشرة شجرة.",
+      "en": [
+        "In the garden there are eighteen trees."
+      ],
+      "words": [
+        "w-000110",
+        "w-000153",
+        "w-000295",
+        "w-000297",
+        "w-000043"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003968",
+      "ar": "فِي الْحَقِيبَةِ تِسْعَةَ عَشَرَ قَلَمًا.",
+      "plain": "في الحقيبة تسعة عشر قلما.",
+      "en": [
+        "In the bag there are nineteen pens."
+      ],
+      "words": [
+        "w-000110",
+        "w-000272",
+        "w-000296",
+        "w-000297",
+        "w-000052"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003969",
+      "ar": "ذَهَبَ الصَّفُّ فِي رِحْلَةٍ إِلَى حَدِيقَةِ الْحَيَوَانِ.",
+      "plain": "ذهب الصف في رحلة إلى حديقة الحيوان.",
+      "en": [
+        "The class went on a trip to the zoo."
+      ],
+      "words": [
+        "w-000064",
+        "w-000402",
+        "w-000110",
+        "w-000190",
+        "w-000161",
+        "w-000153",
+        "w-000244"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003970",
+      "ar": "فِي الْحَافِلَةِ ثَلَاثَةَ عَشَرَ وَلَدًا وَأَرْبَعَ عَشْرَةَ بِنْتًا.",
+      "plain": "في الحافلة ثلاثة عشر ولدا وأربع عشرة بنتا.",
+      "en": [
+        "In the bus there were thirteen boys and fourteen girls."
+      ],
+      "words": [
+        "w-000110",
+        "w-000669",
+        "w-000290",
+        "w-000297",
+        "w-000021",
+        "w-000291",
+        "w-000015"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003971",
+      "ar": "عَدَّتِ الْمُعَلِّمَةُ الْأَوْلَادَ ثُمَّ الْبَنَاتِ.",
+      "plain": "عدت المعلمة الأولاد ثم البنات.",
+      "en": [
+        "The teacher counted the boys, then the girls."
+      ],
+      "words": [
+        "w-000581",
+        "w-000134",
+        "w-000021",
+        "w-000189",
+        "w-000015"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003972",
+      "ar": "فِي الْحَدِيقَةِ رَأَوْا سِتَّ عَشْرَةَ سَمَكَةً فِي الْمَاءِ.",
+      "plain": "في الحديقة رأوا ست عشرة سمكة في الماء.",
+      "en": [
+        "In the zoo they saw sixteen fish in the water."
+      ],
+      "words": [
+        "w-000110",
+        "w-000153",
+        "w-000431",
+        "w-000293",
+        "w-000297",
+        "w-000309",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003973",
+      "ar": "وَعَدَّ سَامِي سَبْعَ عَشْرَةَ شَجَرَةً فِي الطَّرِيقِ.",
+      "plain": "وعد سامي سبع عشرة شجرة في الطريق.",
+      "en": [
+        "And Sami counted seventeen trees on the way."
+      ],
+      "words": [
+        "w-000581",
+        "w-000112",
+        "w-000294",
+        "w-000297",
+        "w-000043",
+        "w-000110",
+        "w-000187"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003974",
+      "ar": "بَعْدَ الظُّهْرِ عَدَّتِ الْمُعَلِّمَةُ مَرَّةً أُخْرَى: ثَلَاثَةَ عَشَرَ وَلَدًا، وَثَلَاثَ عَشْرَةَ بِنْتًا فَقَطْ!",
+      "plain": "بعد الظهر عدت المعلمة مرة أخرى: ثلاثة عشر ولدا، وثلاث عشرة بنتا فقط!",
+      "en": [
+        "In the afternoon the teacher counted one more time: thirteen boys, and only thirteen girls!"
+      ],
+      "words": [
+        "w-000216",
+        "w-000733",
+        "w-000581",
+        "w-000134",
+        "w-000898",
+        "w-001080",
+        "w-000290",
+        "w-000297",
+        "w-000021",
+        "w-000015",
+        "w-000360"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003975",
+      "ar": "سَأَلَتْ: أَيْنَ لَيْلَى؟",
+      "plain": "سألت: أين ليلى؟",
+      "en": [
+        "She asked: where is Layla?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000261",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003976",
+      "ar": "كَانَتْ لَيْلَى أَمَامَ الْقُرُودِ تَضْحَكُ.",
+      "plain": "كانت ليلى أمام القرود تضحك.",
+      "en": [
+        "Layla was in front of the monkeys, laughing."
+      ],
+      "words": [
+        "w-001329",
+        "w-000160",
+        "w-000166",
+        "w-000055",
+        "w-000081"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u203.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012216",
+        "x-0012217"
+      ]
+    },
+    {
+      "id": "u203.2",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012218",
+        "x-0012219",
+        "x-0012220",
+        "x-0012221",
+        "x-0012222",
+        "x-0012223",
+        "x-0012224",
+        "x-0012225"
+      ]
+    },
+    {
+      "id": "u203.3",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012226",
+        "x-0012227",
+        "x-0012228",
+        "x-0012229",
+        "x-0012230",
+        "x-0012231",
+        "x-0012232",
+        "x-0012233"
+      ]
+    },
+    {
+      "id": "u203.4",
+      "title": "Story: The class trip",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012234",
+        "x-0012235",
+        "x-0012236",
+        "x-0012237",
+        "x-0012238",
+        "x-0012239",
+        "x-0012240",
+        "x-0012241",
+        "x-0012242"
+      ]
+    },
+    {
+      "id": "u203.5",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0012243",
+        "x-0012244",
+        "x-0012245",
+        "x-0012246",
+        "x-0012247",
+        "x-0012248",
+        "x-0012249",
+        "x-0012250",
+        "x-0012251",
+        "x-0012252"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0012216",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002532",
+        "options": [
+          "one (for a she-word, in \"eleven\")",
+          "Egypt",
+          "maths"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012217",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِحْدَى",
+        "word": "w-002532",
+        "prompt": "meaning",
+        "extra": [
+          "يْ",
+          "خَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012218",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003960",
+        "options": [
+          "In the class there are eleven girls.",
+          "In the bag there are nineteen pens.",
+          "On the table there are twelve books."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012219",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003961",
+        "options": [
+          "In the class there are eleven boys.",
+          "In the garden there are eighteen trees.",
+          "In the class there are eleven girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012220",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003962",
+        "options": [
+          "On the wall there are twelve pictures.",
+          "I read sixteen pages.",
+          "In the class there are eleven girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012221",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003963",
+        "options": [
+          "On the table there are twelve books.",
+          "In the street there are thirteen cars.",
+          "In the bag there are nineteen pens."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012222",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003964",
+        "options": [
+          "In the street there are thirteen cars.",
+          "In the class there are eleven girls.",
+          "My sister is fifteen years old."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012223",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000682",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003965",
+        "options": [
+          "My sister is fifteen years old.",
+          "I read sixteen pages.",
+          "In the garden there are eighteen trees."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012224",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000172",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003966",
+        "options": [
+          "I read sixteen pages.",
+          "On the wall there are twelve pictures.",
+          "In the class there are eleven boys."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012225",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003967",
+        "options": [
+          "In the garden there are eighteen trees.",
+          "On the wall there are twelve pictures.",
+          "In the street there are thirteen cars."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012226",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003960"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012227",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003961"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012228",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003962"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012229",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003963"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012230",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000683",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003965",
+        "gap": 4,
+        "options": [
+          "سَنَةً",
+          "فِي",
+          "سَأَلَتْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012231",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000599",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003966",
+        "gap": 3,
+        "options": [
+          "صَفْحَةً",
+          "ثَمَانِيَ",
+          "الظُّهْرِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012232",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000043",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003967",
+        "gap": 4,
+        "options": [
+          "شَجَرَةً",
+          "مَرَّةً",
+          "صَفْحَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012233",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000052",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003968",
+        "gap": 4,
+        "options": [
+          "قَلَمًا",
+          "سَبْعَ",
+          "تَضْحَكُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012234",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000064",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003969",
+        "options": [
+          "The class went on a trip to the zoo.",
+          "She asked: where is Layla?",
+          "The teacher counted the boys, then the girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012235",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003970",
+        "options": [
+          "In the bus there were thirteen boys and fourteen girls.",
+          "Layla was in front of the monkeys, laughing.",
+          "The teacher counted the boys, then the girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012236",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000581",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003971",
+        "options": [
+          "The teacher counted the boys, then the girls.",
+          "In the afternoon the teacher counted one more time: thirteen boys, and only thirteen girls!",
+          "She asked: where is Layla?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012237",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003972",
+        "options": [
+          "In the zoo they saw sixteen fish in the water.",
+          "And Sami counted seventeen trees on the way.",
+          "The teacher counted the boys, then the girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012238",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003969",
+          "s-003970",
+          "s-003971",
+          "s-003972",
+          "s-003973",
+          "s-003974",
+          "s-003975",
+          "s-003976"
+        ],
+        "question": "How many girls were in the bus at the start?",
+        "options": [
+          "Fourteen",
+          "Thirteen",
+          "Sixteen"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012239",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003969",
+          "s-003970",
+          "s-003971",
+          "s-003972",
+          "s-003973",
+          "s-003974",
+          "s-003975",
+          "s-003976"
+        ],
+        "question": "What did Sami count on the way?",
+        "options": [
+          "Seventeen trees",
+          "Sixteen fish",
+          "Thirteen boys"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012240",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003969",
+          "s-003970",
+          "s-003971",
+          "s-003972",
+          "s-003973",
+          "s-003974",
+          "s-003975",
+          "s-003976"
+        ],
+        "question": "How many girls did the teacher count in the afternoon?",
+        "options": [
+          "Thirteen",
+          "Fourteen",
+          "Eleven"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012241",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003969",
+          "s-003970",
+          "s-003971",
+          "s-003972",
+          "s-003973",
+          "s-003974",
+          "s-003975",
+          "s-003976"
+        ],
+        "question": "Where was Layla?",
+        "options": [
+          "In front of the monkeys",
+          "In the bus",
+          "By the water"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012242",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002532",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003969",
+          "s-003970",
+          "s-003971",
+          "s-003972",
+          "s-003973",
+          "s-003974",
+          "s-003975",
+          "s-003976"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012243",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002500",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002500",
+        "options": [
+          "ordered",
+          "driver",
+          "foolish"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012244",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002476",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002476",
+        "options": [
+          "explanation",
+          "Mecca",
+          "which"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012245",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002497",
+        "options": [
+          "faint",
+          "he took part",
+          "he repeated"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012246",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002525",
+        "options": [
+          "culture",
+          "olives",
+          "east"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012247",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000358",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003752",
+        "options": [
+          "Every family has a home.",
+          "\"Baker\" and \"carpenter\" are on one pattern.",
+          "Huda asked: and who are these boys?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012248",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000846",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003864",
+        "options": [
+          "The weeks passed. Salim swept and cleaned and watched, but he did not touch a single lantern.",
+          "The sick man was pale.",
+          "Today I read a whole story without vowel marks, and I only opened the dictionary twice. A year ago I could not do that."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012249",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003800",
+        "options": [
+          "فَجْأَةً, in a single moment, a white fog came and covered everything. Sami could not see the shore.",
+          "These two books are new.",
+          "And in this app? A new word opens its meaning if you touch it. But books are not like this!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012250",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002485",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَدَّاد",
+        "word": "w-002485",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "رُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012251",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002522",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَقَدَّمَ",
+        "word": "w-002522",
+        "prompt": "meaning",
+        "extra": [
+          "ذَّ",
+          "أَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012252",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِجْدَاف",
+        "word": "w-002490",
+        "prompt": "meaning",
+        "extra": [
+          "خُ",
+          "م"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

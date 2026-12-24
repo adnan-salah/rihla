@@ -1,0 +1,1993 @@
+{
+  "id": "u125",
+  "section": 5,
+  "title": "Review: commands",
+  "goal": "Read a story about a robot that does exactly what it is told.",
+  "guide": "This unit brings back commands and \"do not\".\n\nThree new words help tell the story: رُوبُوتٌ, a robot; أَمْرٌ, an order (more than one: أَوَامِرُ); and أَطَاعَ, \"he obeyed\".\n\nAs you read, notice how each order could be understood in more than one way. A good instruction says how much and how many.\n\nIn the timed reading, read the story aloud twice.",
+  "lamp": "★",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001463",
+      "w-001464",
+      "w-001465"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001988",
+      "ar": "الرُّوبُوتُ يَعْمَلُ فِي الْمَصْنَعِ.",
+      "plain": "الروبوت يعمل في المصنع.",
+      "en": [
+        "The robot works in the factory."
+      ],
+      "words": [
+        "w-001463",
+        "w-000341",
+        "w-000110",
+        "w-000842"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001989",
+      "ar": "هٰذَا أَمْرٌ وَاضِحٌ.",
+      "plain": "هذا أمر واضح.",
+      "en": [
+        "This is a clear order."
+      ],
+      "words": [
+        "w-000197",
+        "w-001464",
+        "w-001217"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001990",
+      "ar": "أَطَاعَ الْكَلْبُ صَاحِبَهُ.",
+      "plain": "أطاع الكلب صاحبه.",
+      "en": [
+        "The dog obeyed its owner."
+      ],
+      "words": [
+        "w-001465",
+        "w-000016",
+        "w-001269"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001991",
+      "ar": "الطِّفْلُ يُطِيعُ الْأُمَّ.",
+      "plain": "الطفل يطيع الأم.",
+      "en": [
+        "The child obeys the mother."
+      ],
+      "words": [
+        "w-000070",
+        "w-001465",
+        "w-000131"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001992",
+      "ar": "صَنَعَ سَامِي رُوبُوتًا صَغِيرًا. الرُّوبُوتُ يُطِيعُ كُلَّ أَمْرٍ.",
+      "plain": "صنع سامي روبوتا صغيرا. الروبوت يطيع كل أمر.",
+      "en": [
+        "Sami made a little robot. The robot obeys every order."
+      ],
+      "words": [
+        "w-001014",
+        "w-000112",
+        "w-001463",
+        "w-000108",
+        "w-001465",
+        "w-000358",
+        "w-001464"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001993",
+      "ar": "قَالَ سَامِي: اِفْتَحِ الْبَابَ! فَتَحَ الرُّوبُوتُ الْبَابَ. جَيِّدٌ!",
+      "plain": "قال سامي: افتح الباب! فتح الروبوت الباب. جيد!",
+      "en": [
+        "Sami said: open the door! The robot opened the door. Good!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000056",
+        "w-000100",
+        "w-001463",
+        "w-000621"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001994",
+      "ar": "قَالَ: ضَعِ الْكُتُبَ عَلَى الرَّفِّ! وَضَعَ الرُّوبُوتُ كُلَّ الْكُتُبِ عَلَى رَفٍّ وَاحِدٍ. انْكَسَرَ الرَّفُّ!",
+      "plain": "قال: ضع الكتب على الرف! وضع الروبوت كل الكتب على رف واحد. انكسر الرف!",
+      "en": [
+        "He said: put the books on the shelf! The robot put all the books on one shelf. The shelf broke!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000286",
+        "w-000011",
+        "w-000155",
+        "w-000284",
+        "w-001463",
+        "w-000358",
+        "w-000288",
+        "w-000930"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001995",
+      "ar": "قَالَ سَامِي: نَظِّفِ الْغُرْفَةَ! نَظَّفَ الرُّوبُوتُ الْغُرْفَةَ، وَرَمَى وَاجِبَ الْمَدْرَسَةِ أَيْضًا.",
+      "plain": "قال سامي: نظف الغرفة! نظف الروبوت الغرفة، ورمى واجب المدرسة أيضا.",
+      "en": [
+        "Sami said: clean the room! The robot cleaned the room, and threw out the school homework too."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000140",
+        "w-000151",
+        "w-001463",
+        "w-000666",
+        "w-000593",
+        "w-000148",
+        "w-000342"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001996",
+      "ar": "قَالَتْ لَيْلَى: اِسْقِ النَّبْتَةَ. سَقَى الرُّوبُوتُ النَّبْتَةَ لِمُدَّةِ سَاعَةٍ. الْمَاءُ فِي كُلِّ مَكَانٍ!",
+      "plain": "قالت ليلى: اسق النبتة. سقى الروبوت النبتة لمدة ساعة. الماء في كل مكان!",
+      "en": [
+        "Layla said: water the plant. The robot watered the plant for an hour. Water is everywhere!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-001013",
+        "w-001024",
+        "w-001463",
+        "w-001153",
+        "w-000225",
+        "w-000170",
+        "w-000110",
+        "w-000358",
+        "w-000184"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001997",
+      "ar": "صَرَخَ سَامِي: قِفْ! لَا تَسْقِ النَّبْتَةَ!",
+      "plain": "صرخ سامي: قف! لا تسق النبتة!",
+      "en": [
+        "Sami shouted: stop! Do not water the plant!"
+      ],
+      "words": [
+        "w-000668",
+        "w-000112",
+        "w-000884",
+        "w-000175",
+        "w-001013",
+        "w-001024"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001998",
+      "ar": "وَقَفَ الرُّوبُوتُ فِي وَسَطِ الْمَاءِ.",
+      "plain": "وقف الروبوت في وسط الماء.",
+      "en": [
+        "The robot stopped in the middle of the water."
+      ],
+      "words": [
+        "w-000319",
+        "w-001463",
+        "w-000110",
+        "w-000444",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001999",
+      "ar": "قَالَتِ الْأُمُّ: الرُّوبُوتُ أَطَاعَ كُلَّ أَمْرٍ. الْأَوَامِرُ لَيْسَتْ وَاضِحَةً!",
+      "plain": "قالت الأم: الروبوت أطاع كل أمر. الأوامر ليست واضحة!",
+      "en": [
+        "The mother said: the robot obeyed every order. The orders are not clear!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-001463",
+        "w-001465",
+        "w-000358",
+        "w-001464",
+        "w-000382",
+        "w-001217"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002000",
+      "ar": "كَتَبَ سَامِي تَعْلِيمَاتٍ جَدِيدَةً: ضَعْ ثَلَاثَةَ كُتُبٍ عَلَى كُلِّ رَفٍّ. اِسْقِ النَّبْتَةَ بِكُوبٍ وَاحِدٍ مِنَ الْمَاءِ.",
+      "plain": "كتب سامي تعليمات جديدة: ضع ثلاثة كتب على كل رف. اسق النبتة بكوب واحد من الماء.",
+      "en": [
+        "Sami wrote new instructions: put three books on each shelf. Water the plant with one cup of water."
+      ],
+      "words": [
+        "w-000005",
+        "w-000112",
+        "w-001390",
+        "w-000141",
+        "w-000286",
+        "w-000290",
+        "w-000011",
+        "w-000155",
+        "w-000358",
+        "w-000284",
+        "w-001013",
+        "w-001024",
+        "w-000478",
+        "w-000288",
+        "w-000018",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002001",
+      "ar": "الْآنَ الرُّوبُوتُ يَعْمَلُ جَيِّدًا. لٰكِنْ سَامِي يَكْتُبُ الْوَاجِبَ مَرَّةً أُخْرَى!",
+      "plain": "الآن الروبوت يعمل جيدا. لكن سامي يكتب الواجب مرة أخرى!",
+      "en": [
+        "Now the robot works well. But Sami is writing his homework again!"
+      ],
+      "words": [
+        "w-000183",
+        "w-001463",
+        "w-000341",
+        "w-000621",
+        "w-000200",
+        "w-000112",
+        "w-000005",
+        "w-000593",
+        "w-000898",
+        "w-001080"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u125.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007256",
+        "x-0007257",
+        "x-0007258",
+        "x-0007259",
+        "x-0007260",
+        "x-0007261"
+      ]
+    },
+    {
+      "id": "u125.2",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0007262",
+        "x-0007263",
+        "x-0007264",
+        "x-0007265",
+        "x-0007266",
+        "x-0007267",
+        "x-0007268",
+        "x-0007269",
+        "x-0007270",
+        "x-0007271"
+      ]
+    },
+    {
+      "id": "u125.3",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0007272",
+        "x-0007273",
+        "x-0007274",
+        "x-0007275",
+        "x-0007276",
+        "x-0007277",
+        "x-0007278",
+        "x-0007279",
+        "x-0007280",
+        "x-0007281"
+      ]
+    },
+    {
+      "id": "u125.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007282",
+        "x-0007283",
+        "x-0007284",
+        "x-0007285",
+        "x-0007286",
+        "x-0007287"
+      ]
+    },
+    {
+      "id": "u125.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007288",
+        "x-0007289",
+        "x-0007290",
+        "x-0007291",
+        "x-0007292",
+        "x-0007293"
+      ]
+    },
+    {
+      "id": "u125.6",
+      "title": "Story: The robot that followed orders",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007294",
+        "x-0007295",
+        "x-0007296",
+        "x-0007297",
+        "x-0007298",
+        "x-0007299",
+        "x-0007300",
+        "x-0007301",
+        "x-0007302",
+        "x-0007303"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0007256",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001463",
+        "options": [
+          "robot",
+          "together",
+          "he flew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007257",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُوبُوت",
+        "word": "w-001463",
+        "prompt": "meaning",
+        "extra": [
+          "ة",
+          "ثُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007258",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001464",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001464",
+        "options": [
+          "order",
+          "shelf",
+          "detective"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007259",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001464",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَمْر",
+        "word": "w-001464",
+        "prompt": "meaning",
+        "extra": [
+          "ف",
+          "شْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007260",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001465",
+        "options": [
+          "he obeyed",
+          "heater",
+          "swimming pool"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007261",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَطَاعَ",
+        "word": "w-001465",
+        "prompt": "meaning",
+        "extra": [
+          "ح",
+          "هِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007262",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001391",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001391",
+        "options": [
+          "he covered",
+          "he strolled around",
+          "trip"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007263",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001414",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001414",
+        "options": [
+          "he fried",
+          "wise",
+          "is not"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007264",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001433",
+        "options": [
+          "he touched",
+          "he locked",
+          "until"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007265",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001427",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001427",
+        "options": [
+          "dangerous",
+          "smile",
+          "pupil"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007266",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000299",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001884",
+        "options": [
+          "Wash the lentils well.",
+          "In the garden: keep the garden clean. Entry is free.",
+          "Put the pot by the window, in the sunlight."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007267",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001435",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001932",
+        "options": [
+          "The lifeguard blew the whistle.",
+          "Fill the watering can with water.",
+          "Big price cuts all through the shop."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007268",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001050",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001959",
+        "options": [
+          "The emergency exit is behind the lift.",
+          "Sami said: yes. Now I understand the first rule!",
+          "Entry is free for children."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007269",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001421",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَفَّارَة",
+        "word": "w-001421",
+        "prompt": "meaning",
+        "extra": [
+          "ءَ",
+          "جَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007270",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001404",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرَق",
+        "word": "w-001404",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "ظّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007271",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001415",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَرَمَ",
+        "word": "w-001415",
+        "prompt": "meaning",
+        "extra": [
+          "رً",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007272",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001404",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001404",
+        "options": [
+          "broth",
+          "cooked",
+          "tour"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007273",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001393",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001393",
+        "options": [
+          "he pressed",
+          "standing",
+          "he hurried"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007274",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001426",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001426",
+        "options": [
+          "danger",
+          "degree",
+          "east"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007275",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001394",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001394",
+        "options": [
+          "he repeated",
+          "window",
+          "rainy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007276",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001924",
+        "options": [
+          "Do not bother the cat.",
+          "Mix the soup in the blender.",
+          "Keep an eye on the pot every morning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007277",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001425",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001934",
+        "options": [
+          "The shower is beside the door.",
+          "Turn off the heat after twenty minutes.",
+          "Wash the lentils well."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007278",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001426",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001935",
+        "options": [
+          "Danger! Do not enter.",
+          "Layla tried on the new shoes.",
+          "Do not forget the towel."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007279",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001439",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَذَّرَ",
+        "word": "w-001439",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "خَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007280",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001437",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَشَّ",
+        "word": "w-001437",
+        "prompt": "meaning",
+        "extra": [
+          "دًّ",
+          "تُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007281",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001459",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَجَاء",
+        "word": "w-001459",
+        "prompt": "meaning",
+        "extra": [
+          "غِ",
+          "حَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007282",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001988",
+        "options": [
+          "The robot works in the factory.",
+          "The dog obeyed its owner.",
+          "The child obeys the mother."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007283",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001464",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001989",
+        "options": [
+          "This is a clear order.",
+          "The dog obeyed its owner.",
+          "The robot works in the factory."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007284",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001990",
+        "options": [
+          "The dog obeyed its owner.",
+          "The robot works in the factory.",
+          "This is a clear order."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007285",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001991",
+        "options": [
+          "The child obeys the mother.",
+          "The robot works in the factory.",
+          "This is a clear order."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007286",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001988"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007287",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001464",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001989"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007288",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001990"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007289",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001991"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007290",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001988",
+        "gap": 0,
+        "options": [
+          "الرُّوبُوتُ",
+          "يَكْتُبُ",
+          "الْمَاءُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007291",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001464",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001989",
+        "gap": 1,
+        "options": [
+          "أَمْرٌ",
+          "قَالَ",
+          "قَالَتْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007292",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001990",
+        "gap": 0,
+        "options": [
+          "أَطَاعَ",
+          "أَيْضًا",
+          "سَامِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007293",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001465",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001991",
+        "gap": 1,
+        "options": [
+          "يُطِيعُ",
+          "الْآنَ",
+          "رَفٍّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007294",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001992",
+        "options": [
+          "Sami made a little robot. The robot obeys every order.",
+          "Sami said: open the door! The robot opened the door. Good!",
+          "He said: put the books on the shelf! The robot put all the books on one shelf. The shelf broke!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007295",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001993",
+        "options": [
+          "Sami said: open the door! The robot opened the door. Good!",
+          "He said: put the books on the shelf! The robot put all the books on one shelf. The shelf broke!",
+          "Sami shouted: stop! Do not water the plant!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007296",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001994",
+        "options": [
+          "He said: put the books on the shelf! The robot put all the books on one shelf. The shelf broke!",
+          "Layla said: water the plant. The robot watered the plant for an hour. Water is everywhere!",
+          "The robot stopped in the middle of the water."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007297",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001995",
+        "options": [
+          "Sami said: clean the room! The robot cleaned the room, and threw out the school homework too.",
+          "Layla said: water the plant. The robot watered the plant for an hour. Water is everywhere!",
+          "He said: put the books on the shelf! The robot put all the books on one shelf. The shelf broke!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007298",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ],
+        "question": "What happened when the robot put the books away?",
+        "options": [
+          "The shelf broke",
+          "The books got wet",
+          "Nothing went wrong"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007299",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ],
+        "question": "What did the robot throw out?",
+        "options": [
+          "The school homework",
+          "The plant",
+          "The books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007300",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ],
+        "question": "Why did things go wrong, the mother says?",
+        "options": [
+          "The orders were not clear",
+          "The robot was broken",
+          "Sami shouted too much"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007301",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ],
+        "question": "How did Sami fix it?",
+        "options": [
+          "He wrote new, exact instructions",
+          "He turned the robot off",
+          "He asked Layla to do the jobs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007302",
+      "type": "timed-reading",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007303",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001463",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001992",
+          "s-001993",
+          "s-001994",
+          "s-001995",
+          "s-001996",
+          "s-001997",
+          "s-001998",
+          "s-001999",
+          "s-002000",
+          "s-002001"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

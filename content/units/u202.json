@@ -1,0 +1,1649 @@
+{
+  "id": "u202",
+  "section": 7,
+  "title": "Doing words for two people",
+  "goal": "Read doing words when exactly two people do something.",
+  "guide": "You have read naming words for two: ولدان, \"two boys\". Doing words have a form for two as well.\n\nIn the past, add ا to the \"he\" form: ذهب, \"he went\", becomes ذهبا, \"they two went\". For two women or girls, add تا: ذهبتا.\n\nIn the present, the ending is ان: يلعب, \"he plays\", becomes يلعبان, \"they two play\". For two women or girls it starts with ت: تلعبان.\n\nThe word for \"they two\" is هما, which you know. The word for \"you two\" is new: أنتما.\n\n\"You two did\" ends in تما: تأخرتما, \"you two were late\".\n\nTelling two people to do something ends in ا: اجلسا, \"sit down, you two\".\n\nOne rule saves a lot of work. When the doing word comes before the people, it stays in the form for one: ذهب الولدان, \"the two boys went\". It only takes its \"two\" form when it comes after them, or when they are not named: الولدان ذهبا.\n\nBe careful with ا at the end of a doing word. In ذهبا it means two people. In ذهبوا, which you know, the ا is silent and the و means many.\n\nIn everyday speech most people use the \"many\" forms for two. You will meet the \"two\" forms in books, in the news and in careful writing.",
+  "lamp": "ـَا",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002531"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003944",
+      "ar": "الْوَلَدَانِ ذَهَبَا إِلَى الْمَدْرَسَةِ.",
+      "plain": "الولدان ذهبا إلى المدرسة.",
+      "en": [
+        "The two boys went to school."
+      ],
+      "words": [
+        "w-000021",
+        "w-000064",
+        "w-000161",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003945",
+      "ar": "الْبِنْتَانِ ذَهَبَتَا إِلَى السُّوقِ.",
+      "plain": "البنتان ذهبتا إلى السوق.",
+      "en": [
+        "The two girls went to the market."
+      ],
+      "words": [
+        "w-000015",
+        "w-000064",
+        "w-000161",
+        "w-000114"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003946",
+      "ar": "هُمَا يَلْعَبَانِ فِي الْحَدِيقَةِ.",
+      "plain": "هما يلعبان في الحديقة.",
+      "en": [
+        "They (two) are playing in the garden."
+      ],
+      "words": [
+        "w-000960",
+        "w-000038",
+        "w-000110",
+        "w-000153"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003947",
+      "ar": "الْأُخْتَانِ تَكْتُبَانِ رِسَالَةً.",
+      "plain": "الأختان تكتبان رسالة.",
+      "en": [
+        "The two sisters are writing a letter."
+      ],
+      "words": [
+        "w-000228",
+        "w-000005",
+        "w-001188"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003948",
+      "ar": "أَنْتُمَا تَدْرُسَانِ كَثِيرًا.",
+      "plain": "أنتما تدرسان كثيرا.",
+      "en": [
+        "You two study a lot."
+      ],
+      "words": [
+        "w-002531",
+        "w-000010",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003949",
+      "ar": "ذَهَبَ الْوَلَدَانِ إِلَى الْبَحْرِ.",
+      "plain": "ذهب الولدان إلى البحر.",
+      "en": [
+        "The two boys went to the sea."
+      ],
+      "words": [
+        "w-000064",
+        "w-000021",
+        "w-000161",
+        "w-000048"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003950",
+      "ar": "جَلَسَتِ الْبِنْتَانِ تَحْتَ الشَّجَرَةِ.",
+      "plain": "جلست البنتان تحت الشجرة.",
+      "en": [
+        "The two girls sat under the tree."
+      ],
+      "words": [
+        "w-000024",
+        "w-000015",
+        "w-000262",
+        "w-000043"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003951",
+      "ar": "أَكَلَا التُّفَّاحَ ثُمَّ شَرِبَا الْمَاءَ.",
+      "plain": "أكلا التفاح ثم شربا الماء.",
+      "en": [
+        "They (two) ate the apples, then drank the water."
+      ],
+      "words": [
+        "w-000044",
+        "w-000311",
+        "w-000189",
+        "w-000042",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003952",
+      "ar": "سَامِي وَآدَمُ أَخَوَانِ. هُمَا تَوْأَمَانِ.",
+      "plain": "سامي وآدم أخوان. هما توأمان.",
+      "en": [
+        "Sami and Adam are two brothers. They are twins."
+      ],
+      "words": [
+        "w-000112",
+        "w-000394",
+        "w-000062",
+        "w-000960",
+        "w-001862"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003953",
+      "ar": "فِي الصَّبَاحِ خَرَجَا مِنَ الْبَيْتِ وَمَشَيَا إِلَى الْمَدْرَسَةِ.",
+      "plain": "في الصباح خرجا من البيت ومشيا إلى المدرسة.",
+      "en": [
+        "In the morning they went out of the house and walked to school."
+      ],
+      "words": [
+        "w-000110",
+        "w-000209",
+        "w-000058",
+        "w-000018",
+        "w-000125",
+        "w-000156",
+        "w-000161",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003954",
+      "ar": "فِي الطَّرِيقِ وَجَدَا قِطَّةً صَغِيرَةً تَحْتَ سَيَّارَةٍ.",
+      "plain": "في الطريق وجدا قطة صغيرة تحت سيارة.",
+      "en": [
+        "On the way they found a small cat under a car."
+      ],
+      "words": [
+        "w-000110",
+        "w-000187",
+        "w-000025",
+        "w-000150",
+        "w-000108",
+        "w-000262",
+        "w-000149"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003955",
+      "ar": "قَالَ سَامِي: هِيَ جَائِعَةٌ. وَقَالَ آدَمُ: وَخَائِفَةٌ.",
+      "plain": "قال سامي: هي جائعة. وقال آدم: وخائفة.",
+      "en": [
+        "Sami said: she is hungry. And Adam said: and afraid."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000202",
+        "w-000534",
+        "w-000394",
+        "w-000909"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003956",
+      "ar": "وَضَعَا أَمَامَهَا خُبْزًا وَمَاءً.",
+      "plain": "وضعا أمامها خبزا وماء.",
+      "en": [
+        "They put bread and water in front of her."
+      ],
+      "words": [
+        "w-000286",
+        "w-000166",
+        "w-000057",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003957",
+      "ar": "ثُمَّ نَظَرَا إِلَى السَّاعَةِ وَرَكَضَا إِلَى الْمَدْرَسَةِ.",
+      "plain": "ثم نظرا إلى الساعة وركضا إلى المدرسة.",
+      "en": [
+        "Then they looked at the clock and ran to school."
+      ],
+      "words": [
+        "w-000189",
+        "w-000088",
+        "w-000161",
+        "w-000225",
+        "w-000663",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003958",
+      "ar": "سَأَلَتِ الْمُعَلِّمَةُ: لِمَاذَا تَأَخَّرْتُمَا؟",
+      "plain": "سألت المعلمة: لماذا تأخرتما؟",
+      "en": [
+        "The teacher asked: why were you two late?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000134",
+        "w-000269",
+        "w-000709"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003959",
+      "ar": "قَالَا مَعًا: كُنَّا نُسَاعِدُ قِطَّةً! ضَحِكَتِ الْمُعَلِّمَةُ وَقَالَتْ: اجْلِسَا.",
+      "plain": "قالا معا: كنا نساعد قطة! ضحكت المعلمة وقالت: اجلسا.",
+      "en": [
+        "They said together: we were helping a cat! The teacher laughed and said: sit down, you two."
+      ],
+      "words": [
+        "w-000104",
+        "w-000357",
+        "w-001329",
+        "w-000304",
+        "w-000150",
+        "w-000081",
+        "w-000134",
+        "w-000024"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u202.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012179",
+        "x-0012180"
+      ]
+    },
+    {
+      "id": "u202.2",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012181",
+        "x-0012182",
+        "x-0012183",
+        "x-0012184",
+        "x-0012185",
+        "x-0012186",
+        "x-0012187",
+        "x-0012188"
+      ]
+    },
+    {
+      "id": "u202.3",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012189",
+        "x-0012190",
+        "x-0012191",
+        "x-0012192",
+        "x-0012193",
+        "x-0012194",
+        "x-0012195",
+        "x-0012196"
+      ]
+    },
+    {
+      "id": "u202.4",
+      "title": "Story: The twins and the cat",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012197",
+        "x-0012198",
+        "x-0012199",
+        "x-0012200",
+        "x-0012201",
+        "x-0012202",
+        "x-0012203",
+        "x-0012204",
+        "x-0012205"
+      ]
+    },
+    {
+      "id": "u202.5",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0012206",
+        "x-0012207",
+        "x-0012208",
+        "x-0012209",
+        "x-0012210",
+        "x-0012211",
+        "x-0012212",
+        "x-0012213",
+        "x-0012214",
+        "x-0012215"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0012179",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002531",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002531",
+        "options": [
+          "you (two)",
+          "mud",
+          "court"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012180",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002531",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَنْتُمَا",
+        "word": "w-002531",
+        "prompt": "meaning",
+        "extra": [
+          "ض",
+          "لٍ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012181",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003944",
+        "options": [
+          "The two boys went to school.",
+          "They (two) ate the apples, then drank the water.",
+          "The two sisters are writing a letter."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012182",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000015",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003945",
+        "options": [
+          "The two girls went to the market.",
+          "The two sisters are writing a letter.",
+          "The two boys went to the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012183",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000960",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003946",
+        "options": [
+          "They (two) are playing in the garden.",
+          "They (two) ate the apples, then drank the water.",
+          "The two girls sat under the tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012184",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000228",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003947",
+        "options": [
+          "The two sisters are writing a letter.",
+          "The two boys went to the sea.",
+          "The two girls sat under the tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012185",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002531",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003948",
+        "options": [
+          "You two study a lot.",
+          "They (two) ate the apples, then drank the water.",
+          "The two girls sat under the tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012186",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000064",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003949",
+        "options": [
+          "The two boys went to the sea.",
+          "They (two) are playing in the garden.",
+          "They (two) ate the apples, then drank the water."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012187",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000024",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003950",
+        "options": [
+          "The two girls sat under the tree.",
+          "The two sisters are writing a letter.",
+          "The two boys went to the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012188",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000044",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003951",
+        "options": [
+          "They (two) ate the apples, then drank the water.",
+          "You two study a lot.",
+          "The two girls sat under the tree."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012189",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003944"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012190",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000015",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003945"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012191",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000960",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003946"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012192",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000228",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003947"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012193",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002531",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003948",
+        "gap": 0,
+        "options": [
+          "أَنْتُمَا",
+          "ذَهَبَا",
+          "فِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012194",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000048",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003949",
+        "gap": 3,
+        "options": [
+          "الْبَحْرِ",
+          "الصَّبَاحِ",
+          "ذَهَبَتَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012195",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000043",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003950",
+        "gap": 3,
+        "options": [
+          "الشَّجَرَةِ",
+          "نُسَاعِدُ",
+          "آدَمُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012196",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000170",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003951",
+        "gap": 4,
+        "options": [
+          "الْمَاءَ",
+          "ذَهَبَا",
+          "اجْلِسَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012197",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003952",
+        "options": [
+          "Sami and Adam are two brothers. They are twins.",
+          "The teacher asked: why were you two late?",
+          "They put bread and water in front of her."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012198",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003953",
+        "options": [
+          "In the morning they went out of the house and walked to school.",
+          "Sami and Adam are two brothers. They are twins.",
+          "Then they looked at the clock and ran to school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012199",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003954",
+        "options": [
+          "On the way they found a small cat under a car.",
+          "The teacher asked: why were you two late?",
+          "Sami and Adam are two brothers. They are twins."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012200",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003955",
+        "options": [
+          "Sami said: she is hungry. And Adam said: and afraid.",
+          "In the morning they went out of the house and walked to school.",
+          "They put bread and water in front of her."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012201",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003952",
+          "s-003953",
+          "s-003954",
+          "s-003955",
+          "s-003956",
+          "s-003957",
+          "s-003958",
+          "s-003959"
+        ],
+        "question": "What did the twins find on the way?",
+        "options": [
+          "A small cat under a car",
+          "A lost bag",
+          "Their teacher"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012202",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003952",
+          "s-003953",
+          "s-003954",
+          "s-003955",
+          "s-003956",
+          "s-003957",
+          "s-003958",
+          "s-003959"
+        ],
+        "question": "What did they put in front of the cat?",
+        "options": [
+          "Bread and water",
+          "Milk and fish",
+          "An apple"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012203",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003952",
+          "s-003953",
+          "s-003954",
+          "s-003955",
+          "s-003956",
+          "s-003957",
+          "s-003958",
+          "s-003959"
+        ],
+        "question": "Why were they late for school?",
+        "options": [
+          "They were helping the cat",
+          "They walked slowly",
+          "They went back home"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012204",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003952",
+          "s-003953",
+          "s-003954",
+          "s-003955",
+          "s-003956",
+          "s-003957",
+          "s-003958",
+          "s-003959"
+        ],
+        "question": "What does اجْلِسَا tell you about how many people the teacher is talking to?",
+        "options": [
+          "Two",
+          "One",
+          "A whole class"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012205",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003952",
+          "s-003953",
+          "s-003954",
+          "s-003955",
+          "s-003956",
+          "s-003957",
+          "s-003958",
+          "s-003959"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012206",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002490",
+        "options": [
+          "oar",
+          "algebra",
+          "he waved"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012207",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002486",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002486",
+        "options": [
+          "stream",
+          "amount (of money)",
+          "seed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012208",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002530",
+        "options": [
+          "those (people)",
+          "it struck",
+          "cinema"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012209",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002494",
+        "options": [
+          "it rocked from side to side",
+          "outside",
+          "bananas"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012210",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000695",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003763",
+        "options": [
+          "The sixth: تَعْرِيفٌ. I leave the first letter and the long letter. What is left is the root of \"he knew\", and the shape is like \"teaching\". The تَعْرِيف is a sentence that tells you the meaning of a word.",
+          "Ten minutes a day becomes more than sixty hours in a year.",
+          "The fifth: شَرْحٌ, from \"he explained\". The teacher explained the lesson, and this is his شَرْح."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012211",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003851",
+        "options": [
+          "Layla said: the printed one is easy. But I read the grandmother's handwriting too!",
+          "The third text: a short news item from the Olive Town newspaper.",
+          "The main idea is simple: a little every day is better than a lot once a week."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012212",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003879",
+        "options": [
+          "On a winter night a strong storm came, and the electricity was cut off from the whole market.",
+          "In the word \"door\" there are two dots.",
+          "The grandmother said: four new words. What do they mean? Sami thought: a booklet is a small book. So: a small river, a small mountain, a small tree, and a small cat!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012213",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002521",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَقْل",
+        "word": "w-002521",
+        "prompt": "meaning",
+        "extra": [
+          "يٌّ",
+          "ثِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012214",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَجْنَبِيّ",
+        "word": "w-002526",
+        "prompt": "meaning",
+        "extra": [
+          "أْ",
+          "مُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012215",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002509",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَسْرُوق",
+        "word": "w-002509",
+        "prompt": "meaning",
+        "extra": [
+          "ثُ",
+          "ظَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

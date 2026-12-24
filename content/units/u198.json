@@ -1,0 +1,2553 @@
+{
+  "id": "u198",
+  "section": 6,
+  "title": "A whole article",
+  "goal": "Read a long article from start to finish and say what its main ideas are.",
+  "guide": "A story carries you along: you want to know what happens next. An article does not. It gives ideas, one after another, and the reader has to hold them together.\n\nThis article has five parts of about three lines each.\n\nPart one makes a comparison. Part two gives a rule. Part three answers a worry. Part four says what the reader gains. Part five ends the article.\n\nTo summarise, do two things.\n\nFind the main idea, الفكرة الرئيسية, of each part: the one sentence the other sentences are there to explain.\n\nThen leave out the examples. \"Ten minutes a day\" is an example. \"A little every day is better\" is the idea.\n\nThis article is an opinion, written for this course. It is not a report of research. The one sum in it, ten minutes a day for a year, has been checked: it comes to a little over sixty hours.",
+  "lamp": "مقالة",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002519",
+      "w-002520",
+      "w-002521",
+      "w-002522",
+      "w-002523",
+      "w-002524",
+      "w-002525",
+      "w-002526"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003883",
+      "ar": "مَا الْفِكْرَةُ الرَّئِيسِيَّةُ فِي هٰذِهِ الْمَقَالَةِ؟",
+      "plain": "ما الفكرة الرئيسية في هذه المقالة؟",
+      "en": [
+        "What is the main idea in this article?"
+      ],
+      "words": [
+        "w-000221",
+        "w-001187",
+        "w-002519",
+        "w-000110",
+        "w-000198",
+        "w-001183"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003884",
+      "ar": "هٰذَا الْعَمَلُ يَحْتَاجُ إِلَى جُهْدٍ كَبِيرٍ.",
+      "plain": "هذا العمل يحتاج إلى جهد كبير.",
+      "en": [
+        "This work needs a great effort."
+      ],
+      "words": [
+        "w-000197",
+        "w-000035",
+        "w-001746",
+        "w-000161",
+        "w-002520",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003885",
+      "ar": "الْقِرَاءَةُ غِذَاءُ الْعَقْلِ.",
+      "plain": "القراءة غذاء العقل.",
+      "en": [
+        "Reading is food for the mind."
+      ],
+      "words": [
+        "w-000645",
+        "w-002357",
+        "w-002521"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003886",
+      "ar": "تَقَدَّمَ الطَّالِبُ كَثِيرًا هٰذِهِ السَّنَةَ.",
+      "plain": "تقدم الطالب كثيرا هذه السنة.",
+      "en": [
+        "The student made a lot of progress this year."
+      ],
+      "words": [
+        "w-002522",
+        "w-000207",
+        "w-000473",
+        "w-000198",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003887",
+      "ar": "وَجَدْتُ صُعُوبَةً فِي الدَّرْسِ الْأَوَّلِ.",
+      "plain": "وجدت صعوبة في الدرس الأول.",
+      "en": [
+        "I found difficulty in the first lesson."
+      ],
+      "words": [
+        "w-000025",
+        "w-002523",
+        "w-000110",
+        "w-000017",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003888",
+      "ar": "هٰذَا الْكِتَابُ مُتَرْجَمٌ مِنَ الْإِنْجِلِيزِيَّةِ.",
+      "plain": "هذا الكتاب مترجم من الإنجليزية.",
+      "en": [
+        "This book is translated from English."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-002524",
+        "w-000018",
+        "w-000397"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003889",
+      "ar": "لِكُلِّ بَلَدٍ ثَقَافَةٌ.",
+      "plain": "لكل بلد ثقافة.",
+      "en": [
+        "Every country has a culture."
+      ],
+      "words": [
+        "w-000358",
+        "w-000001",
+        "w-002525"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003890",
+      "ar": "تَتَعَلَّمُ أُخْتِي لُغَةً أَجْنَبِيَّةً.",
+      "plain": "تتعلم أختي لغة أجنبية.",
+      "en": [
+        "My sister is learning a foreign language."
+      ],
+      "words": [
+        "w-001016",
+        "w-000228",
+        "w-000395",
+        "w-002526"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003891",
+      "ar": "تَعَلُّمُ الْقِرَاءَةِ بِلُغَةٍ جَدِيدَةٍ مِثْلُ رِحْلَةٍ طَوِيلَةٍ عَلَى الْأَقْدَامِ.",
+      "plain": "تعلم القراءة بلغة جديدة مثل رحلة طويلة على الأقدام.",
+      "en": [
+        "Learning to read in a new language is like a long journey on foot."
+      ],
+      "words": [
+        "w-001646",
+        "w-000645",
+        "w-000395",
+        "w-000141",
+        "w-000359",
+        "w-000190",
+        "w-000191",
+        "w-000155",
+        "w-000656"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003892",
+      "ar": "فِي الْبِدَايَةِ يَكُونُ الطَّرِيقُ صَعْبًا: كُلُّ حَرْفٍ جَبَلٌ صَغِيرٌ، وَكُلُّ كَلِمَةٍ تَحْتَاجُ إِلَى وَقْتٍ وَجُهْدٍ.",
+      "plain": "في البداية يكون الطريق صعبا: كل حرف جبل صغير، وكل كلمة تحتاج إلى وقت وجهد.",
+      "en": [
+        "At the beginning the road is hard: every letter is a small mountain, and every word needs time and effort."
+      ],
+      "words": [
+        "w-000110",
+        "w-000730",
+        "w-001329",
+        "w-000187",
+        "w-000647",
+        "w-000358",
+        "w-000602",
+        "w-000022",
+        "w-000108",
+        "w-000600",
+        "w-001746",
+        "w-000161",
+        "w-000660",
+        "w-002520"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003893",
+      "ar": "لٰكِنْ مَنْ يَمْشِي كُلَّ يَوْمٍ قَلِيلًا يَصِلُ فِي النِّهَايَةِ إِلَى مَكَانٍ بَعِيدٍ.",
+      "plain": "لكن من يمشي كل يوم قليلا يصل في النهاية إلى مكان بعيد.",
+      "en": [
+        "But whoever walks a little every day arrives in the end at a far place."
+      ],
+      "words": [
+        "w-000200",
+        "w-000235",
+        "w-000156",
+        "w-000358",
+        "w-000040",
+        "w-000474",
+        "w-000196",
+        "w-000110",
+        "w-000731",
+        "w-000161",
+        "w-000184",
+        "w-000144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003894",
+      "ar": "الْفِكْرَةُ الرَّئِيسِيَّةُ بَسِيطَةٌ: الْقَلِيلُ كُلَّ يَوْمٍ أَفْضَلُ مِنَ الْكَثِيرِ مَرَّةً فِي الْأُسْبُوعِ.",
+      "plain": "الفكرة الرئيسية بسيطة: القليل كل يوم أفضل من الكثير مرة في الأسبوع.",
+      "en": [
+        "The main idea is simple: a little every day is better than a lot once a week."
+      ],
+      "words": [
+        "w-001187",
+        "w-002519",
+        "w-001703",
+        "w-000474",
+        "w-000358",
+        "w-000040",
+        "w-001309",
+        "w-000018",
+        "w-000473",
+        "w-000898",
+        "w-000110",
+        "w-000634"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003895",
+      "ar": "عَشْرُ دَقَائِقَ فِي الْيَوْمِ تَصِيرُ أَكْثَرَ مِنْ سِتِّينَ سَاعَةً فِي السَّنَةِ.",
+      "plain": "عشر دقائق في اليوم تصير أكثر من ستين ساعة في السنة.",
+      "en": [
+        "Ten minutes a day becomes more than sixty hours in a year."
+      ],
+      "words": [
+        "w-000297",
+        "w-000685",
+        "w-000110",
+        "w-000040",
+        "w-001713",
+        "w-000687",
+        "w-000018",
+        "w-000675",
+        "w-000225",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003896",
+      "ar": "وَالْعَقْلُ مِثْلُ الْجِسْمِ: يَصِيرُ أَقْوَى بِالتَّمْرِينِ، وَيَنْسَى مَا لَا يَعُودُ إِلَيْهِ.",
+      "plain": "والعقل مثل الجسم: يصير أقوى بالتمرين، وينسى ما لا يعود إليه.",
+      "en": [
+        "And the mind is like the body: it becomes stronger with exercise, and forgets what it does not come back to."
+      ],
+      "words": [
+        "w-002521",
+        "w-000359",
+        "w-000027",
+        "w-001713",
+        "w-001310",
+        "w-000616",
+        "w-000383",
+        "w-000221",
+        "w-000175",
+        "w-000987",
+        "w-000161"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003897",
+      "ar": "فِي كُلِّ رِحْلَةٍ أَيَّامٌ صَعْبَةٌ. يَقْرَأُ الْقَارِئُ صَفْحَةً وَلَا يَفْهَمُ نِصْفَهَا، فَيَظُنُّ أَنَّهُ لَا يَتَقَدَّمُ.",
+      "plain": "في كل رحلة أيام صعبة. يقرأ القارئ صفحة ولا يفهم نصفها، فيظن أنه لا يتقدم.",
+      "en": [
+        "In every journey there are hard days. The reader reads a page and does not understand half of it, so he thinks he is not making progress."
+      ],
+      "words": [
+        "w-000110",
+        "w-000358",
+        "w-000190",
+        "w-000040",
+        "w-000647",
+        "w-000172",
+        "w-001195",
+        "w-000599",
+        "w-000175",
+        "w-000028",
+        "w-000570",
+        "w-002220",
+        "w-001109",
+        "w-002522"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003898",
+      "ar": "لٰكِنَّ الصُّعُوبَةَ لَيْسَتْ دَلِيلًا عَلَى الْفَشَلِ. هِيَ دَلِيلٌ عَلَى أَنَّ النَّصَّ جَدِيدٌ، وَأَنَّ الْعَقْلَ يَعْمَلُ.",
+      "plain": "لكن الصعوبة ليست دليلا على الفشل. هي دليل على أن النص جديد، وأن العقل يعمل.",
+      "en": [
+        "But difficulty is not a sign of failure. It is a sign that the text is new, and that the mind is working."
+      ],
+      "words": [
+        "w-000200",
+        "w-002523",
+        "w-000382",
+        "w-001276",
+        "w-000155",
+        "w-001064",
+        "w-000202",
+        "w-001109",
+        "w-001095",
+        "w-000141",
+        "w-002521",
+        "w-000341"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003899",
+      "ar": "وَالْكَلِمَةُ الَّتِي تَبْحَثُ عَنْ مَعْنَاهَا الْيَوْمَ تَعْرِفُهَا غَدًا بِلَا بَحْثٍ.",
+      "plain": "والكلمة التي تبحث عن معناها اليوم تعرفها غدا بلا بحث.",
+      "en": [
+        "And the word whose meaning you look for today, you know tomorrow without looking."
+      ],
+      "words": [
+        "w-000600",
+        "w-001670",
+        "w-000384",
+        "w-000219",
+        "w-001189",
+        "w-000040",
+        "w-001747",
+        "w-000725",
+        "w-000175"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003900",
+      "ar": "وَمَاذَا يَجِدُ الْقَارِئُ فِي آخِرِ الطَّرِيقِ؟ يَجِدُ أَبْوَابًا كَثِيرَةً مَفْتُوحَةً.",
+      "plain": "وماذا يجد القارئ في آخر الطريق؟ يجد أبوابا كثيرة مفتوحة.",
+      "en": [
+        "And what does the reader find at the end of the road? He finds many open doors."
+      ],
+      "words": [
+        "w-000267",
+        "w-000025",
+        "w-001195",
+        "w-000110",
+        "w-000167",
+        "w-000187",
+        "w-000100",
+        "w-000473",
+        "w-001006"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003901",
+      "ar": "يَقْرَأُ قِصَّةً كُتِبَتْ قَبْلَ مِئَاتِ السِّنِينَ، وَخَبَرًا كُتِبَ هٰذَا الصَّبَاحَ.",
+      "plain": "يقرأ قصة كتبت قبل مئات السنين، وخبرا كتب هذا الصباح.",
+      "en": [
+        "He reads a story that was written hundreds of years ago, and a piece of news that was written this morning."
+      ],
+      "words": [
+        "w-000172",
+        "w-000598",
+        "w-001958",
+        "w-000217",
+        "w-000679",
+        "w-000683",
+        "w-000997",
+        "w-000197",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003902",
+      "ar": "وَيَقْرَأُ الْكِتَابَ بِلُغَتِهِ الْأَصْلِيَّةِ، لَا مُتَرْجَمًا. وَيَعْرِفُ ثَقَافَةً أُخْرَى مِنْ كَلِمَاتِ أَهْلِهَا.",
+      "plain": "ويقرأ الكتاب بلغته الأصلية، لا مترجما. ويعرف ثقافة أخرى من كلمات أهلها.",
+      "en": [
+        "And he reads the book in its original language, not translated. And he comes to know another culture from the words of its own people."
+      ],
+      "words": [
+        "w-000172",
+        "w-000101",
+        "w-000395",
+        "w-002468",
+        "w-000175",
+        "w-002524",
+        "w-001747",
+        "w-002525",
+        "w-001080",
+        "w-000018",
+        "w-000600",
+        "w-000351"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003903",
+      "ar": "اللُّغَةُ الْأَجْنَبِيَّةُ لَا تَبْقَى أَجْنَبِيَّةً. بَعْدَ سَنَوَاتٍ مِنَ الْقِرَاءَةِ تَصِيرُ بَيْتًا ثَانِيًا.",
+      "plain": "اللغة الأجنبية لا تبقى أجنبية. بعد سنوات من القراءة تصير بيتا ثانيا.",
+      "en": [
+        "The foreign language does not stay foreign. After years of reading it becomes a second home."
+      ],
+      "words": [
+        "w-000395",
+        "w-002526",
+        "w-000175",
+        "w-001012",
+        "w-000216",
+        "w-000683",
+        "w-000018",
+        "w-000645",
+        "w-001713",
+        "w-000125",
+        "w-000686"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003904",
+      "ar": "وَهٰذِهِ الرِّحْلَةُ لَيْسَ لَهَا نِهَايَةٌ، وَهٰذَا أَجْمَلُ شَيْءٍ فِيهَا: فِي كُلِّ كِتَابٍ طَرِيقٌ جَدِيدٌ.",
+      "plain": "وهذه الرحلة ليس لها نهاية، وهذا أجمل شيء فيها: في كل كتاب طريق جديد.",
+      "en": [
+        "And this journey has no end, and that is the most beautiful thing about it: in every book there is a new road."
+      ],
+      "words": [
+        "w-000198",
+        "w-000190",
+        "w-000382",
+        "w-000381",
+        "w-000731",
+        "w-000197",
+        "w-001308",
+        "w-000380",
+        "w-000110",
+        "w-000358",
+        "w-000101",
+        "w-000187",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003905",
+      "ar": "فَإِذَا وَصَلْتَ إِلَى هٰذَا السَّطْرِ وَفَهِمْتَهُ، فَأَنْتَ مَشَيْتَ طَرِيقًا طَوِيلًا. لَا تَتَوَقَّفْ. افْتَحْ كِتَابًا آخَرَ.",
+      "plain": "فإذا وصلت إلى هذا السطر وفهمته، فأنت مشيت طريقا طويلا. لا تتوقف. افتح كتابا آخر.",
+      "en": [
+        "So if you have reached this line and understood it, you have walked a long road. Do not stop. Open another book."
+      ],
+      "words": [
+        "w-002037",
+        "w-000196",
+        "w-000161",
+        "w-000197",
+        "w-001818",
+        "w-000028",
+        "w-000204",
+        "w-000156",
+        "w-000187",
+        "w-000191",
+        "w-000175",
+        "w-000866",
+        "w-000056",
+        "w-000101",
+        "w-000167"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u198.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012004",
+        "x-0012005",
+        "x-0012006",
+        "x-0012007",
+        "x-0012008",
+        "x-0012009",
+        "x-0012010",
+        "x-0012011"
+      ]
+    },
+    {
+      "id": "u198.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012012",
+        "x-0012013",
+        "x-0012014",
+        "x-0012015",
+        "x-0012016",
+        "x-0012017",
+        "x-0012018",
+        "x-0012019"
+      ]
+    },
+    {
+      "id": "u198.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012020",
+        "x-0012021",
+        "x-0012022",
+        "x-0012023",
+        "x-0012024",
+        "x-0012025",
+        "x-0012026",
+        "x-0012027"
+      ]
+    },
+    {
+      "id": "u198.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012028",
+        "x-0012029",
+        "x-0012030",
+        "x-0012031",
+        "x-0012032",
+        "x-0012033",
+        "x-0012034",
+        "x-0012035"
+      ]
+    },
+    {
+      "id": "u198.5",
+      "title": "Story: Reading is a journey 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012036",
+        "x-0012037",
+        "x-0012038",
+        "x-0012039",
+        "x-0012040",
+        "x-0012041"
+      ]
+    },
+    {
+      "id": "u198.6",
+      "title": "Story: Reading is a journey 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012042",
+        "x-0012043",
+        "x-0012044",
+        "x-0012045",
+        "x-0012046",
+        "x-0012047"
+      ]
+    },
+    {
+      "id": "u198.7",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0012048",
+        "x-0012049",
+        "x-0012050",
+        "x-0012051",
+        "x-0012052",
+        "x-0012053",
+        "x-0012054",
+        "x-0012055",
+        "x-0012056",
+        "x-0012057"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0012004",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002519",
+        "options": [
+          "main",
+          "ninth",
+          "excellent"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012005",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَئِيسِيّ",
+        "word": "w-002519",
+        "prompt": "meaning",
+        "extra": [
+          "تْ",
+          "قْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012006",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002520",
+        "options": [
+          "effort",
+          "you wake (تُصْبِحُ عَلَى خَيْرٍ: good night)",
+          "pure"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012007",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002520",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جُهْد",
+        "word": "w-002520",
+        "prompt": "meaning",
+        "extra": [
+          "يِ",
+          "رْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012008",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002521",
+        "options": [
+          "mind",
+          "lake",
+          "he proved"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012009",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002521",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَقْل",
+        "word": "w-002521",
+        "prompt": "meaning",
+        "extra": [
+          "ذَ",
+          "دَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012010",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002522",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002522",
+        "options": [
+          "he made progress",
+          "charity",
+          "one (of a fruit or vegetable)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012011",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002522",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَقَدَّمَ",
+        "word": "w-002522",
+        "prompt": "meaning",
+        "extra": [
+          "زُ",
+          "نّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012012",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002523",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002523",
+        "options": [
+          "difficulty",
+          "dinner",
+          "he poured"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012013",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002523",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صُعُوبَة",
+        "word": "w-002523",
+        "prompt": "meaning",
+        "extra": [
+          "ع",
+          "تَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012014",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002524",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002524",
+        "options": [
+          "translated",
+          "good",
+          "Chinese"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012015",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002524",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَرْجَم",
+        "word": "w-002524",
+        "prompt": "meaning",
+        "extra": [
+          "بِّ",
+          "بَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012016",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002525",
+        "options": [
+          "culture",
+          "temperature",
+          "beak"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012017",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002525",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثَقَافَة",
+        "word": "w-002525",
+        "prompt": "meaning",
+        "extra": [
+          "صَّ",
+          "غ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012018",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002526",
+        "options": [
+          "foreign",
+          "Tunisia",
+          "lake"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012019",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَجْنَبِيّ",
+        "word": "w-002526",
+        "prompt": "meaning",
+        "extra": [
+          "طَ",
+          "وً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012020",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003883",
+        "options": [
+          "What is the main idea in this article?",
+          "My sister is learning a foreign language.",
+          "I found difficulty in the first lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012021",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003884",
+        "options": [
+          "This work needs a great effort.",
+          "Every country has a culture.",
+          "The student made a lot of progress this year."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012022",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003885",
+        "options": [
+          "Reading is food for the mind.",
+          "What is the main idea in this article?",
+          "This book is translated from English."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012023",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002522",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003886",
+        "options": [
+          "The student made a lot of progress this year.",
+          "My sister is learning a foreign language.",
+          "I found difficulty in the first lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012024",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002523",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003887",
+        "options": [
+          "I found difficulty in the first lesson.",
+          "What is the main idea in this article?",
+          "This book is translated from English."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012025",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002524",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003888",
+        "options": [
+          "This book is translated from English.",
+          "The student made a lot of progress this year.",
+          "My sister is learning a foreign language."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012026",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003889",
+        "options": [
+          "Every country has a culture.",
+          "I found difficulty in the first lesson.",
+          "Reading is food for the mind."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012027",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003890",
+        "options": [
+          "My sister is learning a foreign language.",
+          "This work needs a great effort.",
+          "I found difficulty in the first lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012028",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003883"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012029",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003884"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012030",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003885"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012031",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002522",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003886"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012032",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002523",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003887",
+        "gap": 1,
+        "options": [
+          "صُعُوبَةً",
+          "بَلَدٍ",
+          "الْقَلِيلُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012033",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002524",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003888",
+        "gap": 2,
+        "options": [
+          "مُتَرْجَمٌ",
+          "الْبِدَايَةِ",
+          "وَلَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012034",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002525",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003889",
+        "gap": 2,
+        "options": [
+          "ثَقَافَةٌ",
+          "يَصِلُ",
+          "الطَّرِيقُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012035",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003890",
+        "gap": 3,
+        "options": [
+          "أَجْنَبِيَّةً",
+          "اللُّغَةُ",
+          "سِتِّينَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012036",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001646",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003891",
+        "options": [
+          "Learning to read in a new language is like a long journey on foot.",
+          "The foreign language does not stay foreign. After years of reading it becomes a second home.",
+          "He reads a story that was written hundreds of years ago, and a piece of news that was written this morning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012037",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003892",
+        "options": [
+          "At the beginning the road is hard: every letter is a small mountain, and every word needs time and effort.",
+          "And he reads the book in its original language, not translated. And he comes to know another culture from the words of its own people.",
+          "But whoever walks a little every day arrives in the end at a far place."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012038",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000200",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003893",
+        "options": [
+          "But whoever walks a little every day arrives in the end at a far place.",
+          "At the beginning the road is hard: every letter is a small mountain, and every word needs time and effort.",
+          "And this journey has no end, and that is the most beautiful thing about it: in every book there is a new road."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012039",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003894",
+        "options": [
+          "The main idea is simple: a little every day is better than a lot once a week.",
+          "But whoever walks a little every day arrives in the end at a far place.",
+          "He reads a story that was written hundreds of years ago, and a piece of news that was written this morning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012040",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "What does the article compare learning to read with?",
+        "options": [
+          "A long journey on foot",
+          "Building a house",
+          "A race"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012041",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "What is the rule in the second part?",
+        "options": [
+          "A little every day is better than a lot once a week",
+          "Read only at the weekend",
+          "Read as fast as you can"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012042",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "According to the article, what does difficulty show?",
+        "options": [
+          "That the text is new and the mind is working",
+          "That the reader has failed",
+          "That the book is badly written"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012043",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "Which of these is an example, not a main idea?",
+        "options": [
+          "Ten minutes a day becomes more than sixty hours a year",
+          "A little every day is better",
+          "Difficulty is not failure"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012044",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "What does the reader gain, in the fourth part?",
+        "options": [
+          "Old stories, today's news, and books in their original language",
+          "A prize",
+          "A faster way to translate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012045",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ],
+        "question": "Which sentence is the best summary of the whole article?",
+        "options": [
+          "Reading a new language is a long journey that small daily steps complete, and it is worth it",
+          "Reading is too hard for most people",
+          "Translated books are better than original ones"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012046",
+      "type": "timed-reading",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012047",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003891",
+          "s-003892",
+          "s-003893",
+          "s-003894",
+          "s-003895",
+          "s-003896",
+          "s-003897",
+          "s-003898",
+          "s-003899",
+          "s-003900",
+          "s-003901",
+          "s-003902",
+          "s-003903",
+          "s-003904",
+          "s-003905"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012048",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002454",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002454",
+        "options": [
+          "cup",
+          "theory",
+          "he gave back"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012049",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002467",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002467",
+        "options": [
+          "defeat",
+          "the meal before dawn",
+          "local"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012050",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002511",
+        "options": [
+          "printed",
+          "list",
+          "agreement"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012051",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002488",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002488",
+        "options": [
+          "bush",
+          "post (مَكْتَبُ الْبَرِيدِ: the post office)",
+          "title"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012052",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000650",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003674",
+        "options": [
+          "The Olive Town team reaches the final match",
+          "The horse drank from the stream.",
+          "He said: these are my first lanterns. I broke ten before I made one good one. Whoever makes no mistakes does not learn."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012053",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000172",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003709",
+        "options": [
+          "I read the sports news.",
+          "The headlines. The book festival begins today. Defeat for the Olive Town team in the first match after the cup. Opening of the new park put off because of the rain.",
+          "Uncle Yasir did not get angry. He took an old box from the shelf and opened it. In the box were lanterns that were broken and not beautiful."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012054",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000009",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003751",
+        "options": [
+          "We rode in a small boat.",
+          "The two teams drew.",
+          "Sami asked him: do you know the owner of this wallet? The بَوَّاب looked at the card and said: this is the blacksmith's wallet. His shop is at the end of the street."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012055",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002458",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضِدَّ",
+        "word": "w-002458",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "حْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012056",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002461",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَحَّال",
+        "word": "w-002461",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "قِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012057",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002463",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَلِيَّة",
+        "word": "w-002463",
+        "prompt": "meaning",
+        "extra": [
+          "كِ",
+          "ط"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

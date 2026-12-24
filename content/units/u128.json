@@ -1,0 +1,3480 @@
+{
+  "id": "u128",
+  "section": 5,
+  "title": "You must",
+  "goal": "Read what must be done, and what should be done.",
+  "guide": "يَجِبُ أَنْ means \"must\". The doing word after أَنْ ends in fatha: يَجِبُ أَنْ تَنَامَ, \"you must sleep\".\n\nTo say who must, add عَلَى with an ending: يَجِبُ عَلَيْكَ أَنْ تَنَامَ. Often يَجِبُ is dropped and عَلَيْكَ أَنْ on its own means \"you should\".\n\nعَلَى changes its shape before an ending: عَلَيَّ (on me), عَلَيْكَ and عَلَيْكِ (on you), عَلَيْهِ (on him), عَلَيْهَا (on her), عَلَيْنَا (on us).\n\nيَنْبَغِي أَنْ is a gentler \"ought to\".\n\nFor \"must not\", أَنْ and لَا join into one word, أَلَّا: يَجِبُ أَلَّا تَأْكُلَ, \"you must not eat\".\n\nTwo useful describing words: لَازِمٌ, \"needed\", and ضَرُورِيٌّ, \"essential\".",
+  "lamp": "يَجِبُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001515",
+      "w-001516",
+      "w-001517",
+      "w-001518",
+      "w-001519",
+      "w-001520",
+      "w-001521",
+      "w-001522",
+      "w-001523",
+      "w-001524",
+      "w-001525",
+      "w-001526",
+      "w-001527",
+      "w-001528",
+      "w-001529",
+      "w-001530",
+      "w-001531",
+      "w-001532",
+      "w-001533",
+      "w-001534",
+      "w-001535",
+      "w-001536"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002069",
+      "ar": "يَجِبُ أَنْ تُنَظِّفَ أَسْنَانَكَ مَرَّتَيْنِ فِي الْيَوْمِ.",
+      "plain": "يجب أن تنظف أسنانك مرتين في اليوم.",
+      "en": [
+        "You must clean your teeth twice a day."
+      ],
+      "words": [
+        "w-001515",
+        "w-001109",
+        "w-000140",
+        "w-000755",
+        "w-000898",
+        "w-000110",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002070",
+      "ar": "يَجِبُ أَنْ نَزُورَ طَبِيبَ الْأَسْنَانِ كُلَّ سِتَّةِ أَشْهُرٍ.",
+      "plain": "يجب أن نزور طبيب الأسنان كل ستة أشهر.",
+      "en": [
+        "We must visit the dentist every six months."
+      ],
+      "words": [
+        "w-001515",
+        "w-001109",
+        "w-000118",
+        "w-000324",
+        "w-000755",
+        "w-000358",
+        "w-000293",
+        "w-000684"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002071",
+      "ar": "عَلَيْكَ أَنْ تَنَامَ بَاكِرًا.",
+      "plain": "عليك أن تنام باكرا.",
+      "en": [
+        "You should go to sleep early."
+      ],
+      "words": [
+        "w-000155",
+        "w-001109",
+        "w-000103",
+        "w-000306"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002072",
+      "ar": "عَلَيْكِ أَنْ تَشْرَبِي مَاءً كَثِيرًا.",
+      "plain": "عليك أن تشربي ماء كثيرا.",
+      "en": [
+        "You should drink plenty of water."
+      ],
+      "words": [
+        "w-000155",
+        "w-001109",
+        "w-000042",
+        "w-000170",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002073",
+      "ar": "يَنْبَغِي أَنْ نَأْكُلَ طَعَامًا صِحِّيًّا.",
+      "plain": "ينبغي أن نأكل طعاما صحيا.",
+      "en": [
+        "We ought to eat healthy food."
+      ],
+      "words": [
+        "w-001516",
+        "w-001109",
+        "w-000044",
+        "w-000143",
+        "w-001525"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002074",
+      "ar": "يَجِبُ أَلَّا تَأْكُلَ حَلْوَى كَثِيرَةً.",
+      "plain": "يجب ألا تأكل حلوى كثيرة.",
+      "en": [
+        "You must not eat a lot of sweets."
+      ],
+      "words": [
+        "w-001515",
+        "w-001517",
+        "w-000044",
+        "w-000553",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002075",
+      "ar": "الدَّوَاءُ لَازِمٌ لِكُلِّ مَرِيضٍ.",
+      "plain": "الدواء لازم لكل مريض.",
+      "en": [
+        "Medicine is needed for every sick person."
+      ],
+      "words": [
+        "w-000795",
+        "w-001518",
+        "w-000358",
+        "w-000793"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002076",
+      "ar": "الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ.",
+      "plain": "الماء ضروري للحياة.",
+      "en": [
+        "Water is essential for life."
+      ],
+      "words": [
+        "w-000170",
+        "w-001519",
+        "w-001167"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002077",
+      "ar": "هٰذِهِ السِّنُّ تُؤْلِمُنِي.",
+      "plain": "هذه السن تؤلمني.",
+      "en": [
+        "This tooth is hurting me."
+      ],
+      "words": [
+        "w-000198",
+        "w-001520",
+        "w-000801"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002078",
+      "ar": "اللِّثَةُ حَمْرَاءُ.",
+      "plain": "اللثة حمراء.",
+      "en": [
+        "The gums are red."
+      ],
+      "words": [
+        "w-001521",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002079",
+      "ar": "فِي هٰذِهِ السِّنِّ تَسَوُّسٌ صَغِيرٌ.",
+      "plain": "في هذه السن تسوس صغير.",
+      "en": [
+        "There is a little decay in this tooth."
+      ],
+      "words": [
+        "w-000110",
+        "w-000198",
+        "w-001520",
+        "w-001522",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002080",
+      "ar": "وَضَعَ الطَّبِيبُ حَشْوَةً فِي السِّنِّ.",
+      "plain": "وضع الطبيب حشوة في السن.",
+      "en": [
+        "The doctor put a filling in the tooth."
+      ],
+      "words": [
+        "w-000286",
+        "w-000324",
+        "w-001523",
+        "w-000110",
+        "w-001520"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002081",
+      "ar": "الْفَحْصُ لَيْسَ مُؤْلِمًا.",
+      "plain": "الفحص ليس مؤلما.",
+      "en": [
+        "The check-up is not painful."
+      ],
+      "words": [
+        "w-001524",
+        "w-000382",
+        "w-001528"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002082",
+      "ar": "لَا خَوْفَ مِنَ الطَّبِيبِ.",
+      "plain": "لا خوف من الطبيب.",
+      "en": [
+        "There is no need to fear the doctor."
+      ],
+      "words": [
+        "w-000175",
+        "w-001526",
+        "w-000018",
+        "w-000324"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002083",
+      "ar": "الشَّجَاعَةُ لَيْسَتْ سَهْلَةً.",
+      "plain": "الشجاعة ليست سهلة.",
+      "en": [
+        "Courage is not easy."
+      ],
+      "words": [
+        "w-001527",
+        "w-000382",
+        "w-000033"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002084",
+      "ar": "مَهَا قَلِقَةٌ قَبْلَ الزِّيَارَةِ.",
+      "plain": "مها قلقة قبل الزيارة.",
+      "en": [
+        "Maha is worried before the visit."
+      ],
+      "words": [
+        "w-000106",
+        "w-000912",
+        "w-000217",
+        "w-000409"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002085",
+      "ar": "الْحَلِيبُ مُفِيدٌ لِلْأَسْنَانِ وَالسُّكَّرُ مُضِرٌّ.",
+      "plain": "الحليب مفيد للأسنان والسكر مضر.",
+      "en": [
+        "Milk is good for the teeth and sugar is harmful."
+      ],
+      "words": [
+        "w-000313",
+        "w-001529",
+        "w-000755",
+        "w-000138",
+        "w-001530"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002086",
+      "ar": "الْقِرَاءَةُ فِي الْمَسَاءِ عَادَةٌ جَيِّدَةٌ.",
+      "plain": "القراءة في المساء عادة جيدة.",
+      "en": [
+        "Reading in the evening is a good habit."
+      ],
+      "words": [
+        "w-000645",
+        "w-000110",
+        "w-000174",
+        "w-001531",
+        "w-000621"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002087",
+      "ar": "اعْتَنَتْ لَيْلَى بِأَسْنَانِهَا.",
+      "plain": "اعتنت ليلى بأسنانها.",
+      "en": [
+        "Layla took care of her teeth."
+      ],
+      "words": [
+        "w-001532",
+        "w-000160",
+        "w-000755"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002088",
+      "ar": "أَهْمَلَ سَامِي أَسْنَانَهُ فِي الْعُطْلَةِ.",
+      "plain": "أهمل سامي أسنانه في العطلة.",
+      "en": [
+        "Sami neglected his teeth in the holiday."
+      ],
+      "words": [
+        "w-001533",
+        "w-000112",
+        "w-000755",
+        "w-000110",
+        "w-000639"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002089",
+      "ar": "تَجَنَّبِ الْحَلْوَى فِي اللَّيْلِ.",
+      "plain": "تجنب الحلوى في الليل.",
+      "en": [
+        "Avoid sweets at night."
+      ],
+      "words": [
+        "w-001534",
+        "w-000553",
+        "w-000110",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002090",
+      "ar": "يَجِبُ أَنْ تَمْضَغَ الطَّعَامَ جَيِّدًا. لَا تَبْلَعْ بِسُرْعَةٍ.",
+      "plain": "يجب أن تمضغ الطعام جيدا. لا تبلع بسرعة.",
+      "en": [
+        "You must chew your food well. Do not swallow quickly."
+      ],
+      "words": [
+        "w-001515",
+        "w-001109",
+        "w-001535",
+        "w-000143",
+        "w-000621",
+        "w-000175",
+        "w-001536",
+        "w-000659"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002091",
+      "ar": "مَضَغَ الطِّفْلُ الْخُبْزَ وَبَلَعَ الدَّوَاءَ.",
+      "plain": "مضغ الطفل الخبز وبلع الدواء.",
+      "en": [
+        "The child chewed the bread and swallowed the medicine."
+      ],
+      "words": [
+        "w-001535",
+        "w-000070",
+        "w-000057",
+        "w-001536",
+        "w-000795"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002092",
+      "ar": "الْيَوْمَ مَوْعِدُ سَامِي عِنْدَ طَبِيبَةِ الْأَسْنَانِ. سَامِي قَلِقٌ.",
+      "plain": "اليوم موعد سامي عند طبيبة الأسنان. سامي قلق.",
+      "en": [
+        "Today is Sami's appointment at the dentist's. Sami is worried."
+      ],
+      "words": [
+        "w-000040",
+        "w-000701",
+        "w-000112",
+        "w-000037",
+        "w-000324",
+        "w-000755",
+        "w-000912"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002093",
+      "ar": "قَالَتِ الْأُمُّ: لَا خَوْفَ. الْفَحْصُ لَيْسَ مُؤْلِمًا.",
+      "plain": "قالت الأم: لا خوف. الفحص ليس مؤلما.",
+      "en": [
+        "The mother said: there is nothing to fear. The check-up is not painful."
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-000175",
+        "w-001526",
+        "w-001524",
+        "w-000382",
+        "w-001528"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002094",
+      "ar": "فِي الْعِيَادَةِ قَالَتِ الطَّبِيبَةُ: اِجْلِسْ هُنَا وَافْتَحْ فَمَكَ.",
+      "plain": "في العيادة قالت الطبيبة: اجلس هنا وافتح فمك.",
+      "en": [
+        "In the clinic the dentist said: sit here and open your mouth."
+      ],
+      "words": [
+        "w-000110",
+        "w-000799",
+        "w-000104",
+        "w-000324",
+        "w-000024",
+        "w-000259",
+        "w-000056",
+        "w-000030"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002095",
+      "ar": "فَحَصَتِ الطَّبِيبَةُ أَسْنَانَ سَامِي بِمِرْآةٍ صَغِيرَةٍ.",
+      "plain": "فحصت الطبيبة أسنان سامي بمرآة صغيرة.",
+      "en": [
+        "The dentist examined Sami's teeth with a small mirror."
+      ],
+      "words": [
+        "w-000802",
+        "w-000324",
+        "w-000755",
+        "w-000112",
+        "w-000282",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002096",
+      "ar": "قَالَتْ: أَسْنَانُكَ جَيِّدَةٌ، لٰكِنْ فِي هٰذِهِ السِّنِّ تَسَوُّسٌ صَغِيرٌ. يَجِبُ أَنْ أَضَعَ حَشْوَةً.",
+      "plain": "قالت: أسنانك جيدة، لكن في هذه السن تسوس صغير. يجب أن أضع حشوة.",
+      "en": [
+        "She said: your teeth are good, but there is a little decay in this tooth. I must put in a filling."
+      ],
+      "words": [
+        "w-000104",
+        "w-000755",
+        "w-000621",
+        "w-000200",
+        "w-000110",
+        "w-000198",
+        "w-001520",
+        "w-001522",
+        "w-000108",
+        "w-001515",
+        "w-001109",
+        "w-000286",
+        "w-001523"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002097",
+      "ar": "سَأَلَ سَامِي: هَلْ يَجِبُ ذٰلِكَ الْيَوْمَ؟ قَالَتْ: نَعَمْ. أَنْتَ وَلَدٌ شُجَاعٌ.",
+      "plain": "سأل سامي: هل يجب ذلك اليوم؟ قالت: نعم. أنت ولد شجاع.",
+      "en": [
+        "Sami asked: must that be today? She said: yes. You are a brave boy."
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000266",
+        "w-001515",
+        "w-000199",
+        "w-000040",
+        "w-000104",
+        "w-000213",
+        "w-000204",
+        "w-000021",
+        "w-001144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002098",
+      "ar": "بَعْدَ عَشْرِ دَقَائِقَ قَالَتْ: انْتَهَيْنَا!",
+      "plain": "بعد عشر دقائق قالت: انتهينا!",
+      "en": [
+        "Ten minutes later she said: we have finished!"
+      ],
+      "words": [
+        "w-000216",
+        "w-000297",
+        "w-000685",
+        "w-000104",
+        "w-000708"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002099",
+      "ar": "ثُمَّ نَصَحَتْ سَامِي: يَجِبُ أَنْ تُنَظِّفَ أَسْنَانَكَ مَرَّتَيْنِ فِي الْيَوْمِ، وَعَلَيْكَ أَنْ تَتَجَنَّبَ الْحَلْوَى فِي اللَّيْلِ.",
+      "plain": "ثم نصحت سامي: يجب أن تنظف أسنانك مرتين في اليوم، وعليك أن تتجنب الحلوى في الليل.",
+      "en": [
+        "Then she advised Sami: you must clean your teeth twice a day, and you should avoid sweets at night."
+      ],
+      "words": [
+        "w-000189",
+        "w-001303",
+        "w-000112",
+        "w-001515",
+        "w-001109",
+        "w-000140",
+        "w-000755",
+        "w-000898",
+        "w-000110",
+        "w-000040",
+        "w-000155",
+        "w-001534",
+        "w-000553",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002100",
+      "ar": "قَالَ سَامِي: وَهَلْ يَجِبُ أَلَّا آكُلَ الْحَلْوَى كُلَّ يَوْمٍ؟",
+      "plain": "قال سامي: وهل يجب ألا آكل الحلوى كل يوم؟",
+      "en": [
+        "Sami said: and must I not eat sweets every day?"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000266",
+        "w-001515",
+        "w-001517",
+        "w-000044",
+        "w-000553",
+        "w-000358",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002101",
+      "ar": "ضَحِكَتِ الطَّبِيبَةُ: قَلِيلٌ مِنَ الْحَلْوَى، وَكَثِيرٌ مِنَ الْفُرْشَاةِ!",
+      "plain": "ضحكت الطبيبة: قليل من الحلوى، وكثير من الفرشاة!",
+      "en": [
+        "The dentist laughed: a little of the sweets, and a lot of the brush!"
+      ],
+      "words": [
+        "w-000081",
+        "w-000324",
+        "w-000474",
+        "w-000018",
+        "w-000553",
+        "w-000473",
+        "w-000591"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u128.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007472",
+        "x-0007473",
+        "x-0007474",
+        "x-0007475",
+        "x-0007476",
+        "x-0007477",
+        "x-0007478",
+        "x-0007479",
+        "x-0007480"
+      ]
+    },
+    {
+      "id": "u128.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007481",
+        "x-0007482",
+        "x-0007483",
+        "x-0007484",
+        "x-0007485",
+        "x-0007486",
+        "x-0007487",
+        "x-0007488",
+        "x-0007489"
+      ]
+    },
+    {
+      "id": "u128.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007490",
+        "x-0007491",
+        "x-0007492",
+        "x-0007493",
+        "x-0007494",
+        "x-0007495",
+        "x-0007496",
+        "x-0007497",
+        "x-0007498"
+      ]
+    },
+    {
+      "id": "u128.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007499",
+        "x-0007500",
+        "x-0007501",
+        "x-0007502",
+        "x-0007503",
+        "x-0007504",
+        "x-0007505",
+        "x-0007506",
+        "x-0007507"
+      ]
+    },
+    {
+      "id": "u128.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007508",
+        "x-0007509",
+        "x-0007510",
+        "x-0007511",
+        "x-0007512",
+        "x-0007513",
+        "x-0007514",
+        "x-0007515"
+      ]
+    },
+    {
+      "id": "u128.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007516",
+        "x-0007517",
+        "x-0007518",
+        "x-0007519",
+        "x-0007520",
+        "x-0007521",
+        "x-0007522",
+        "x-0007523"
+      ]
+    },
+    {
+      "id": "u128.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007524",
+        "x-0007525",
+        "x-0007526",
+        "x-0007527",
+        "x-0007528",
+        "x-0007529",
+        "x-0007530",
+        "x-0007531"
+      ]
+    },
+    {
+      "id": "u128.8",
+      "title": "Story: A visit to the dentist",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007532",
+        "x-0007533",
+        "x-0007534",
+        "x-0007535",
+        "x-0007536",
+        "x-0007537",
+        "x-0007538",
+        "x-0007539",
+        "x-0007540"
+      ]
+    },
+    {
+      "id": "u128.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0007541",
+        "x-0007542",
+        "x-0007543",
+        "x-0007544",
+        "x-0007545",
+        "x-0007546",
+        "x-0007547",
+        "x-0007548",
+        "x-0007549",
+        "x-0007550"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0007472",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001515",
+        "options": [
+          "must (يَجِبُ أَنْ)",
+          "hard-working",
+          "washing before prayer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007473",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "يَجِبُ",
+        "word": "w-001515",
+        "prompt": "meaning",
+        "extra": [
+          "كِ",
+          "طّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007474",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001516",
+        "options": [
+          "ought to (يَنْبَغِي أَنْ)",
+          "hand",
+          "harmful"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007475",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001516",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "يَنْبَغِي",
+        "word": "w-001516",
+        "prompt": "meaning",
+        "extra": [
+          "صَ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007476",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001517",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001517",
+        "options": [
+          "not to",
+          "humble",
+          "bitter"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007477",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001517",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَلَّا",
+        "word": "w-001517",
+        "prompt": "meaning",
+        "extra": [
+          "دّ",
+          "هِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007478",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001518",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001518",
+        "options": [
+          "needed",
+          "footpath",
+          "cat (female)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007479",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001518",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَازِم",
+        "word": "w-001518",
+        "prompt": "meaning",
+        "extra": [
+          "حِ",
+          "أْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007480",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001519",
+        "options": [
+          "essential",
+          "hard",
+          "safety (مَعَ السَّلَامَةِ: goodbye)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007481",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001519",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضَرُورِيّ",
+        "word": "w-001519",
+        "prompt": "meaning",
+        "extra": [
+          "خَ",
+          "يً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007482",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001520",
+        "options": [
+          "tooth",
+          "cloudy",
+          "smart"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007483",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001520",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سِنّ",
+        "word": "w-001520",
+        "prompt": "meaning",
+        "extra": [
+          "ض",
+          "هٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007484",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001521",
+        "options": [
+          "gums",
+          "he lived (somewhere)",
+          "market"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007485",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001521",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لِثَة",
+        "word": "w-001521",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "حُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007486",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001522",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001522",
+        "options": [
+          "tooth decay",
+          "aunt (mother's sister)",
+          "angry"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007487",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001522",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَسَوُّس",
+        "word": "w-001522",
+        "prompt": "meaning",
+        "extra": [
+          "أ",
+          "كَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007488",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001523",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001523",
+        "options": [
+          "filling",
+          "he finished (something)",
+          "baker"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007489",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001523",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَشْوَة",
+        "word": "w-001523",
+        "prompt": "meaning",
+        "extra": [
+          "جَ",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007490",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001524",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001524",
+        "options": [
+          "check-up",
+          "coat",
+          "perfume"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007491",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001524",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَحْص",
+        "word": "w-001524",
+        "prompt": "meaning",
+        "extra": [
+          "سّ",
+          "ثِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007492",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001525",
+        "options": [
+          "healthy",
+          "capital city",
+          "he wished"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007493",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001525",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صِحِّيّ",
+        "word": "w-001525",
+        "prompt": "meaning",
+        "extra": [
+          "نَّ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007494",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001526",
+        "options": [
+          "fear",
+          "figs",
+          "he made"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007495",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001526",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَوْف",
+        "word": "w-001526",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "بَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007496",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001527",
+        "options": [
+          "courage",
+          "person",
+          "he fed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007497",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001527",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَجَاعَة",
+        "word": "w-001527",
+        "prompt": "meaning",
+        "extra": [
+          "غِ",
+          "د"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007498",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001528",
+        "options": [
+          "painful",
+          "kept safe",
+          "play"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007499",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001528",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُؤْلِم",
+        "word": "w-001528",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "يً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007500",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001529",
+        "options": [
+          "good for you",
+          "he enjoyed",
+          "river"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007501",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001529",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُفِيد",
+        "word": "w-001529",
+        "prompt": "meaning",
+        "extra": [
+          "وُّ",
+          "يّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007502",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001530",
+        "options": [
+          "harmful",
+          "broad",
+          "rice"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007503",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001530",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُضِرّ",
+        "word": "w-001530",
+        "prompt": "meaning",
+        "extra": [
+          "ؤَ",
+          "يُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007504",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001531",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001531",
+        "options": [
+          "habit",
+          "there is",
+          "cheetah"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007505",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001531",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَادَة",
+        "word": "w-001531",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007506",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001532",
+        "options": [
+          "he took care (of)",
+          "he organised",
+          "traffic"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007507",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001532",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اعْتَنَى",
+        "word": "w-001532",
+        "prompt": "meaning",
+        "extra": [
+          "جِ",
+          "قْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007508",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001533",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001533",
+        "options": [
+          "he neglected",
+          "straw",
+          "writing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007509",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001533",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَهْمَلَ",
+        "word": "w-001533",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "تَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007510",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001534",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001534",
+        "options": [
+          "he avoided",
+          "giraffe",
+          "fifth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007511",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001534",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَجَنَّبَ",
+        "word": "w-001534",
+        "prompt": "meaning",
+        "extra": [
+          "د",
+          "بِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007512",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001535",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001535",
+        "options": [
+          "he chewed",
+          "tooth decay",
+          "he told (a story)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007513",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001535",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَضَغَ",
+        "word": "w-001535",
+        "prompt": "meaning",
+        "extra": [
+          "ضِ",
+          "ش"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007514",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001536",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001536",
+        "options": [
+          "he swallowed",
+          "about",
+          "he came back"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007515",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001536",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَلَعَ",
+        "word": "w-001536",
+        "prompt": "meaning",
+        "extra": [
+          "ط",
+          "دَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007516",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002069",
+        "options": [
+          "You must clean your teeth twice a day.",
+          "Layla took care of her teeth.",
+          "The gums are red."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007517",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002070",
+        "options": [
+          "We must visit the dentist every six months.",
+          "You should drink plenty of water.",
+          "Reading in the evening is a good habit."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007518",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002071",
+        "options": [
+          "You should go to sleep early.",
+          "The child chewed the bread and swallowed the medicine.",
+          "Reading in the evening is a good habit."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007519",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002072",
+        "options": [
+          "You should drink plenty of water.",
+          "The gums are red.",
+          "The check-up is not painful."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007520",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002073",
+        "options": [
+          "We ought to eat healthy food.",
+          "Layla took care of her teeth.",
+          "Water is essential for life."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007521",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002074",
+        "options": [
+          "You must not eat a lot of sweets.",
+          "This tooth is hurting me.",
+          "Water is essential for life."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007522",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001518",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002075",
+        "options": [
+          "Medicine is needed for every sick person.",
+          "You must not eat a lot of sweets.",
+          "Layla took care of her teeth."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007523",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002076",
+        "options": [
+          "Water is essential for life.",
+          "Milk is good for the teeth and sugar is harmful.",
+          "You must not eat a lot of sweets."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007524",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002069"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007525",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002070"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007526",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002071"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007527",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002072"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007528",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001533",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002088",
+        "gap": 0,
+        "options": [
+          "أَهْمَلَ",
+          "بِسُرْعَةٍ",
+          "لَيْلَى"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007529",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001534",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002089",
+        "gap": 0,
+        "options": [
+          "تَجَنَّبِ",
+          "صَغِيرٌ",
+          "عَشْرِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007530",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002090",
+        "gap": 0,
+        "options": [
+          "يَجِبُ",
+          "الْمَسَاءِ",
+          "لَازِمٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007531",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001535",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002091",
+        "gap": 0,
+        "options": [
+          "مَضَغَ",
+          "أَنْ",
+          "طَبِيبَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007532",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002092",
+        "options": [
+          "Today is Sami's appointment at the dentist's. Sami is worried.",
+          "Sami asked: must that be today? She said: yes. You are a brave boy.",
+          "Then she advised Sami: you must clean your teeth twice a day, and you should avoid sweets at night."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007533",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002093",
+        "options": [
+          "The mother said: there is nothing to fear. The check-up is not painful.",
+          "In the clinic the dentist said: sit here and open your mouth.",
+          "Today is Sami's appointment at the dentist's. Sami is worried."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007534",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002094",
+        "options": [
+          "In the clinic the dentist said: sit here and open your mouth.",
+          "Sami said: and must I not eat sweets every day?",
+          "Then she advised Sami: you must clean your teeth twice a day, and you should avoid sweets at night."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007535",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000802",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002095",
+        "options": [
+          "The dentist examined Sami's teeth with a small mirror.",
+          "Today is Sami's appointment at the dentist's. Sami is worried.",
+          "Then she advised Sami: you must clean your teeth twice a day, and you should avoid sweets at night."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007536",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002092",
+          "s-002093",
+          "s-002094",
+          "s-002095",
+          "s-002096",
+          "s-002097",
+          "s-002098",
+          "s-002099",
+          "s-002100",
+          "s-002101"
+        ],
+        "question": "How does Sami feel before the visit?",
+        "options": [
+          "Worried",
+          "Excited",
+          "Sleepy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007537",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002092",
+          "s-002093",
+          "s-002094",
+          "s-002095",
+          "s-002096",
+          "s-002097",
+          "s-002098",
+          "s-002099",
+          "s-002100",
+          "s-002101"
+        ],
+        "question": "What does the dentist find?",
+        "options": [
+          "A little decay in one tooth",
+          "Nothing at all",
+          "Red gums"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007538",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002092",
+          "s-002093",
+          "s-002094",
+          "s-002095",
+          "s-002096",
+          "s-002097",
+          "s-002098",
+          "s-002099",
+          "s-002100",
+          "s-002101"
+        ],
+        "question": "How often must Sami clean his teeth?",
+        "options": [
+          "Twice a day",
+          "Once a week",
+          "After every sweet"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007539",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002092",
+          "s-002093",
+          "s-002094",
+          "s-002095",
+          "s-002096",
+          "s-002097",
+          "s-002098",
+          "s-002099",
+          "s-002100",
+          "s-002101"
+        ],
+        "question": "What is the dentist's last piece of advice?",
+        "options": [
+          "A little of the sweets and a lot of the brush",
+          "No sweets ever",
+          "Come back tomorrow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007540",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001515",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002092",
+          "s-002093",
+          "s-002094",
+          "s-002095",
+          "s-002096",
+          "s-002097",
+          "s-002098",
+          "s-002099",
+          "s-002100",
+          "s-002101"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007541",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001398",
+        "options": [
+          "ingredients",
+          "plan",
+          "fishing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007542",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001395",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001395",
+        "options": [
+          "he followed",
+          "tail",
+          "duck"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007543",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001312",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001312",
+        "options": [
+          "cheaper",
+          "toothpaste",
+          "he followed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007544",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001318",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001318",
+        "options": [
+          "lighter",
+          "he flew",
+          "he stored"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007545",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000266",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001902",
+        "options": [
+          "Are the lentils cooked through? Taste first.",
+          "There was a fort on the mountain.",
+          "Sami said: I have three ideas."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007546",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001920",
+        "options": [
+          "Do not dive into the shallow water. That is dangerous!",
+          "Is the cat cleverer than the dog?",
+          "The fat cat is asleep and the thin cat is playing."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007547",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001916",
+        "options": [
+          "Sami tasted: delicious! But I want a little lemon.",
+          "The elephant is bigger than the lion.",
+          "First: take a small pot and fill the pot with soil."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007548",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001426",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَطَر",
+        "word": "w-001426",
+        "prompt": "meaning",
+        "extra": [
+          "قْ",
+          "س"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007549",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001313",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَسْهَل",
+        "word": "w-001313",
+        "prompt": "meaning",
+        "extra": [
+          "ظَ",
+          "يَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007550",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001391",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَطَّى",
+        "word": "w-001391",
+        "prompt": "meaning",
+        "extra": [
+          "حَ",
+          "خَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

@@ -1,0 +1,3656 @@
+{
+  "id": "u117",
+  "section": 5,
+  "title": "Bigger, faster, better",
+  "goal": "Read comparisons: bigger than, the fastest.",
+  "guide": "To compare, Arabic puts the three root letters into the shape أَفْعَلُ: كَبِيرٌ, big: أَكْبَرُ, bigger. سَرِيعٌ, fast: أَسْرَعُ, faster. طَوِيلٌ, tall: أَطْوَلُ, taller.\n\n\"Than\" is مِنْ: الْفِيلُ أَكْبَرُ مِنَ الْأَسَدِ, \"the elephant is bigger than the lion\".\n\nThe comparing word does not change for a feminine noun: الزَّرَافَةُ أَطْوَلُ مِنَ الْحِصَانِ.\n\nPut a noun without ال straight after it and it means \"the most\": أَسْرَعُ حَيَوَانٍ, \"the fastest animal\". With ال it stands alone: الْأَسْرَعُ, \"the fastest one\".\n\nThese words end in a single damma, never a double one.\n\nA few look a little different. Those from a root ending in a weak letter end in ى: أَقْوَى (stronger), أَغْلَى (dearer), أَعْلَى (higher), أَذْكَى (cleverer). Those with a doubled letter keep it doubled: أَقَلُّ (less), أَخَفُّ (lighter), أَهَمُّ (more important).",
+  "lamp": "أَكْبَرُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001304",
+      "w-001305",
+      "w-001306",
+      "w-001307",
+      "w-001308",
+      "w-001309",
+      "w-001310",
+      "w-001311",
+      "w-001312",
+      "w-001313",
+      "w-001314",
+      "w-001315",
+      "w-001316",
+      "w-001317",
+      "w-001318",
+      "w-001319",
+      "w-001320",
+      "w-001321",
+      "w-001322",
+      "w-001323",
+      "w-001324",
+      "w-001325",
+      "w-001326",
+      "w-001327",
+      "w-001328"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001729",
+      "ar": "الْفِيلُ أَكْبَرُ مِنَ الْأَسَدِ.",
+      "plain": "الفيل أكبر من الأسد.",
+      "en": [
+        "The elephant is bigger than the lion."
+      ],
+      "words": [
+        "w-000109",
+        "w-000353",
+        "w-000018",
+        "w-000045"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001730",
+      "ar": "النَّمْلَةُ أَصْغَرُ مِنَ الْقِطِّ.",
+      "plain": "النملة أصغر من القط.",
+      "en": [
+        "The ant is smaller than the cat."
+      ],
+      "words": [
+        "w-000979",
+        "w-000354",
+        "w-000018",
+        "w-000133"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001731",
+      "ar": "الزَّرَافَةُ أَطْوَلُ مِنَ الْحِصَانِ.",
+      "plain": "الزرافة أطول من الحصان.",
+      "en": [
+        "The giraffe is taller than the horse."
+      ],
+      "words": [
+        "w-000671",
+        "w-001304",
+        "w-000018",
+        "w-000246"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001732",
+      "ar": "أَنَا أَقْصَرُ مِنْ أَخِي.",
+      "plain": "أنا أقصر من أخي.",
+      "en": [
+        "I am shorter than my brother."
+      ],
+      "words": [
+        "w-000203",
+        "w-001305",
+        "w-000018",
+        "w-000062"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001733",
+      "ar": "الْفَهْدُ أَسْرَعُ مِنَ الْغَزَالِ.",
+      "plain": "الفهد أسرع من الغزال.",
+      "en": [
+        "The cheetah is faster than the gazelle."
+      ],
+      "words": [
+        "w-001323",
+        "w-001306",
+        "w-000018",
+        "w-000975"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001734",
+      "ar": "الْحَلَزُونُ أَبْطَأُ مِنَ السُّلَحْفَاةِ.",
+      "plain": "الحلزون أبطأ من السلحفاة.",
+      "en": [
+        "The snail is slower than the tortoise."
+      ],
+      "words": [
+        "w-001324",
+        "w-001307",
+        "w-000018",
+        "w-000976"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001735",
+      "ar": "الْبَحْرُ أَجْمَلُ فِي الصَّبَاحِ.",
+      "plain": "البحر أجمل في الصباح.",
+      "en": [
+        "The sea is more beautiful in the morning."
+      ],
+      "words": [
+        "w-000048",
+        "w-001308",
+        "w-000110",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001736",
+      "ar": "هٰذِهِ الْفِكْرَةُ أَفْضَلُ.",
+      "plain": "هذه الفكرة أفضل.",
+      "en": [
+        "This idea is better."
+      ],
+      "words": [
+        "w-000198",
+        "w-001187",
+        "w-001309"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001737",
+      "ar": "الْأَسَدُ أَقْوَى مِنَ الْكَلْبِ.",
+      "plain": "الأسد أقوى من الكلب.",
+      "en": [
+        "The lion is stronger than the dog."
+      ],
+      "words": [
+        "w-000045",
+        "w-001310",
+        "w-000018",
+        "w-000016"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001738",
+      "ar": "الْحِذَاءُ أَغْلَى مِنَ الْقُبَّعَةِ.",
+      "plain": "الحذاء أغلى من القبعة.",
+      "en": [
+        "The shoes are dearer than the hat."
+      ],
+      "words": [
+        "w-000365",
+        "w-001311",
+        "w-000018",
+        "w-000368"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001739",
+      "ar": "الْخُبْزُ أَرْخَصُ مِنَ اللَّحْمِ.",
+      "plain": "الخبز أرخص من اللحم.",
+      "en": [
+        "Bread is cheaper than meat."
+      ],
+      "words": [
+        "w-000057",
+        "w-001312",
+        "w-000018",
+        "w-000050"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001740",
+      "ar": "هٰذَا الدَّرْسُ أَسْهَلُ مِنْ دَرْسِ أَمْسِ.",
+      "plain": "هذا الدرس أسهل من درس أمس.",
+      "en": [
+        "This lesson is easier than yesterday's lesson."
+      ],
+      "words": [
+        "w-000197",
+        "w-000017",
+        "w-001313",
+        "w-000018",
+        "w-000724"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001741",
+      "ar": "الِامْتِحَانُ أَصْعَبُ مِنَ الْوَاجِبِ.",
+      "plain": "الامتحان أصعب من الواجب.",
+      "en": [
+        "The test is harder than the homework."
+      ],
+      "words": [
+        "w-000617",
+        "w-001314",
+        "w-000018",
+        "w-000593"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001742",
+      "ar": "الْمَدْرَسَةُ أَقْرَبُ مِنَ السُّوقِ، وَالْمَطَارُ أَبْعَدُ.",
+      "plain": "المدرسة أقرب من السوق، والمطار أبعد.",
+      "en": [
+        "The school is nearer than the market, and the airport is farther."
+      ],
+      "words": [
+        "w-000148",
+        "w-001315",
+        "w-000018",
+        "w-000114",
+        "w-000852",
+        "w-001316"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001743",
+      "ar": "الْحُوتُ أَثْقَلُ مِنَ الْفِيلِ.",
+      "plain": "الحوت أثقل من الفيل.",
+      "en": [
+        "The whale is heavier than the elephant."
+      ],
+      "words": [
+        "w-001326",
+        "w-001317",
+        "w-000018",
+        "w-000109"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001744",
+      "ar": "الْوَرَقُ أَخَفُّ مِنَ الْخَشَبِ.",
+      "plain": "الورق أخف من الخشب.",
+      "en": [
+        "Paper is lighter than wood."
+      ],
+      "words": [
+        "w-000099",
+        "w-001318",
+        "w-000018",
+        "w-000063"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001745",
+      "ar": "هٰذَا الْبَيْتُ أَقْدَمُ بَيْتٍ فِي الْحَيِّ.",
+      "plain": "هذا البيت أقدم بيت في الحي.",
+      "en": [
+        "This house is the oldest house in the neighbourhood."
+      ],
+      "words": [
+        "w-000197",
+        "w-000125",
+        "w-001319",
+        "w-000110",
+        "w-000887"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001746",
+      "ar": "النَّسْرُ يَطِيرُ أَعْلَى مِنَ الْعُصْفُورِ.",
+      "plain": "النسر يطير أعلى من العصفور.",
+      "en": [
+        "The eagle flies higher than the sparrow."
+      ],
+      "words": [
+        "w-001325",
+        "w-000867",
+        "w-001320",
+        "w-000018",
+        "w-000952"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001747",
+      "ar": "هَلِ الْقِطُّ أَذْكَى مِنَ الْكَلْبِ؟",
+      "plain": "هل القط أذكى من الكلب؟",
+      "en": [
+        "Is the cat cleverer than the dog?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000133",
+        "w-001321",
+        "w-000018",
+        "w-000016"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001748",
+      "ar": "الدِّرَاسَةُ أَهَمُّ مِنَ اللَّعِبِ الْيَوْمَ.",
+      "plain": "الدراسة أهم من اللعب اليوم.",
+      "en": [
+        "Study is more important than play today."
+      ],
+      "words": [
+        "w-001191",
+        "w-001322",
+        "w-000018",
+        "w-000038",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001749",
+      "ar": "قَارَنَ سَامِي بَيْنَ الدَّرَّاجَةِ وَالسَّيَّارَةِ.",
+      "plain": "قارن سامي بين الدراجة والسيارة.",
+      "en": [
+        "Sami compared the bicycle and the car."
+      ],
+      "words": [
+        "w-001327",
+        "w-000112",
+        "w-000218",
+        "w-000374",
+        "w-000149"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001750",
+      "ar": "سَبَقَتِ السُّلَحْفَاةُ الْأَرْنَبَ!",
+      "plain": "سبقت السلحفاة الأرنب!",
+      "en": [
+        "The tortoise beat the rabbit!"
+      ],
+      "words": [
+        "w-001328",
+        "w-000976",
+        "w-000046"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001751",
+      "ar": "الْفَهْدُ أَسْرَعُ حَيَوَانٍ عَلَى الْأَرْضِ.",
+      "plain": "الفهد أسرع حيوان على الأرض.",
+      "en": [
+        "The cheetah is the fastest animal on land."
+      ],
+      "words": [
+        "w-001323",
+        "w-001306",
+        "w-000244",
+        "w-000155",
+        "w-000080"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001752",
+      "ar": "سَأَلَ سَامِي: يَا أَبِي، مَنِ الْأَسْرَعُ: الْحِصَانُ أَوِ الْغَزَالُ؟",
+      "plain": "سأل سامي: يا أبي، من الأسرع: الحصان أو الغزال؟",
+      "en": [
+        "Sami asked: Dad, which is the fastest: the horse or the gazelle?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000316",
+        "w-000047",
+        "w-000235",
+        "w-001306",
+        "w-000246",
+        "w-000215",
+        "w-000975"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001753",
+      "ar": "قَالَ الْوَالِدُ: الْغَزَالُ أَسْرَعُ مِنَ الْحِصَانِ. لٰكِنِ الْفَهْدُ أَسْرَعُ مِنَ الْغَزَالِ.",
+      "plain": "قال الوالد: الغزال أسرع من الحصان. لكن الفهد أسرع من الغزال.",
+      "en": [
+        "The father said: the gazelle is faster than the horse. But the cheetah is faster than the gazelle."
+      ],
+      "words": [
+        "w-000104",
+        "w-000233",
+        "w-000975",
+        "w-001306",
+        "w-000018",
+        "w-000246",
+        "w-000200",
+        "w-001323"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001754",
+      "ar": "قَالَتْ لَيْلَى: وَالنَّسْرُ؟ قَالَ الْوَالِدُ: النَّسْرُ فِي السَّمَاءِ أَسْرَعُ مِنَ الْفَهْدِ عَلَى الْأَرْضِ.",
+      "plain": "قالت ليلى: والنسر؟ قال الوالد: النسر في السماء أسرع من الفهد على الأرض.",
+      "en": [
+        "Layla said: and the eagle? The father said: the eagle in the sky is faster than the cheetah on the ground."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-001325",
+        "w-000233",
+        "w-000110",
+        "w-000171",
+        "w-001306",
+        "w-000018",
+        "w-001323",
+        "w-000155",
+        "w-000080"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001755",
+      "ar": "قَالَ سَامِي: فَالنَّسْرُ أَسْرَعُ حَيَوَانٍ!",
+      "plain": "قال سامي: فالنسر أسرع حيوان!",
+      "en": [
+        "Sami said: so the eagle is the fastest animal!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-001325",
+        "w-001306",
+        "w-000244"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001756",
+      "ar": "قَالَتِ الْأُمُّ: وَالطَّائِرَةُ أَسْرَعُ مِنَ النَّسْرِ، وَهِيَ أَثْقَلُ مِنَ الْحُوتِ!",
+      "plain": "قالت الأم: والطائرة أسرع من النسر، وهي أثقل من الحوت!",
+      "en": [
+        "The mother said: and the plane is faster than the eagle, and it is heavier than the whale!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-000257",
+        "w-001306",
+        "w-000018",
+        "w-001325",
+        "w-000202",
+        "w-001317",
+        "w-001326"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001757",
+      "ar": "قَالَتْ لَيْلَى: وَمَا الْأَبْطَأُ؟ قَالَ سَامِي: الْحَلَزُونُ! هُوَ أَبْطَأُ مِنَ السُّلَحْفَاةِ.",
+      "plain": "قالت ليلى: وما الأبطأ؟ قال سامي: الحلزون! هو أبطأ من السلحفاة.",
+      "en": [
+        "Layla said: and what is the slowest? Sami said: the snail! It is slower than the tortoise."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-000221",
+        "w-001307",
+        "w-000112",
+        "w-001324",
+        "w-000032",
+        "w-000018",
+        "w-000976"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001758",
+      "ar": "قَالَ الْجَدُّ: عِنْدِي شَيْءٌ أَبْطَأُ مِنَ الْحَلَزُونِ.",
+      "plain": "قال الجد: عندي شيء أبطأ من الحلزون.",
+      "en": [
+        "The grandfather said: I have something slower than the snail."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000037",
+        "w-000380",
+        "w-001307",
+        "w-000018",
+        "w-001324"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001759",
+      "ar": "سَأَلَ الْجَمِيعُ: مَا هُوَ؟",
+      "plain": "سأل الجميع: ما هو؟",
+      "en": [
+        "Everyone asked: what is it?"
+      ],
+      "words": [
+        "w-000173",
+        "w-001055",
+        "w-000221",
+        "w-000032"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001760",
+      "ar": "قَالَ الْجَدُّ: سَامِي فِي الصَّبَاحِ قَبْلَ الْمَدْرَسَةِ!",
+      "plain": "قال الجد: سامي في الصباح قبل المدرسة!",
+      "en": [
+        "The grandfather said: Sami in the morning before school!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000112",
+        "w-000110",
+        "w-000209",
+        "w-000217",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001761",
+      "ar": "ضَحِكَ الْجَمِيعُ، وَقَالَ سَامِي: لٰكِنْ أَنَا أَسْرَعُ مِنَ الْفَهْدِ بَعْدَ الْمَدْرَسَةِ!",
+      "plain": "ضحك الجميع، وقال سامي: لكن أنا أسرع من الفهد بعد المدرسة!",
+      "en": [
+        "Everyone laughed, and Sami said: but I am faster than the cheetah after school!"
+      ],
+      "words": [
+        "w-000081",
+        "w-001055",
+        "w-000104",
+        "w-000112",
+        "w-000200",
+        "w-000203",
+        "w-001306",
+        "w-000018",
+        "w-001323",
+        "w-000216",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u117.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006651",
+        "x-0006652",
+        "x-0006653",
+        "x-0006654",
+        "x-0006655",
+        "x-0006656",
+        "x-0006657",
+        "x-0006658",
+        "x-0006659",
+        "x-0006660"
+      ]
+    },
+    {
+      "id": "u117.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006661",
+        "x-0006662",
+        "x-0006663",
+        "x-0006664",
+        "x-0006665",
+        "x-0006666",
+        "x-0006667",
+        "x-0006668",
+        "x-0006669",
+        "x-0006670"
+      ]
+    },
+    {
+      "id": "u117.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006671",
+        "x-0006672",
+        "x-0006673",
+        "x-0006674",
+        "x-0006675",
+        "x-0006676",
+        "x-0006677",
+        "x-0006678",
+        "x-0006679",
+        "x-0006680"
+      ]
+    },
+    {
+      "id": "u117.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006681",
+        "x-0006682",
+        "x-0006683",
+        "x-0006684",
+        "x-0006685",
+        "x-0006686",
+        "x-0006687",
+        "x-0006688",
+        "x-0006689",
+        "x-0006690"
+      ]
+    },
+    {
+      "id": "u117.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006691",
+        "x-0006692",
+        "x-0006693",
+        "x-0006694",
+        "x-0006695",
+        "x-0006696",
+        "x-0006697",
+        "x-0006698",
+        "x-0006699",
+        "x-0006700"
+      ]
+    },
+    {
+      "id": "u117.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006701",
+        "x-0006702",
+        "x-0006703",
+        "x-0006704",
+        "x-0006705",
+        "x-0006706",
+        "x-0006707",
+        "x-0006708"
+      ]
+    },
+    {
+      "id": "u117.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006709",
+        "x-0006710",
+        "x-0006711",
+        "x-0006712",
+        "x-0006713",
+        "x-0006714",
+        "x-0006715",
+        "x-0006716"
+      ]
+    },
+    {
+      "id": "u117.8",
+      "title": "Story: Which is faster?",
+      "kind": "lesson",
+      "exercises": [
+        "x-0006717",
+        "x-0006718",
+        "x-0006719",
+        "x-0006720",
+        "x-0006721",
+        "x-0006722",
+        "x-0006723",
+        "x-0006724",
+        "x-0006725"
+      ]
+    },
+    {
+      "id": "u117.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0006726",
+        "x-0006727",
+        "x-0006728",
+        "x-0006729",
+        "x-0006730",
+        "x-0006731",
+        "x-0006732",
+        "x-0006733",
+        "x-0006734",
+        "x-0006735"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0006651",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001304",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001304",
+        "options": [
+          "taller",
+          "building",
+          "bus"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006652",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001304",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَطْوَل",
+        "word": "w-001304",
+        "prompt": "meaning",
+        "extra": [
+          "إِ",
+          "نً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006653",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001305",
+        "options": [
+          "shorter",
+          "place",
+          "ice"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006654",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001305",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَقْصَر",
+        "word": "w-001305",
+        "prompt": "meaning",
+        "extra": [
+          "يّ",
+          "دْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006655",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001306",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001306",
+        "options": [
+          "faster",
+          "light",
+          "tied"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006656",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001306",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَسْرَع",
+        "word": "w-001306",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006657",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001307",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001307",
+        "options": [
+          "slower",
+          "flat",
+          "he watched"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006658",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001307",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَبْطَأ",
+        "word": "w-001307",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006659",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001308",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001308",
+        "options": [
+          "more beautiful",
+          "group (جَمَاعَةً: together, as a group)",
+          "will not"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006660",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001308",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَجْمَل",
+        "word": "w-001308",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006661",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001309",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001309",
+        "options": [
+          "better",
+          "ten",
+          "orchard"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006662",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001309",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَفْضَل",
+        "word": "w-001309",
+        "prompt": "meaning",
+        "extra": [
+          "ع",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006663",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001310",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001310",
+        "options": [
+          "stronger",
+          "second",
+          "Jordan"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006664",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001310",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَقْوَى",
+        "word": "w-001310",
+        "prompt": "meaning",
+        "extra": [
+          "جَّ",
+          "صْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006665",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001311",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001311",
+        "options": [
+          "dearer",
+          "kind",
+          "clinic"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006666",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001311",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَغْلَى",
+        "word": "w-001311",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "دًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006667",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001312",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001312",
+        "options": [
+          "cheaper",
+          "wrapped",
+          "size"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006668",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001312",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَرْخَص",
+        "word": "w-001312",
+        "prompt": "meaning",
+        "extra": [
+          "مً",
+          "دُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006669",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001313",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001313",
+        "options": [
+          "easier",
+          "he drove",
+          "which"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006670",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001313",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَسْهَل",
+        "word": "w-001313",
+        "prompt": "meaning",
+        "extra": [
+          "بْ",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006671",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001314",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001314",
+        "options": [
+          "harder",
+          "goat",
+          "wood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006672",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001314",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَصْعَب",
+        "word": "w-001314",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "بّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006673",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001315",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001315",
+        "options": [
+          "nearer",
+          "table",
+          "to"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006674",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001315",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَقْرَب",
+        "word": "w-001315",
+        "prompt": "meaning",
+        "extra": [
+          "ا",
+          "فّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006675",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001316",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001316",
+        "options": [
+          "farther",
+          "teacher",
+          "whale"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006676",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001316",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَبْعَد",
+        "word": "w-001316",
+        "prompt": "meaning",
+        "extra": [
+          "م",
+          "خِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006677",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001317",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001317",
+        "options": [
+          "heavier",
+          "pencil case",
+          "publisher"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006678",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001317",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَثْقَل",
+        "word": "w-001317",
+        "prompt": "meaning",
+        "extra": [
+          "غَ",
+          "نَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006679",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001318",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001318",
+        "options": [
+          "lighter",
+          "doll",
+          "straight away"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006680",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001318",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَخَفّ",
+        "word": "w-001318",
+        "prompt": "meaning",
+        "extra": [
+          "ضَّ",
+          "ف"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006681",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001319",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001319",
+        "options": [
+          "older (of things)",
+          "season",
+          "desk"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006682",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001319",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَقْدَم",
+        "word": "w-001319",
+        "prompt": "meaning",
+        "extra": [
+          "ي",
+          "يُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006683",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001320",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001320",
+        "options": [
+          "higher",
+          "faster",
+          "tenth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006684",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001320",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَعْلَى",
+        "word": "w-001320",
+        "prompt": "meaning",
+        "extra": [
+          "نَ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006685",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001321",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001321",
+        "options": [
+          "cleverer",
+          "window",
+          "intersection"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006686",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001321",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَذْكَى",
+        "word": "w-001321",
+        "prompt": "meaning",
+        "extra": [
+          "نْ",
+          "طَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006687",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001322",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001322",
+        "options": [
+          "more important",
+          "going",
+          "he drew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006688",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001322",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَهَمّ",
+        "word": "w-001322",
+        "prompt": "meaning",
+        "extra": [
+          "ثْ",
+          "ضً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006689",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001323",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001323",
+        "options": [
+          "cheetah",
+          "puzzle",
+          "eggs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006690",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001323",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَهْد",
+        "word": "w-001323",
+        "prompt": "meaning",
+        "extra": [
+          "صّ",
+          "ضَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006691",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001324",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001324",
+        "options": [
+          "snail",
+          "all through (طُولَ الْيَوْمِ: all day)",
+          "café"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006692",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001324",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَلَزُون",
+        "word": "w-001324",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "ؤْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006693",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001325",
+        "options": [
+          "eagle",
+          "animal",
+          "coat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006694",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَسْر",
+        "word": "w-001325",
+        "prompt": "meaning",
+        "extra": [
+          "يّ",
+          "خَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006695",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001326",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001326",
+        "options": [
+          "whale",
+          "he learned",
+          "sick"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006696",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001326",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حُوت",
+        "word": "w-001326",
+        "prompt": "meaning",
+        "extra": [
+          "قْ",
+          "لً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006697",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001327",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001327",
+        "options": [
+          "he compared",
+          "mushrooms",
+          "wind"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006698",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001327",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَارَنَ",
+        "word": "w-001327",
+        "prompt": "meaning",
+        "extra": [
+          "جَّ",
+          "رُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006699",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001328",
+        "options": [
+          "he beat (in a race)",
+          "player",
+          "holiday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006700",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001328",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَبَقَ",
+        "word": "w-001328",
+        "prompt": "meaning",
+        "extra": [
+          "ثَ",
+          "لً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006701",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001729",
+        "options": [
+          "The elephant is bigger than the lion.",
+          "The school is nearer than the market, and the airport is farther.",
+          "The shoes are dearer than the hat."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006702",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000979",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001730",
+        "options": [
+          "The ant is smaller than the cat.",
+          "The whale is heavier than the elephant.",
+          "Sami compared the bicycle and the car."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006703",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001304",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001731",
+        "options": [
+          "The giraffe is taller than the horse.",
+          "The eagle flies higher than the sparrow.",
+          "I am shorter than my brother."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006704",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001732",
+        "options": [
+          "I am shorter than my brother.",
+          "The lion is stronger than the dog.",
+          "Paper is lighter than wood."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006705",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001323",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001733",
+        "options": [
+          "The cheetah is faster than the gazelle.",
+          "The giraffe is taller than the horse.",
+          "Sami compared the bicycle and the car."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006706",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001324",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001734",
+        "options": [
+          "The snail is slower than the tortoise.",
+          "Study is more important than play today.",
+          "Is the cat cleverer than the dog?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006707",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001308",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001735",
+        "options": [
+          "The sea is more beautiful in the morning.",
+          "This idea is better.",
+          "The lion is stronger than the dog."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006708",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001309",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001736",
+        "options": [
+          "This idea is better.",
+          "Is the cat cleverer than the dog?",
+          "The lion is stronger than the dog."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006709",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001729"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006710",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000979",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001730"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006711",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001304",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001731"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006712",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001732"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006713",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001322",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001748",
+        "gap": 1,
+        "options": [
+          "أَهَمُّ",
+          "أَسْهَلُ",
+          "أَصْعَبُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006714",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001327",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001749",
+        "gap": 0,
+        "options": [
+          "قَارَنَ",
+          "الْبَحْرُ",
+          "أَصْعَبُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006715",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001328",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001750",
+        "gap": 0,
+        "options": [
+          "سَبَقَتِ",
+          "الْمَدْرَسَةِ",
+          "لٰكِنْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006716",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001323",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001751",
+        "gap": 0,
+        "options": [
+          "الْفَهْدُ",
+          "الْقِطُّ",
+          "اللَّحْمِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006717",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001306",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001752",
+        "options": [
+          "Sami asked: Dad, which is the fastest: the horse or the gazelle?",
+          "Sami said: so the eagle is the fastest animal!",
+          "Layla said: and the eagle? The father said: the eagle in the sky is faster than the cheetah on the ground."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006718",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001306",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001753",
+        "options": [
+          "The father said: the gazelle is faster than the horse. But the cheetah is faster than the gazelle.",
+          "Layla said: and what is the slowest? Sami said: the snail! It is slower than the tortoise.",
+          "Everyone asked: what is it?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006719",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001754",
+        "options": [
+          "Layla said: and the eagle? The father said: the eagle in the sky is faster than the cheetah on the ground.",
+          "Sami said: so the eagle is the fastest animal!",
+          "Everyone laughed, and Sami said: but I am faster than the cheetah after school!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006720",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001755",
+        "options": [
+          "Sami said: so the eagle is the fastest animal!",
+          "The grandfather said: Sami in the morning before school!",
+          "Layla said: and the eagle? The father said: the eagle in the sky is faster than the cheetah on the ground."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006721",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001752",
+          "s-001753",
+          "s-001754",
+          "s-001755",
+          "s-001756",
+          "s-001757",
+          "s-001758",
+          "s-001759",
+          "s-001760",
+          "s-001761"
+        ],
+        "question": "Which is faster, the gazelle or the horse?",
+        "options": [
+          "The gazelle",
+          "The horse",
+          "They are the same"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006722",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001752",
+          "s-001753",
+          "s-001754",
+          "s-001755",
+          "s-001756",
+          "s-001757",
+          "s-001758",
+          "s-001759",
+          "s-001760",
+          "s-001761"
+        ],
+        "question": "What is faster than the eagle?",
+        "options": [
+          "The plane",
+          "The cheetah",
+          "The whale"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006723",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001752",
+          "s-001753",
+          "s-001754",
+          "s-001755",
+          "s-001756",
+          "s-001757",
+          "s-001758",
+          "s-001759",
+          "s-001760",
+          "s-001761"
+        ],
+        "question": "What does Sami say is the slowest?",
+        "options": [
+          "The snail",
+          "The tortoise",
+          "The elephant"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006724",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001752",
+          "s-001753",
+          "s-001754",
+          "s-001755",
+          "s-001756",
+          "s-001757",
+          "s-001758",
+          "s-001759",
+          "s-001760",
+          "s-001761"
+        ],
+        "question": "What does the grandfather say is slower than a snail?",
+        "options": [
+          "Sami before school",
+          "The old car",
+          "The bus"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006725",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000109",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001752",
+          "s-001753",
+          "s-001754",
+          "s-001755",
+          "s-001756",
+          "s-001757",
+          "s-001758",
+          "s-001759",
+          "s-001760",
+          "s-001761"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006726",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001257",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001257",
+        "options": [
+          "wanted",
+          "sixty",
+          "minaret"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006727",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001121",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001121",
+        "options": [
+          "promise",
+          "time",
+          "beautiful"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006728",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001158",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001158",
+        "options": [
+          "field",
+          "apples",
+          "party"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006729",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001137",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001137",
+        "options": [
+          "check",
+          "he searched (with عَنْ: he looked for)",
+          "spacious"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006730",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001494",
+        "options": [
+          "At the airport the clerk weighed the luggage and looked at the passport.",
+          "The pilot said: we will land in an hour.",
+          "In the evening everyone sat in front of the fireplace, and the grandfather told old stories."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006731",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001222",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001619",
+        "options": [
+          "The painter paints in the studio.",
+          "The plan has changed: we will stay at home.",
+          "The researcher searches for new information."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006732",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001512",
+        "options": [
+          "In the orchard are apple and orange trees.",
+          "The uncle replies to the invitation quickly.",
+          "The cow and the goat are in the pasture."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006733",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001225",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَرَسَ",
+        "word": "w-001225",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "بً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006734",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001249",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَزَنَ",
+        "word": "w-001249",
+        "prompt": "meaning",
+        "extra": [
+          "فِ",
+          "قَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0006735",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001090",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَسْرَحِيَّة",
+        "word": "w-001090",
+        "prompt": "meaning",
+        "extra": [
+          "ظَّ",
+          "ن"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

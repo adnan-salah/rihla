@@ -1,0 +1,1754 @@
+{
+  "id": "u185",
+  "section": 6,
+  "title": "Review: reading about the world today",
+  "goal": "Read a short made-up school article and use the words from Units 181 to 184.",
+  "guide": "This unit goes back over Units 181 to 184.\n\nYou have read four shapes of writing about the world today: good points against bad points (the phone), problem and solution (the street), a tour of a region (the Arab world), and advice with reasons (food).\n\nThe signal words were: ميزات and عيوب; من جهة and من جهة أخرى; المشكلة, الأسباب, الحل, النتيجة; لأن after a piece of advice.\n\nThe passage here is a short article of the kind a student writes for a school magazine. It uses all four shapes in a small way. See if you can find each one.\n\nThe school, the student and the week are made up. The first line says so.",
+  "lamp": "مجلة",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002433",
+      "w-002434"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003651",
+      "ar": "قَرَأْتُ مَقَالًا عَنِ الْبَحْرِ.",
+      "plain": "قرأت مقالا عن البحر.",
+      "en": [
+        "I read an article about the sea."
+      ],
+      "words": [
+        "w-000172",
+        "w-002433",
+        "w-000219",
+        "w-000048"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003652",
+      "ar": "فِي الْمَجَلَّةِ صُوَرٌ جَمِيلَةٌ.",
+      "plain": "في المجلة صور جميلة.",
+      "en": [
+        "There are beautiful pictures in the magazine."
+      ],
+      "words": [
+        "w-000110",
+        "w-002434",
+        "w-000227",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003653",
+      "ar": "كَتَبَتْ أُخْتِي مَقَالًا لِمَجَلَّةِ الْمَدْرَسَةِ.",
+      "plain": "كتبت أختي مقالا لمجلة المدرسة.",
+      "en": [
+        "My sister wrote an article for the school magazine."
+      ],
+      "words": [
+        "w-000005",
+        "w-000228",
+        "w-002433",
+        "w-002434",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003654",
+      "ar": "هٰذَا مَقَالٌ مِنَ الْخَيَالِ، كَتَبَتْهُ طَالِبَةٌ لِمَجَلَّةِ مَدْرَسَتِهَا.",
+      "plain": "هذا مقال من الخيال، كتبته طالبة لمجلة مدرستها.",
+      "en": [
+        "This is an article from the imagination, written by a student for her school magazine."
+      ],
+      "words": [
+        "w-000197",
+        "w-002433",
+        "w-000018",
+        "w-001186",
+        "w-000005",
+        "w-000207",
+        "w-002434",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003655",
+      "ar": "فِي الْأُسْبُوعِ الْمَاضِي كَانَ فِي مَدْرَسَتِنَا «أُسْبُوعُ الْعَالَمِ الْعَرَبِيِّ». اخْتَارَ كُلُّ صَفٍّ دَوْلَةً.",
+      "plain": "في الأسبوع الماضي كان في مدرستنا «أسبوع العالم العربي». اختار كل صف دولة.",
+      "en": [
+        "Last week our school had \"Arab World Week\". Each class chose a state."
+      ],
+      "words": [
+        "w-000110",
+        "w-000634",
+        "w-001008",
+        "w-001329",
+        "w-000148",
+        "w-000401",
+        "w-000396",
+        "w-000824",
+        "w-000358",
+        "w-000402",
+        "w-002406"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003656",
+      "ar": "اخْتَارَ صَفُّنَا عُمَانَ. بَحَثْنَا فِي الْإِنْتَرْنِتِ عَنْ مَعْلُومَاتٍ، لٰكِنَّ الْمُعَلِّمَ قَالَ: لَا تُصَدِّقُوا كُلَّ مَا تَقْرَؤُونَ. ابْحَثُوا فِي مَكَانَيْنِ عَلَى الْأَقَلِّ.",
+      "plain": "اختار صفنا عمان. بحثنا في الإنترنت عن معلومات، لكن المعلم قال: لا تصدقوا كل ما تقرؤون. ابحثوا في مكانين على الأقل.",
+      "en": [
+        "Our class chose Oman. We looked on the internet for information, but the teacher said: do not believe everything you read. Look in two places at least."
+      ],
+      "words": [
+        "w-000824",
+        "w-000402",
+        "w-002418",
+        "w-000384",
+        "w-000110",
+        "w-002386",
+        "w-000219",
+        "w-001194",
+        "w-000200",
+        "w-000134",
+        "w-000104",
+        "w-000175",
+        "w-001573",
+        "w-000358",
+        "w-000221",
+        "w-000172",
+        "w-000184",
+        "w-000155",
+        "w-000688"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003657",
+      "ar": "رَسَمْنَا خَرِيطَةً كَبِيرَةً مِنَ الْمُحِيطِ إِلَى الْخَلِيجِ، وَكَتَبَ كُلُّ صَفٍّ اسْمَ دَوْلَتِهِ عَلَيْهَا.",
+      "plain": "رسمنا خريطة كبيرة من المحيط إلى الخليج، وكتب كل صف اسم دولته عليها.",
+      "en": [
+        "We drew a big map from the ocean to the gulf, and each class wrote the name of its state on it."
+      ],
+      "words": [
+        "w-000364",
+        "w-000400",
+        "w-000107",
+        "w-000018",
+        "w-002303",
+        "w-000161",
+        "w-002407",
+        "w-000005",
+        "w-000358",
+        "w-000402",
+        "w-000193",
+        "w-002406",
+        "w-000155"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003658",
+      "ar": "فِي يَوْمِ الْخَمِيسِ جَاءَ كُلُّ صَفٍّ بِطَبَقٍ مِنْ دَوْلَتِهِ. كَانَ الطَّعَامُ مُتَنَوِّعًا: عَدَسٌ وَأَرُزٌّ وَخُضَارٌ وَفَوَاكِهُ، وَقَلِيلٌ مِنَ الْحَلْوَى.",
+      "plain": "في يوم الخميس جاء كل صف بطبق من دولته. كان الطعام متنوعا: عدس وأرز وخضار وفواكه، وقليل من الحلوى.",
+      "en": [
+        "On Thursday each class came with a dish from its state. The food was varied: lentils, rice, vegetables and fruit, and a little of something sweet."
+      ],
+      "words": [
+        "w-000110",
+        "w-000040",
+        "w-000632",
+        "w-000404",
+        "w-000358",
+        "w-000402",
+        "w-000557",
+        "w-000018",
+        "w-002406",
+        "w-001329",
+        "w-000143",
+        "w-002430",
+        "w-001396",
+        "w-000307",
+        "w-000310",
+        "w-000515",
+        "w-000474",
+        "w-000553"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003659",
+      "ar": "الْمُشْكِلَةُ: بَعْدَ الْأَكْلِ كَانَتِ السَّاحَةُ وَسِخَةً. الْحَلُّ: فَرَزْنَا النُّفَايَاتِ، الْوَرَقَ هُنَا وَالْبِلَاسْتِيكَ هُنَاكَ. بَعْدَ نِصْفِ سَاعَةٍ صَارَتِ السَّاحَةُ نَظِيفَةً.",
+      "plain": "المشكلة: بعد الأكل كانت الساحة وسخة. الحل: فرزنا النفايات، الورق هنا والبلاستيك هناك. بعد نصف ساعة صارت الساحة نظيفة.",
+      "en": [
+        "The problem: after the meal the yard was dirty. The solution: we sorted the rubbish, paper here and plastic there. After half an hour the yard was clean."
+      ],
+      "words": [
+        "w-000923",
+        "w-000216",
+        "w-001642",
+        "w-001329",
+        "w-000595",
+        "w-002404",
+        "w-002405",
+        "w-002401",
+        "w-002396",
+        "w-000099",
+        "w-000259",
+        "w-002398",
+        "w-000260",
+        "w-000570",
+        "w-000225",
+        "w-001713",
+        "w-000188"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003660",
+      "ar": "مَا مِيزَاتُ هٰذَا الْأُسْبُوعِ؟ تَعَلَّمْنَا كَثِيرًا وَعَمِلْنَا مَعًا. وَمَا عُيُوبُهُ؟ أُسْبُوعٌ وَاحِدٌ لَا يَكْفِي 22 دَوْلَةً!",
+      "plain": "ما ميزات هذا الأسبوع؟ تعلمنا كثيرا وعملنا معا. وما عيوبه؟ أسبوع واحد لا يكفي 22 دولة!",
+      "en": [
+        "What are the advantages of this week? We learnt a lot and worked together. And what are its drawbacks? One week is not enough for 22 states!"
+      ],
+      "words": [
+        "w-000221",
+        "w-002388",
+        "w-000197",
+        "w-000634",
+        "w-001016",
+        "w-000473",
+        "w-000341",
+        "w-000357",
+        "w-002389",
+        "w-000288",
+        "w-000175",
+        "w-001509",
+        "w-002406"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003661",
+      "ar": "نَصِيحَتِي لِلْمَدْرَسَةِ: فِي السَّنَةِ الْقَادِمَةِ نُرِيدُ شَهْرًا كَامِلًا، لِأَنَّ الْعَالَمَ الْعَرَبِيَّ كَبِيرٌ، مِنَ الْمُحِيطِ إِلَى الْخَلِيجِ.",
+      "plain": "نصيحتي للمدرسة: في السنة القادمة نريد شهرا كاملا، لأن العالم العربي كبير، من المحيط إلى الخليج.",
+      "en": [
+        "My advice to the school: next year we want a whole month, because the Arab world is big, from the ocean to the gulf."
+      ],
+      "words": [
+        "w-001299",
+        "w-000148",
+        "w-000110",
+        "w-000683",
+        "w-000729",
+        "w-000544",
+        "w-000684",
+        "w-000690",
+        "w-000270",
+        "w-000401",
+        "w-000396",
+        "w-000107",
+        "w-000018",
+        "w-002303",
+        "w-000161",
+        "w-002407"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u185.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011370",
+        "x-0011371",
+        "x-0011372",
+        "x-0011373"
+      ]
+    },
+    {
+      "id": "u185.2",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011374",
+        "x-0011375",
+        "x-0011376",
+        "x-0011377",
+        "x-0011378",
+        "x-0011379",
+        "x-0011380",
+        "x-0011381",
+        "x-0011382",
+        "x-0011383"
+      ]
+    },
+    {
+      "id": "u185.3",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011384",
+        "x-0011385",
+        "x-0011386",
+        "x-0011387",
+        "x-0011388",
+        "x-0011389",
+        "x-0011390",
+        "x-0011391",
+        "x-0011392",
+        "x-0011393"
+      ]
+    },
+    {
+      "id": "u185.4",
+      "title": "Sentences",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011394",
+        "x-0011395",
+        "x-0011396",
+        "x-0011397",
+        "x-0011398",
+        "x-0011399",
+        "x-0011400",
+        "x-0011401",
+        "x-0011402"
+      ]
+    },
+    {
+      "id": "u185.5",
+      "title": "Story: Arab World Week",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011403",
+        "x-0011404",
+        "x-0011405",
+        "x-0011406",
+        "x-0011407",
+        "x-0011408",
+        "x-0011409",
+        "x-0011410",
+        "x-0011411"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011370",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002433",
+        "options": [
+          "article",
+          "other",
+          "storm"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011371",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَقَال",
+        "word": "w-002433",
+        "prompt": "meaning",
+        "extra": [
+          "فْ",
+          "ثُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011372",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002434",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002434",
+        "options": [
+          "magazine",
+          "gram",
+          "lung"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011373",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002434",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَجَلَّة",
+        "word": "w-002434",
+        "prompt": "meaning",
+        "extra": [
+          "سُ",
+          "وُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011374",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002430",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002430",
+        "options": [
+          "varied",
+          "November",
+          "only"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011375",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002427",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002427",
+        "options": [
+          "drink",
+          "he tried",
+          "he took"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011376",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002405",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002405",
+        "options": [
+          "solution",
+          "optics (the science of light and sight)",
+          "fluency (بِطَلَاقَةٍ: fluently)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011377",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002416",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002416",
+        "options": [
+          "Sudan",
+          "cement",
+          "body"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011378",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002401",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003589",
+        "options": [
+          "The boy sorted the pens.",
+          "The teacher asked for the lesson to be done again.",
+          "The road stretches from the city to the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011379",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002414",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003612",
+        "options": [
+          "Algeria is a big country.",
+          "Second: it breaks concentration. Every new message takes you away from the lesson or the book.",
+          "Libya is between Tunisia and Egypt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011380",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003628",
+        "options": [
+          "And in the north is the Levant: Syria, Lebanon, Jordan and Palestine. And to the east of it is Iraq.",
+          "The Atlantic Ocean is very big.",
+          "Mauritania is on the ocean."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011381",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002390",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطَّارِيَّة",
+        "word": "w-002390",
+        "prompt": "meaning",
+        "extra": [
+          "بّ",
+          "خ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011382",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002420",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الشَّام",
+        "word": "w-002420",
+        "prompt": "meaning",
+        "extra": [
+          "ثُّ",
+          "بً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011383",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002387",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَطْبِيق",
+        "word": "w-002387",
+        "prompt": "meaning",
+        "extra": [
+          "خِّ",
+          "خَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011384",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002405",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002405",
+        "options": [
+          "solution",
+          "he put on",
+          "competition"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011385",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002396",
+        "options": [
+          "piece of rubbish (نُفَايَات: rubbish)",
+          "not allowed",
+          "pulses (beans, lentils and the like)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011386",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002421",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002421",
+        "options": [
+          "the Euphrates",
+          "it happened",
+          "example"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011387",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002411",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002411",
+        "options": [
+          "formal Arabic (the Arabic of books)",
+          "clay oven",
+          "Algeria"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011388",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003636",
+        "options": [
+          "I do not like the fizzy drink.",
+          "The Arab world stretches from the Atlantic Ocean in the west to the Arabian Sea in the east, and from the Mediterranean Sea in the north to the Indian Ocean in the south.",
+          "I ate breakfast with my family."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011389",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000645",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003570",
+        "options": [
+          "Reading needs concentration.",
+          "The phone's battery is empty.",
+          "The computer is a useful device."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011390",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002204",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003615",
+        "options": [
+          "Mecca is in Saudi Arabia.",
+          "This house has an advantage: it is near the school.",
+          "Third: privacy. What you write and post may be seen by people you do not know."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011391",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002395",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَدْ",
+        "word": "w-002395",
+        "prompt": "meaning",
+        "extra": [
+          "نِّ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011392",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002406",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَوْلَة",
+        "word": "w-002406",
+        "prompt": "meaning",
+        "extra": [
+          "رّ",
+          "فَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011393",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002393",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَدَاة",
+        "word": "w-002393",
+        "prompt": "meaning",
+        "extra": [
+          "نِّ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011394",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003651",
+        "options": [
+          "I read an article about the sea.",
+          "My sister wrote an article for the school magazine.",
+          "There are beautiful pictures in the magazine."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011395",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002434",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003652",
+        "options": [
+          "There are beautiful pictures in the magazine.",
+          "My sister wrote an article for the school magazine.",
+          "I read an article about the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011396",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003653",
+        "options": [
+          "My sister wrote an article for the school magazine.",
+          "There are beautiful pictures in the magazine.",
+          "I read an article about the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011397",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003651"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011398",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002434",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003652"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011399",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003653"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011400",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003651",
+        "gap": 1,
+        "options": [
+          "مَقَالًا",
+          "تَعَلَّمْنَا",
+          "وَعَمِلْنَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011401",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002434",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003652",
+        "gap": 1,
+        "options": [
+          "الْمَجَلَّةِ",
+          "وَمَا",
+          "كُلُّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011402",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003653",
+        "gap": 2,
+        "options": [
+          "مَقَالًا",
+          "كَثِيرًا",
+          "كَانَتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011403",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003654",
+        "options": [
+          "This is an article from the imagination, written by a student for her school magazine.",
+          "What are the advantages of this week? We learnt a lot and worked together. And what are its drawbacks? One week is not enough for 22 states!",
+          "Our class chose Oman. We looked on the internet for information, but the teacher said: do not believe everything you read. Look in two places at least."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011404",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003655",
+        "options": [
+          "Last week our school had \"Arab World Week\". Each class chose a state.",
+          "The problem: after the meal the yard was dirty. The solution: we sorted the rubbish, paper here and plastic there. After half an hour the yard was clean.",
+          "What are the advantages of this week? We learnt a lot and worked together. And what are its drawbacks? One week is not enough for 22 states!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011405",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000824",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003656",
+        "options": [
+          "Our class chose Oman. We looked on the internet for information, but the teacher said: do not believe everything you read. Look in two places at least.",
+          "The problem: after the meal the yard was dirty. The solution: we sorted the rubbish, paper here and plastic there. After half an hour the yard was clean.",
+          "What are the advantages of this week? We learnt a lot and worked together. And what are its drawbacks? One week is not enough for 22 states!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011406",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000364",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003657",
+        "options": [
+          "We drew a big map from the ocean to the gulf, and each class wrote the name of its state on it.",
+          "What are the advantages of this week? We learnt a lot and worked together. And what are its drawbacks? One week is not enough for 22 states!",
+          "This is an article from the imagination, written by a student for her school magazine."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011407",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003654",
+          "s-003655",
+          "s-003656",
+          "s-003657",
+          "s-003658",
+          "s-003659",
+          "s-003660",
+          "s-003661"
+        ],
+        "question": "Is this article real?",
+        "options": [
+          "No, its first line says it is imagined",
+          "Yes, it is from a real school magazine",
+          "Yes, it is from a newspaper"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011408",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003654",
+          "s-003655",
+          "s-003656",
+          "s-003657",
+          "s-003658",
+          "s-003659",
+          "s-003660",
+          "s-003661"
+        ],
+        "question": "What did the teacher say about the internet?",
+        "options": [
+          "Do not believe everything you read; look in at least two places",
+          "Never use the internet",
+          "Everything on the internet is true"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011409",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003654",
+          "s-003655",
+          "s-003656",
+          "s-003657",
+          "s-003658",
+          "s-003659",
+          "s-003660",
+          "s-003661"
+        ],
+        "question": "How did they solve the problem of the dirty yard?",
+        "options": [
+          "They sorted the rubbish",
+          "They wrote to the council",
+          "They went home"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011410",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003654",
+          "s-003655",
+          "s-003656",
+          "s-003657",
+          "s-003658",
+          "s-003659",
+          "s-003660",
+          "s-003661"
+        ],
+        "question": "What drawback does the writer find?",
+        "options": [
+          "One week is not enough for 22 states",
+          "The food was not varied",
+          "The map was too small"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011411",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003654",
+          "s-003655",
+          "s-003656",
+          "s-003657",
+          "s-003658",
+          "s-003659",
+          "s-003660",
+          "s-003661"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

@@ -1,0 +1,2117 @@
+{
+  "id": "u194",
+  "section": 6,
+  "title": "Looking a word up",
+  "goal": "Understand how an Arabic dictionary is ordered, and the steps for finding a word in it.",
+  "guide": "An Arabic dictionary can surprise a new reader. In many of them you cannot find a word under its first letter.\n\nMany Arabic dictionaries are ordered by root. Every word made from ك ت ب sits together under that root: كتب, كتاب, كاتب, مكتب, مكتبة. To find مكتبة you do not look under م. You look under ك.\n\nThis is why Units 191 and 192 come first. To use such a dictionary, you must be able to find the root.\n\nSome dictionaries, often newer ones made for learners, are ordered by the first letter of the word as it is written. The first pages of a dictionary tell you which kind it is.\n\nYou know الترتيب as \"tidying\". It also means \"order\": putting things one after another. الترتيب الهجائي is alphabetical order.\n\nEither way, you need the order of the alphabet: أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي.\n\nTwo more habits. Look up the singular, not the plural. And read every meaning listed, then go back to your sentence to choose.\n\nThis passage is a set of instructions. It talks to you directly. It is general guidance in my own words, not a description of any one dictionary.",
+  "lamp": "معجم",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002499",
+      "w-002500",
+      "w-002501",
+      "w-002502",
+      "w-002503",
+      "w-002504",
+      "w-002505"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003807",
+      "ar": "الْمُعْجَمُ كِتَابٌ فِيهِ مَعَانِي الْكَلِمَاتِ.",
+      "plain": "المعجم كتاب فيه معاني الكلمات.",
+      "en": [
+        "A dictionary is a book with the meanings of words in it."
+      ],
+      "words": [
+        "w-002499",
+        "w-000101",
+        "w-000110",
+        "w-001189",
+        "w-000600"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003808",
+      "ar": "الْكُتُبُ مُرَتَّبَةٌ عَلَى الرَّفِّ.",
+      "plain": "الكتب مرتبة على الرف.",
+      "en": [
+        "The books are arranged on the shelf."
+      ],
+      "words": [
+        "w-000011",
+        "w-002500",
+        "w-000155",
+        "w-000284"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003809",
+      "ar": "الْأَسْمَاءُ مَكْتُوبَةٌ بِالتَّرْتِيبِ الْهِجَائِيِّ.",
+      "plain": "الأسماء مكتوبة بالترتيب الهجائي.",
+      "en": [
+        "The names are written in alphabetical order."
+      ],
+      "words": [
+        "w-000193",
+        "w-001179",
+        "w-001648",
+        "w-002501"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003810",
+      "ar": "«كِتَابٌ» مُفْرَدٌ.",
+      "plain": "«كتاب» مفرد.",
+      "en": [
+        "\"Book\" is singular."
+      ],
+      "words": [
+        "w-000101",
+        "w-002502"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003811",
+      "ar": "«كُتُبٌ» جَمْعٌ.",
+      "plain": "«كتب» جمع.",
+      "en": [
+        "\"Books\" is plural."
+      ],
+      "words": [
+        "w-000011",
+        "w-002503"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003812",
+      "ar": "هٰذَا بِنَاءٌ حَدِيثٌ.",
+      "plain": "هذا بناء حديث.",
+      "en": [
+        "This is a modern building."
+      ],
+      "words": [
+        "w-000197",
+        "w-002251",
+        "w-002504"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003813",
+      "ar": "أَخِي مُبْتَدِئٌ فِي السِّبَاحَةِ.",
+      "plain": "أخي مبتدئ في السباحة.",
+      "en": [
+        "My brother is a beginner at swimming."
+      ],
+      "words": [
+        "w-000062",
+        "w-002505",
+        "w-000110",
+        "w-001023"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003814",
+      "ar": "وَجَدْتَ كَلِمَةً غَيْرَ مَعْرُوفَةٍ، وَلَمْ يُسَاعِدْكَ الْجَذْرُ وَلَا الْوَزْنُ وَلَا السِّيَاقُ. الْآنَ وَقْتُ الْقَامُوسِ. وَلَهُ اسْمٌ آخَرُ: الْمُعْجَمُ.",
+      "plain": "وجدت كلمة غير معروفة، ولم يساعدك الجذر ولا الوزن ولا السياق. الآن وقت القاموس. وله اسم آخر: المعجم.",
+      "en": [
+        "You have found a word that is not known, and the root did not help you, nor the pattern, nor the context. Now is the time for the dictionary. And it has another name: the مُعْجَم."
+      ],
+      "words": [
+        "w-000025",
+        "w-000600",
+        "w-002470",
+        "w-001251",
+        "w-001056",
+        "w-000304",
+        "w-001178",
+        "w-000175",
+        "w-002478",
+        "w-001891",
+        "w-000183",
+        "w-000660",
+        "w-001184",
+        "w-000381",
+        "w-000193",
+        "w-000167",
+        "w-002499"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003815",
+      "ar": "لٰكِنِ انْتَبِهْ: فِي كَثِيرٍ مِنَ الْمَعَاجِمِ الْعَرَبِيَّةِ، الْكَلِمَاتُ مُرَتَّبَةٌ حَسَبَ الْجَذْرِ، لَا حَسَبَ الْحَرْفِ الْأَوَّلِ.",
+      "plain": "لكن انتبه: في كثير من المعاجم العربية، الكلمات مرتبة حسب الجذر، لا حسب الحرف الأول.",
+      "en": [
+        "But take care: in many Arabic dictionaries, the words are ordered according to the root, not according to the first letter."
+      ],
+      "words": [
+        "w-000200",
+        "w-000994",
+        "w-000110",
+        "w-000473",
+        "w-000018",
+        "w-002499",
+        "w-000396",
+        "w-000600",
+        "w-002500",
+        "w-002444",
+        "w-001178",
+        "w-000175",
+        "w-000602",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003816",
+      "ar": "مِثَالٌ: تَبْحَثُ عَنْ «مَكْتَبَةٍ». لَا تَبْحَثْ عَنْ حَرْفِهَا الْأَوَّلِ. ابْحَثْ عَنْ جَذْرِهَا، وَهُوَ جَذْرُ «كَتَبَ». هُنَاكَ تَجِدُ كِتَابًا وَكَاتِبًا وَمَكْتَبًا وَمَكْتَبَةً، كُلَّهَا مَعًا.",
+      "plain": "مثال: تبحث عن «مكتبة». لا تبحث عن حرفها الأول. ابحث عن جذرها، وهو جذر «كتب». هناك تجد كتابا وكاتبا ومكتبا ومكتبة، كلها معا.",
+      "en": [
+        "An example: you are looking for \"library\". Do not look for its first letter. Look for its root, and it is the root of \"he wrote\". There you find \"book\", \"writer\", \"desk\" and \"library\", all together."
+      ],
+      "words": [
+        "w-001580",
+        "w-000384",
+        "w-000219",
+        "w-000437",
+        "w-000175",
+        "w-000602",
+        "w-000604",
+        "w-001178",
+        "w-000032",
+        "w-000005",
+        "w-000260",
+        "w-000025",
+        "w-000101",
+        "w-000122",
+        "w-000090",
+        "w-000358",
+        "w-000357"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003817",
+      "ar": "الْخُطْوَةُ الْأُولَى إِذًا: اتْرُكِ الْحُرُوفَ الزَّائِدَةَ وَابْحَثْ عَنِ الْحُرُوفِ الْأَصْلِيَّةِ.",
+      "plain": "الخطوة الأولى إذا: اترك الحروف الزائدة وابحث عن الحروف الأصلية.",
+      "en": [
+        "The first step, then: leave the added letters and look for the original letters."
+      ],
+      "words": [
+        "w-001384",
+        "w-000604",
+        "w-002471",
+        "w-000006",
+        "w-000602",
+        "w-002469",
+        "w-000384",
+        "w-000219",
+        "w-002468"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003818",
+      "ar": "الْخُطْوَةُ الثَّانِيَةُ: ابْحَثْ عَنِ الْجَذْرِ بِالتَّرْتِيبِ الْهِجَائِيِّ: الْحَرْفُ الْأَوَّلُ، ثُمَّ الثَّانِي، ثُمَّ الثَّالِثُ.",
+      "plain": "الخطوة الثانية: ابحث عن الجذر بالترتيب الهجائي: الحرف الأول، ثم الثاني، ثم الثالث.",
+      "en": [
+        "The second step: look for the root in alphabetical order: the first letter, then the second, then the third."
+      ],
+      "words": [
+        "w-001384",
+        "w-000686",
+        "w-000384",
+        "w-000219",
+        "w-001178",
+        "w-001648",
+        "w-002501",
+        "w-000602",
+        "w-000604",
+        "w-000189",
+        "w-000692"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003819",
+      "ar": "الْخُطْوَةُ الثَّالِثَةُ: تَحْتَ الْجَذْرِ كَلِمَاتٌ كَثِيرَةٌ. ابْحَثْ عَنْ كَلِمَتِكَ بَيْنَهَا، وَاقْرَأْ كُلَّ الْمَعَانِي.",
+      "plain": "الخطوة الثالثة: تحت الجذر كلمات كثيرة. ابحث عن كلمتك بينها، واقرأ كل المعاني.",
+      "en": [
+        "The third step: under the root there are many words. Look for your word among them, and read all the meanings."
+      ],
+      "words": [
+        "w-001384",
+        "w-000692",
+        "w-000262",
+        "w-001178",
+        "w-000600",
+        "w-000473",
+        "w-000384",
+        "w-000219",
+        "w-000218",
+        "w-000172",
+        "w-000358",
+        "w-001189"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003820",
+      "ar": "الْخُطْوَةُ الرَّابِعَةُ: عُدْ إِلَى الْجُمْلَةِ. أَيُّ مَعْنًى صَحِيحٌ هُنَا؟ فِي كَثِيرٍ مِنَ الْكَلِمَاتِ أَكْثَرُ مِنْ مَعْنًى وَاحِدٍ.",
+      "plain": "الخطوة الرابعة: عد إلى الجملة. أي معنى صحيح هنا؟ في كثير من الكلمات أكثر من معنى واحد.",
+      "en": [
+        "The fourth step: go back to the sentence. Which meaning is right here? Many words have more than one meaning."
+      ],
+      "words": [
+        "w-001384",
+        "w-000693",
+        "w-000581",
+        "w-000161",
+        "w-000601",
+        "w-000408",
+        "w-001189",
+        "w-000614",
+        "w-000259",
+        "w-000110",
+        "w-000473",
+        "w-000018",
+        "w-000600",
+        "w-000687",
+        "w-000288"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003821",
+      "ar": "وَإِذَا كَانَتِ الْكَلِمَةُ جَمْعًا فَابْحَثْ عَنِ الْمُفْرَدِ. لَا تَجِدُ «كُتُبًا»، لٰكِنْ تَجِدُ «كِتَابًا».",
+      "plain": "وإذا كانت الكلمة جمعا فابحث عن المفرد. لا تجد «كتبا»، لكن تجد «كتابا».",
+      "en": [
+        "And if the word is a plural, look for the singular. You do not find \"books\", but you find \"book\"."
+      ],
+      "words": [
+        "w-002037",
+        "w-001329",
+        "w-000600",
+        "w-002503",
+        "w-000384",
+        "w-000219",
+        "w-002502",
+        "w-000175",
+        "w-000025",
+        "w-000011",
+        "w-000200",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003822",
+      "ar": "بَعْضُ الْمَعَاجِمِ الْحَدِيثَةِ مُرَتَّبَةٌ حَسَبَ الْحَرْفِ الْأَوَّلِ مِنَ الْكَلِمَةِ، وَهِيَ أَسْهَلُ عَلَى الْمُبْتَدِئِ. اُنْظُرْ فِي أَوَّلِ قَامُوسِكَ: كَيْفَ هُوَ مُرَتَّبٌ؟",
+      "plain": "بعض المعاجم الحديثة مرتبة حسب الحرف الأول من الكلمة، وهي أسهل على المبتدئ. انظر في أول قاموسك: كيف هو مرتب؟",
+      "en": [
+        "Some modern dictionaries are ordered according to the first letter of the word, and they are easier for the beginner. Look at the start of your dictionary: how is it ordered?"
+      ],
+      "words": [
+        "w-001724",
+        "w-002499",
+        "w-002504",
+        "w-002500",
+        "w-002444",
+        "w-000602",
+        "w-000604",
+        "w-000018",
+        "w-000600",
+        "w-000202",
+        "w-001313",
+        "w-000155",
+        "w-002505",
+        "w-000088",
+        "w-000110",
+        "w-001184",
+        "w-000211",
+        "w-000032"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003823",
+      "ar": "وَفِي هٰذَا التَّطْبِيقِ؟ الْكَلِمَةُ الْجَدِيدَةُ تَفْتَحُ مَعْنَاهَا إِذَا لَمَسْتَهَا. لٰكِنَّ الْكُتُبَ لَيْسَتْ هٰكَذَا!",
+      "plain": "وفي هذا التطبيق؟ الكلمة الجديدة تفتح معناها إذا لمستها. لكن الكتب ليست هكذا!",
+      "en": [
+        "And in this app? A new word opens its meaning if you touch it. But books are not like this!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000197",
+        "w-002387",
+        "w-000600",
+        "w-000141",
+        "w-000056",
+        "w-001189",
+        "w-002037",
+        "w-001433",
+        "w-000200",
+        "w-000011",
+        "w-000382",
+        "w-001804"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u194.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011818",
+        "x-0011819",
+        "x-0011820",
+        "x-0011821",
+        "x-0011822",
+        "x-0011823",
+        "x-0011824"
+      ]
+    },
+    {
+      "id": "u194.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011825",
+        "x-0011826",
+        "x-0011827",
+        "x-0011828",
+        "x-0011829",
+        "x-0011830",
+        "x-0011831"
+      ]
+    },
+    {
+      "id": "u194.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011832",
+        "x-0011833",
+        "x-0011834",
+        "x-0011835",
+        "x-0011836",
+        "x-0011837",
+        "x-0011838",
+        "x-0011839"
+      ]
+    },
+    {
+      "id": "u194.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011840",
+        "x-0011841",
+        "x-0011842",
+        "x-0011843",
+        "x-0011844",
+        "x-0011845",
+        "x-0011846"
+      ]
+    },
+    {
+      "id": "u194.5",
+      "title": "Story: How do you look in the dictionary?",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011847",
+        "x-0011848",
+        "x-0011849",
+        "x-0011850",
+        "x-0011851",
+        "x-0011852",
+        "x-0011853",
+        "x-0011854",
+        "x-0011855"
+      ]
+    },
+    {
+      "id": "u194.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011856",
+        "x-0011857",
+        "x-0011858",
+        "x-0011859",
+        "x-0011860",
+        "x-0011861",
+        "x-0011862",
+        "x-0011863",
+        "x-0011864",
+        "x-0011865"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011818",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002499",
+        "options": [
+          "dictionary",
+          "wave",
+          "more important"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011819",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُعْجَم",
+        "word": "w-002499",
+        "prompt": "meaning",
+        "extra": [
+          "س",
+          "طَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011820",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002500",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002500",
+        "options": [
+          "ordered",
+          "height",
+          "Bedouin"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011821",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002500",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُرَتَّب",
+        "word": "w-002500",
+        "prompt": "meaning",
+        "extra": [
+          "نَ",
+          "رً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011822",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002501",
+        "options": [
+          "alphabetical",
+          "he searched",
+          "candle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011823",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002501",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هِجَائِيّ",
+        "word": "w-002501",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011824",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002502",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002502",
+        "options": [
+          "singular",
+          "he kept on",
+          "tenth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011825",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002502",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُفْرَد",
+        "word": "w-002502",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "كَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011826",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002503",
+        "options": [
+          "plural",
+          "olives",
+          "filling"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011827",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002503",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَمْع",
+        "word": "w-002503",
+        "prompt": "meaning",
+        "extra": [
+          "كْ",
+          "بً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011828",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002504",
+        "options": [
+          "modern",
+          "it got away from (فَاتَتْهُ الْحَافِلَةُ: he missed the bus)",
+          "head"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011829",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002504",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَدِيث",
+        "word": "w-002504",
+        "prompt": "meaning",
+        "extra": [
+          "بُّ",
+          "كُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011830",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002505",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002505",
+        "options": [
+          "beginner",
+          "Jupiter",
+          "books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011831",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002505",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُبْتَدِئ",
+        "word": "w-002505",
+        "prompt": "meaning",
+        "extra": [
+          "تِّ",
+          "تُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011832",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003807",
+        "options": [
+          "A dictionary is a book with the meanings of words in it.",
+          "\"Books\" is plural.",
+          "This is a modern building."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011833",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002500",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003808",
+        "options": [
+          "The books are arranged on the shelf.",
+          "\"Books\" is plural.",
+          "A dictionary is a book with the meanings of words in it."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011834",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003809",
+        "options": [
+          "The names are written in alphabetical order.",
+          "\"Books\" is plural.",
+          "This is a modern building."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011835",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002502",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003810",
+        "options": [
+          "\"Book\" is singular.",
+          "The names are written in alphabetical order.",
+          "A dictionary is a book with the meanings of words in it."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011836",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003811",
+        "options": [
+          "\"Books\" is plural.",
+          "The names are written in alphabetical order.",
+          "\"Book\" is singular."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011837",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003812",
+        "options": [
+          "This is a modern building.",
+          "The books are arranged on the shelf.",
+          "\"Book\" is singular."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011838",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002505",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003813",
+        "options": [
+          "My brother is a beginner at swimming.",
+          "The books are arranged on the shelf.",
+          "This is a modern building."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011839",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003807"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011840",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002500",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003808"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011841",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003809"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011842",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003812"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011843",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002502",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003810",
+        "gap": 1,
+        "options": [
+          "مُفْرَدٌ",
+          "مَعَانِي",
+          "يُسَاعِدْكَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011844",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002503",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003811",
+        "gap": 1,
+        "options": [
+          "جَمْعٌ",
+          "هُنَا",
+          "الْكَلِمَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011845",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002504",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003812",
+        "gap": 2,
+        "options": [
+          "حَدِيثٌ",
+          "اتْرُكِ",
+          "كَلِمَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011846",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002505",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003813",
+        "gap": 1,
+        "options": [
+          "مُبْتَدِئٌ",
+          "الْحَرْفِ",
+          "وَلَمْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011847",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003814",
+        "options": [
+          "You have found a word that is not known, and the root did not help you, nor the pattern, nor the context. Now is the time for the dictionary. And it has another name: the مُعْجَم.",
+          "And if the word is a plural, look for the singular. You do not find \"books\", but you find \"book\".",
+          "The first step, then: leave the added letters and look for the original letters."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011848",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003815",
+        "options": [
+          "But take care: in many Arabic dictionaries, the words are ordered according to the root, not according to the first letter.",
+          "The third step: under the root there are many words. Look for your word among them, and read all the meanings.",
+          "And if the word is a plural, look for the singular. You do not find \"books\", but you find \"book\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011849",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001580",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003816",
+        "options": [
+          "An example: you are looking for \"library\". Do not look for its first letter. Look for its root, and it is the root of \"he wrote\". There you find \"book\", \"writer\", \"desk\" and \"library\", all together.",
+          "The third step: under the root there are many words. Look for your word among them, and read all the meanings.",
+          "The fourth step: go back to the sentence. Which meaning is right here? Many words have more than one meaning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011850",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001384",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003817",
+        "options": [
+          "The first step, then: leave the added letters and look for the original letters.",
+          "And in this app? A new word opens its meaning if you touch it. But books are not like this!",
+          "The fourth step: go back to the sentence. Which meaning is right here? Many words have more than one meaning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011851",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003814",
+          "s-003815",
+          "s-003816",
+          "s-003817",
+          "s-003818",
+          "s-003819",
+          "s-003820",
+          "s-003821",
+          "s-003822",
+          "s-003823"
+        ],
+        "question": "How are the words ordered in many Arabic dictionaries?",
+        "options": [
+          "According to the root",
+          "According to the last letter",
+          "According to how long the word is"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011852",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003814",
+          "s-003815",
+          "s-003816",
+          "s-003817",
+          "s-003818",
+          "s-003819",
+          "s-003820",
+          "s-003821",
+          "s-003822",
+          "s-003823"
+        ],
+        "question": "Where do you look for the word for \"library\" in such a dictionary?",
+        "options": [
+          "Under the root of \"he wrote\"",
+          "Under its first letter",
+          "Under the word for \"book\""
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011853",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003814",
+          "s-003815",
+          "s-003816",
+          "s-003817",
+          "s-003818",
+          "s-003819",
+          "s-003820",
+          "s-003821",
+          "s-003822",
+          "s-003823"
+        ],
+        "question": "If the word is a plural, what should you look for?",
+        "options": [
+          "The singular",
+          "The plural",
+          "The root of a different word"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011854",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003814",
+          "s-003815",
+          "s-003816",
+          "s-003817",
+          "s-003818",
+          "s-003819",
+          "s-003820",
+          "s-003821",
+          "s-003822",
+          "s-003823"
+        ],
+        "question": "What is the fourth step?",
+        "options": [
+          "Go back to the sentence and choose the meaning that fits",
+          "Close the dictionary",
+          "Learn every meaning by heart"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011855",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002499",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003814",
+          "s-003815",
+          "s-003816",
+          "s-003817",
+          "s-003818",
+          "s-003819",
+          "s-003820",
+          "s-003821",
+          "s-003822",
+          "s-003823"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011856",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002416",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002416",
+        "options": [
+          "Sudan",
+          "Saturday",
+          "watching"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011857",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002488",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002488",
+        "options": [
+          "bush",
+          "it was said",
+          "oil lamp"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011858",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002450",
+        "options": [
+          "bulletin (نَشْرَةُ الطَّقْسِ: the weather forecast)",
+          "ladder",
+          "he praised"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011859",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002471",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002471",
+        "options": [
+          "so",
+          "check-up",
+          "shoot"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011860",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000172",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003720",
+        "options": [
+          "I read an interview with a famous writer.",
+          "And in the north is the Levant: Syria, Lebanon, Jordan and Palestine. And to the east of it is Iraq.",
+          "The rain wet my clothes."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011861",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003792",
+        "options": [
+          "The trees swayed in the wind.",
+          "Bees make honey.",
+          "The grandmother said: today a new lesson: the pattern. The root tells you the idea, and the pattern tells you the kind of thing."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011862",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003805",
+        "options": [
+          "The uncle rowed towards the light. And after an hour the wind هَدَأَتْ and the sea هَدَأَ: no wave and no sound.",
+          "My sister wrote an article for the school magazine.",
+          "We played against the school team."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011863",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002424",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بُقُول",
+        "word": "w-002424",
+        "prompt": "meaning",
+        "extra": [
+          "يِ",
+          "قّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011864",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002447",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَوَالَيْ",
+        "word": "w-002447",
+        "prompt": "meaning",
+        "extra": [
+          "ؤَ",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011865",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002469",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَائِد",
+        "word": "w-002469",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "بّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

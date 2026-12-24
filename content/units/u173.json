@@ -1,0 +1,2902 @@
+{
+  "id": "u173",
+  "section": 6,
+  "title": "A trade route",
+  "goal": "Follow a route across a map that is described only in words.",
+  "guide": "This passage describes a journey with no map. You have to draw the map in your head.\n\nDirection words do the work: الشرق, \"the east\"; الغرب, \"the west\"; الشمال, \"the north\"; الجنوب, \"the south\".\n\nSo do the small words من, \"from\", and إلى, \"to\": من الشرق إلى الغرب, \"from the east to the west\".\n\nThe route is told in stages, joined by ثم, \"then\". Each stage has a way of travelling: السفن, \"ships\", on the sea; القوافل, \"caravans\", on land.\n\nAs you read, stop after each stage and say where the goods are now.\n\nNear the end the passage asks a question, لماذا؟, \"why?\", and answers it with لأن, \"because\". Writers of information often do this. The question tells you what the next lines are for.\n\nThe facts in this passage were looked up. The sources are in the review notes.",
+  "lamp": "تجارة",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002297",
+      "w-002298",
+      "w-002299",
+      "w-002300",
+      "w-002301",
+      "w-002302",
+      "w-002303",
+      "w-002304",
+      "w-002305",
+      "w-002306",
+      "w-002307",
+      "w-002308",
+      "w-002309",
+      "w-002310",
+      "w-002311",
+      "w-002312"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003397",
+      "ar": "يَعْمَلُ أَبِي فِي التِّجَارَةِ.",
+      "plain": "يعمل أبي في التجارة.",
+      "en": [
+        "My father works in trade."
+      ],
+      "words": [
+        "w-000341",
+        "w-000047",
+        "w-000110",
+        "w-002297"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003398",
+      "ar": "تَضَعُ جَدَّتِي الْقِرْفَةَ فِي الشَّايِ.",
+      "plain": "تضع جدتي القرفة في الشاي.",
+      "en": [
+        "My grandmother puts cinnamon in the tea."
+      ],
+      "words": [
+        "w-000286",
+        "w-000154",
+        "w-002298",
+        "w-000110",
+        "w-000525"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003399",
+      "ar": "رَائِحَةُ الْقَرَنْفُلِ قَوِيَّةٌ.",
+      "plain": "رائحة القرنفل قوية.",
+      "en": [
+        "The smell of cloves is strong."
+      ],
+      "words": [
+        "w-000494",
+        "w-002299",
+        "w-000242"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003400",
+      "ar": "أَشْرَبُ الزَّنْجَبِيلَ عِنْدَمَا أَمْرَضُ.",
+      "plain": "أشرب الزنجبيل عندما أمرض.",
+      "en": [
+        "I drink ginger when I am ill."
+      ],
+      "words": [
+        "w-000042",
+        "w-002300",
+        "w-001009",
+        "w-000083"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003401",
+      "ar": "هٰذَا فُسْتَانٌ مِنَ الْحَرِيرِ.",
+      "plain": "هذا فستان من الحرير.",
+      "en": [
+        "This is a dress made of silk."
+      ],
+      "words": [
+        "w-000197",
+        "w-000804",
+        "w-000018",
+        "w-002301"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003402",
+      "ar": "الْمُحِيطُ أَكْبَرُ مِنَ الْبَحْرِ.",
+      "plain": "المحيط أكبر من البحر.",
+      "en": [
+        "The ocean is bigger than the sea."
+      ],
+      "words": [
+        "w-002303",
+        "w-000353",
+        "w-000018",
+        "w-000048"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003403",
+      "ar": "مِصْرُ عَلَى الْبَحْرِ الْمُتَوَسِّطِ.",
+      "plain": "مصر على البحر المتوسط.",
+      "en": [
+        "Egypt is on the Mediterranean Sea."
+      ],
+      "words": [
+        "w-000065",
+        "w-000155",
+        "w-000048",
+        "w-002304"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003404",
+      "ar": "رَفَعَ الْبَحَّارُ الشِّرَاعَ.",
+      "plain": "رفع البحار الشراع.",
+      "en": [
+        "The sailor raised the sail."
+      ],
+      "words": [
+        "w-000623",
+        "w-002305",
+        "w-002306"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003405",
+      "ar": "هٰذَا طَائِرٌ نَادِرٌ.",
+      "plain": "هذا طائر نادر.",
+      "en": [
+        "This is a rare bird."
+      ],
+      "words": [
+        "w-000197",
+        "w-000249",
+        "w-002307"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003406",
+      "ar": "رَبِحَ التَّاجِرُ مَالًا كَثِيرًا.",
+      "plain": "ربح التاجر مالا كثيرا.",
+      "en": [
+        "The merchant made a lot of money."
+      ],
+      "words": [
+        "w-002308",
+        "w-001348",
+        "w-001492",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003407",
+      "ar": "خَاتَمُ أُمِّي مِنَ الذَّهَبِ.",
+      "plain": "خاتم أمي من الذهب.",
+      "en": [
+        "My mother's ring is made of gold."
+      ],
+      "words": [
+        "w-000373",
+        "w-000131",
+        "w-000018",
+        "w-002309"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003408",
+      "ar": "عَدَنُ مِينَاءٌ فِي الْيَمَنِ.",
+      "plain": "عدن ميناء في اليمن.",
+      "en": [
+        "Aden is a port in Yemen."
+      ],
+      "words": [
+        "w-002310",
+        "w-000853",
+        "w-000110",
+        "w-002312"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003409",
+      "ar": "تَهُبُّ الرِّيَاحُ الْمَوْسِمِيَّةُ فِي الصَّيْفِ.",
+      "plain": "تهب الرياح الموسمية في الصيف.",
+      "en": [
+        "The monsoon winds blow in summer."
+      ],
+      "words": [
+        "w-000949",
+        "w-000932",
+        "w-002302",
+        "w-000110",
+        "w-000130"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003410",
+      "ar": "إِنْدُونِيسِيَا بَلَدٌ فِيهِ جُزُرٌ كَثِيرَةٌ.",
+      "plain": "إندونيسيا بلد فيه جزر كثيرة.",
+      "en": [
+        "Indonesia is a country with many islands in it."
+      ],
+      "words": [
+        "w-002311",
+        "w-000001",
+        "w-000110",
+        "w-000965",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003411",
+      "ar": "قَبْلَ آلَافِ السَّنَوَاتِ بَدَأَتْ تِجَارَةُ التَّوَابِلِ بَيْنَ آسِيَا وَالْبِلَادِ حَوْلَ الْبَحْرِ الْمُتَوَسِّطِ.",
+      "plain": "قبل آلاف السنوات بدأت تجارة التوابل بين آسيا والبلاد حول البحر المتوسط.",
+      "en": [
+        "Thousands of years ago the spice trade began between Asia and the lands around the Mediterranean Sea."
+      ],
+      "words": [
+        "w-000217",
+        "w-001504",
+        "w-000683",
+        "w-000606",
+        "w-002297",
+        "w-001343",
+        "w-000218",
+        "w-002209",
+        "w-000177",
+        "w-000220",
+        "w-000048",
+        "w-002304"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003412",
+      "ar": "الْفُلْفُلُ وَالزَّنْجَبِيلُ وَالْقِرْفَةُ وَالْقَرَنْفُلُ: كُلُّهَا جَاءَتْ مِنْ بِلَادٍ بَعِيدَةٍ فِي آسِيَا، مِثْلِ الْهِنْدِ وَإِنْدُونِيسِيَا.",
+      "plain": "الفلفل والزنجبيل والقرفة والقرنفل: كلها جاءت من بلاد بعيدة في آسيا، مثل الهند وإندونيسيا.",
+      "en": [
+        "Pepper, ginger, cinnamon and cloves: all of them came from far-off lands in Asia, such as India and Indonesia."
+      ],
+      "words": [
+        "w-000487",
+        "w-002300",
+        "w-002298",
+        "w-002299",
+        "w-000358",
+        "w-000404",
+        "w-000018",
+        "w-000177",
+        "w-000728",
+        "w-000110",
+        "w-002209",
+        "w-000359",
+        "w-002205",
+        "w-002311"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003413",
+      "ar": "كَيْفَ وَصَلَتْ؟ يَبْدَأُ الطَّرِيقُ فِي الشَّرْقِ. تَحْمِلُ السُّفُنُ التَّوَابِلَ فِي الْمُحِيطِ الْهِنْدِيِّ إِلَى الْغَرْبِ.",
+      "plain": "كيف وصلت؟ يبدأ الطريق في الشرق. تحمل السفن التوابل في المحيط الهندي إلى الغرب.",
+      "en": [
+        "How did they arrive? The route begins in the east. Ships carry the spices across the Indian Ocean to the west."
+      ],
+      "words": [
+        "w-000211",
+        "w-000196",
+        "w-000606",
+        "w-000187",
+        "w-000110",
+        "w-000872",
+        "w-000468",
+        "w-000849",
+        "w-001343",
+        "w-002303",
+        "w-002241",
+        "w-000161",
+        "w-000079"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003414",
+      "ar": "عَرَفَ الْبَحَّارَةُ سِرَّ الرِّيَاحِ الْمَوْسِمِيَّةِ: فِي مَوْسِمٍ تَهُبُّ فِي اتِّجَاهٍ، وَفِي مَوْسِمٍ آخَرَ تَهُبُّ فِي الِاتِّجَاهِ الْآخَرِ.",
+      "plain": "عرف البحارة سر الرياح الموسمية: في موسم تهب في اتجاه، وفي موسم آخر تهب في الاتجاه الآخر.",
+      "en": [
+        "The sailors knew the secret of the monsoon winds: in one season they blow in one direction, and in another season they blow in the other direction."
+      ],
+      "words": [
+        "w-001747",
+        "w-002305",
+        "w-001002",
+        "w-000932",
+        "w-002302",
+        "w-000110",
+        "w-001710",
+        "w-000949",
+        "w-000868",
+        "w-000167"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003415",
+      "ar": "تَصِلُ السُّفُنُ إِلَى مَوَانِئَ فِي جَنُوبِ الْجَزِيرَةِ الْعَرَبِيَّةِ، مِثْلِ عَدَنَ، أَوْ تَدْخُلُ الْبَحْرَ الْأَحْمَرَ.",
+      "plain": "تصل السفن إلى موانئ في جنوب الجزيرة العربية، مثل عدن، أو تدخل البحر الأحمر.",
+      "en": [
+        "The ships reach ports in the south of the Arabian Peninsula, such as Aden, or enter the Red Sea."
+      ],
+      "words": [
+        "w-000196",
+        "w-000849",
+        "w-000161",
+        "w-000853",
+        "w-000110",
+        "w-000871",
+        "w-000965",
+        "w-000396",
+        "w-000359",
+        "w-002310",
+        "w-000215",
+        "w-000059",
+        "w-000048",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003416",
+      "ar": "ثُمَّ تَحْمِلُ الْقَوَافِلُ الْبَضَائِعَ فِي الصَّحْرَاءِ إِلَى الشَّمَالِ، حَتَّى تَصِلَ إِلَى الْبَحْرِ الْمُتَوَسِّطِ.",
+      "plain": "ثم تحمل القوافل البضائع في الصحراء إلى الشمال، حتى تصل إلى البحر المتوسط.",
+      "en": [
+        "Then caravans carry the goods through the desert to the north, until they reach the Mediterranean Sea."
+      ],
+      "words": [
+        "w-000189",
+        "w-000468",
+        "w-001349",
+        "w-001350",
+        "w-000110",
+        "w-000948",
+        "w-000161",
+        "w-000870",
+        "w-000706",
+        "w-000196",
+        "w-000048",
+        "w-002304"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003417",
+      "ar": "مُنْذُ الْقَرْنِ السَّابِعِ كَانَ التُّجَّارُ الْعَرَبُ مِنْ أَهَمِّ التُّجَّارِ فِي غَرْبِ الْمُحِيطِ الْهِنْدِيِّ.",
+      "plain": "منذ القرن السابع كان التجار العرب من أهم التجار في غرب المحيط الهندي.",
+      "en": [
+        "From the seventh century Arab merchants were among the most important merchants in the west of the Indian Ocean."
+      ],
+      "words": [
+        "w-001152",
+        "w-001345",
+        "w-000696",
+        "w-001329",
+        "w-001348",
+        "w-000396",
+        "w-000018",
+        "w-001322",
+        "w-000110",
+        "w-000079",
+        "w-002303",
+        "w-002241"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003418",
+      "ar": "وَلَمْ تَكُنِ التَّوَابِلُ الْبِضَاعَةَ الْوَحِيدَةَ. فِي طُرُقٍ أُخْرَى، بَرًّا وَبَحْرًا، جَاءَ الْحَرِيرُ مِنَ الصِّينِ.",
+      "plain": "ولم تكن التوابل البضاعة الوحيدة. في طرق أخرى، برا وبحرا، جاء الحرير من الصين.",
+      "en": [
+        "And spices were not the only goods. On other routes, by land and by sea, silk came from China."
+      ],
+      "words": [
+        "w-001056",
+        "w-001329",
+        "w-001343",
+        "w-001350",
+        "w-000356",
+        "w-000110",
+        "w-000187",
+        "w-001080",
+        "w-001952",
+        "w-000048",
+        "w-000404",
+        "w-002301",
+        "w-000018",
+        "w-002206"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003419",
+      "ar": "لِمَاذَا كَانَتِ التَّوَابِلُ غَالِيَةً؟ لِأَنَّ الطَّرِيقَ طَوِيلٌ، وَفِي كُلِّ مِينَاءٍ وَسُوقٍ تَاجِرٌ جَدِيدٌ يُرِيدُ أَنْ يَرْبَحَ.",
+      "plain": "لماذا كانت التوابل غالية؟ لأن الطريق طويل، وفي كل ميناء وسوق تاجر جديد يريد أن يربح.",
+      "en": [
+        "Why were spices expensive? Because the route is long, and in every port and market there is a new merchant who wants to make a profit."
+      ],
+      "words": [
+        "w-000269",
+        "w-001329",
+        "w-001343",
+        "w-001494",
+        "w-000270",
+        "w-000187",
+        "w-000191",
+        "w-000110",
+        "w-000358",
+        "w-000853",
+        "w-000114",
+        "w-001348",
+        "w-000141",
+        "w-000544",
+        "w-001109",
+        "w-002308"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003420",
+      "ar": "الْيَوْمَ نَجِدُ الْفُلْفُلَ فِي كُلِّ مَطْبَخٍ، وَنَنْسَى أَنَّهُ كَانَ بِضَاعَةً نَادِرَةً جَاءَتْ مِنْ آخِرِ الْعَالَمِ.",
+      "plain": "اليوم نجد الفلفل في كل مطبخ، وننسى أنه كان بضاعة نادرة جاءت من آخر العالم.",
+      "en": [
+        "Today we find pepper in every kitchen, and forget that it was a rare good that came from the end of the world."
+      ],
+      "words": [
+        "w-000040",
+        "w-000025",
+        "w-000487",
+        "w-000110",
+        "w-000358",
+        "w-000092",
+        "w-000383",
+        "w-001109",
+        "w-001329",
+        "w-001350",
+        "w-002307",
+        "w-000404",
+        "w-000018",
+        "w-000167",
+        "w-000401"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u173.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010666",
+        "x-0010667",
+        "x-0010668",
+        "x-0010669",
+        "x-0010670",
+        "x-0010671",
+        "x-0010672",
+        "x-0010673"
+      ]
+    },
+    {
+      "id": "u173.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010674",
+        "x-0010675",
+        "x-0010676",
+        "x-0010677",
+        "x-0010678",
+        "x-0010679",
+        "x-0010680",
+        "x-0010681"
+      ]
+    },
+    {
+      "id": "u173.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010682",
+        "x-0010683",
+        "x-0010684",
+        "x-0010685",
+        "x-0010686",
+        "x-0010687",
+        "x-0010688",
+        "x-0010689"
+      ]
+    },
+    {
+      "id": "u173.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010690",
+        "x-0010691",
+        "x-0010692",
+        "x-0010693",
+        "x-0010694",
+        "x-0010695",
+        "x-0010696",
+        "x-0010697"
+      ]
+    },
+    {
+      "id": "u173.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010698",
+        "x-0010699",
+        "x-0010700",
+        "x-0010701",
+        "x-0010702",
+        "x-0010703",
+        "x-0010704",
+        "x-0010705"
+      ]
+    },
+    {
+      "id": "u173.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010706",
+        "x-0010707",
+        "x-0010708",
+        "x-0010709",
+        "x-0010710",
+        "x-0010711",
+        "x-0010712",
+        "x-0010713"
+      ]
+    },
+    {
+      "id": "u173.7",
+      "title": "Story: The spice road",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010714",
+        "x-0010715",
+        "x-0010716",
+        "x-0010717",
+        "x-0010718",
+        "x-0010719",
+        "x-0010720",
+        "x-0010721",
+        "x-0010722"
+      ]
+    },
+    {
+      "id": "u173.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0010723",
+        "x-0010724",
+        "x-0010725",
+        "x-0010726",
+        "x-0010727",
+        "x-0010728",
+        "x-0010729",
+        "x-0010730",
+        "x-0010731",
+        "x-0010732"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0010666",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002297",
+        "options": [
+          "trade",
+          "he asked permission",
+          "boy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010667",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تِجَارَة",
+        "word": "w-002297",
+        "prompt": "meaning",
+        "extra": [
+          "صَّ",
+          "وُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010668",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002298",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002298",
+        "options": [
+          "cinnamon",
+          "sun",
+          "holiday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010669",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002298",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِرْفَة",
+        "word": "w-002298",
+        "prompt": "meaning",
+        "extra": [
+          "ث",
+          "وً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010670",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002299",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002299",
+        "options": [
+          "cloves",
+          "he burnt",
+          "free (not busy)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010671",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002299",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَرَنْفُل",
+        "word": "w-002299",
+        "prompt": "meaning",
+        "extra": [
+          "قَّ",
+          "يّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010672",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002300",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002300",
+        "options": [
+          "ginger",
+          "crowded",
+          "possible"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010673",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002300",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَنْجَبِيل",
+        "word": "w-002300",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010674",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002301",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002301",
+        "options": [
+          "silk",
+          "he changed (something)",
+          "king"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010675",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002301",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَرِير",
+        "word": "w-002301",
+        "prompt": "meaning",
+        "extra": [
+          "جِ",
+          "ذُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010676",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002302",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002302",
+        "options": [
+          "seasonal (الرِّيَاحُ الْمَوْسِمِيَّةُ: the monsoon winds)",
+          "reply",
+          "kilometre"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010677",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002302",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَوْسِمِيّ",
+        "word": "w-002302",
+        "prompt": "meaning",
+        "extra": [
+          "دِ",
+          "ضُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010678",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002303",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002303",
+        "options": [
+          "ocean",
+          "umbrella",
+          "jar (for water)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010679",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002303",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُحِيط",
+        "word": "w-002303",
+        "prompt": "meaning",
+        "extra": [
+          "ة",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010680",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002304",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002304",
+        "options": [
+          "middle (الْبَحْرُ الْمُتَوَسِّطُ: the Mediterranean Sea)",
+          "sugar",
+          "cog"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010681",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002304",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَوَسِّط",
+        "word": "w-002304",
+        "prompt": "meaning",
+        "extra": [
+          "رَّ",
+          "زْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010682",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002305",
+        "options": [
+          "sailor",
+          "he copied out",
+          "on"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010683",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002305",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَحَّار",
+        "word": "w-002305",
+        "prompt": "meaning",
+        "extra": [
+          "لً",
+          "هُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010684",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002306",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002306",
+        "options": [
+          "sail",
+          "rest",
+          "mirror"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010685",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002306",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شِرَاع",
+        "word": "w-002306",
+        "prompt": "meaning",
+        "extra": [
+          "ثُ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010686",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002307",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002307",
+        "options": [
+          "rare",
+          "to do with trade (مَرْكَزٌ تِجَارِيٌّ: a shopping centre)",
+          "olives"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010687",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002307",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَادِر",
+        "word": "w-002307",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "كْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010688",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002308",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002308",
+        "options": [
+          "he made a profit",
+          "manuscript",
+          "temperature"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010689",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002308",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَبِحَ",
+        "word": "w-002308",
+        "prompt": "meaning",
+        "extra": [
+          "بُّ",
+          "مْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010690",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002309",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002309",
+        "options": [
+          "gold",
+          "al-Ma'mun",
+          "he shouted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010691",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002309",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذَهَب",
+        "word": "w-002309",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "رّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010692",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002310",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002310",
+        "options": [
+          "Aden",
+          "pilgrimage",
+          "thanks"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010693",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002310",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَدَن",
+        "word": "w-002310",
+        "prompt": "meaning",
+        "extra": [
+          "ى",
+          "فّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010694",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002311",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002311",
+        "options": [
+          "Indonesia",
+          "Lebanon",
+          "sandwich"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010695",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002311",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِنْدُونِيسِيَا",
+        "word": "w-002311",
+        "prompt": "meaning",
+        "extra": [
+          "غ",
+          "ئ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010696",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002312",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002312",
+        "options": [
+          "Yemen",
+          "walk!",
+          "trees"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010697",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002312",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْيَمَن",
+        "word": "w-002312",
+        "prompt": "meaning",
+        "extra": [
+          "ثُ",
+          "دًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010698",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003397",
+        "options": [
+          "My father works in trade.",
+          "The ocean is bigger than the sea.",
+          "The smell of cloves is strong."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010699",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002298",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003398",
+        "options": [
+          "My grandmother puts cinnamon in the tea.",
+          "The ocean is bigger than the sea.",
+          "Aden is a port in Yemen."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010700",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002299",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003399",
+        "options": [
+          "The smell of cloves is strong.",
+          "The sailor raised the sail.",
+          "My grandmother puts cinnamon in the tea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010701",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002300",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003400",
+        "options": [
+          "I drink ginger when I am ill.",
+          "The monsoon winds blow in summer.",
+          "The sailor raised the sail."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010702",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002301",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003401",
+        "options": [
+          "This is a dress made of silk.",
+          "The smell of cloves is strong.",
+          "My grandmother puts cinnamon in the tea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010703",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002303",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003402",
+        "options": [
+          "The ocean is bigger than the sea.",
+          "Indonesia is a country with many islands in it.",
+          "Egypt is on the Mediterranean Sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010704",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002304",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003403",
+        "options": [
+          "Egypt is on the Mediterranean Sea.",
+          "My mother's ring is made of gold.",
+          "Indonesia is a country with many islands in it."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010705",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003404",
+        "options": [
+          "The sailor raised the sail.",
+          "This is a dress made of silk.",
+          "The ocean is bigger than the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010706",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003397"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010707",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002298",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003398"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010708",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002299",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003399"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010709",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002300",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003400"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010710",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002309",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003407",
+        "gap": 3,
+        "options": [
+          "الذَّهَبِ",
+          "أُخْرَى",
+          "أَشْرَبُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010711",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002310",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003408",
+        "gap": 0,
+        "options": [
+          "عَدَنُ",
+          "الْبَحْرِ",
+          "وَسُوقٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010712",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002302",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003409",
+        "gap": 2,
+        "options": [
+          "الْمَوْسِمِيَّةُ",
+          "يَعْمَلُ",
+          "مِنَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010713",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002311",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003410",
+        "gap": 0,
+        "options": [
+          "إِنْدُونِيسِيَا",
+          "طُرُقٍ",
+          "عِنْدَمَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010714",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003411",
+        "options": [
+          "Thousands of years ago the spice trade began between Asia and the lands around the Mediterranean Sea.",
+          "From the seventh century Arab merchants were among the most important merchants in the west of the Indian Ocean.",
+          "Pepper, ginger, cinnamon and cloves: all of them came from far-off lands in Asia, such as India and Indonesia."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010715",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002300",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003412",
+        "options": [
+          "Pepper, ginger, cinnamon and cloves: all of them came from far-off lands in Asia, such as India and Indonesia.",
+          "The ships reach ports in the south of the Arabian Peninsula, such as Aden, or enter the Red Sea.",
+          "And spices were not the only goods. On other routes, by land and by sea, silk came from China."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010716",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002303",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003413",
+        "options": [
+          "How did they arrive? The route begins in the east. Ships carry the spices across the Indian Ocean to the west.",
+          "Why were spices expensive? Because the route is long, and in every port and market there is a new merchant who wants to make a profit.",
+          "Thousands of years ago the spice trade began between Asia and the lands around the Mediterranean Sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010717",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002305",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003414",
+        "options": [
+          "The sailors knew the secret of the monsoon winds: in one season they blow in one direction, and in another season they blow in the other direction.",
+          "Why were spices expensive? Because the route is long, and in every port and market there is a new merchant who wants to make a profit.",
+          "Thousands of years ago the spice trade began between Asia and the lands around the Mediterranean Sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010718",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003411",
+          "s-003412",
+          "s-003413",
+          "s-003414",
+          "s-003415",
+          "s-003416",
+          "s-003417",
+          "s-003418",
+          "s-003419",
+          "s-003420"
+        ],
+        "question": "Where does the spice route begin?",
+        "options": [
+          "In the east, in Asia",
+          "In the north, by the Mediterranean",
+          "In the desert"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010719",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003411",
+          "s-003412",
+          "s-003413",
+          "s-003414",
+          "s-003415",
+          "s-003416",
+          "s-003417",
+          "s-003418",
+          "s-003419",
+          "s-003420"
+        ],
+        "question": "What secret did the sailors know?",
+        "options": [
+          "That the monsoon winds change direction with the season",
+          "Where gold was buried",
+          "How to make silk"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010720",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003411",
+          "s-003412",
+          "s-003413",
+          "s-003414",
+          "s-003415",
+          "s-003416",
+          "s-003417",
+          "s-003418",
+          "s-003419",
+          "s-003420"
+        ],
+        "question": "How did the goods cross the desert?",
+        "options": [
+          "By caravan",
+          "By ship",
+          "By river"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010721",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003411",
+          "s-003412",
+          "s-003413",
+          "s-003414",
+          "s-003415",
+          "s-003416",
+          "s-003417",
+          "s-003418",
+          "s-003419",
+          "s-003420"
+        ],
+        "question": "Why were spices expensive?",
+        "options": [
+          "The route was long and every merchant on it wanted a profit",
+          "They were hard to cook with",
+          "Kings would not let people buy them"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010722",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002297",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003411",
+          "s-003412",
+          "s-003413",
+          "s-003414",
+          "s-003415",
+          "s-003416",
+          "s-003417",
+          "s-003418",
+          "s-003419",
+          "s-003420"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010723",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002252",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002252",
+        "options": [
+          "certainty",
+          "what (before a doing word)",
+          "happy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010724",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002213",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002213",
+        "options": [
+          "he proved",
+          "hole (in the ground)",
+          "he touched"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010725",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002234",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002234",
+        "options": [
+          "equation",
+          "Ramadan",
+          "exercise"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010726",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002221",
+        "options": [
+          "method",
+          "blender",
+          "he realised"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010727",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000090",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003133",
+        "options": [
+          "The management office is on the first floor.",
+          "There is wisdom in Grandma's words.",
+          "In this file are all the papers."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010728",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000341",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003348",
+        "options": [
+          "He worked for forty years in the city library, and restored many books and manuscripts there.",
+          "The first notice: a drawing workshop. On Saturday, at ten in the morning, in the library hall. Places are limited. Please sign up before Thursday.",
+          "Her family migrated with other families to the city of Fez in Morocco."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010729",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002289",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003391",
+        "options": [
+          "Learning and building flourished in it. And in it is a great mosque whose building began in the eighth century.",
+          "The workers restored the old bridge.",
+          "In Latin his name was written in another form, and from this name came the word \"algorithm\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010730",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002181",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَمَانَة",
+        "word": "w-002181",
+        "prompt": "meaning",
+        "extra": [
+          "قَّ",
+          "زّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010731",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002259",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُجَلِّد",
+        "word": "w-002259",
+        "prompt": "meaning",
+        "extra": [
+          "ؤَ",
+          "يِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010732",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002295",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأَزْهَر",
+        "word": "w-002295",
+        "prompt": "meaning",
+        "extra": [
+          "سَ",
+          "عً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

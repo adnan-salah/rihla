@@ -1,0 +1,1596 @@
+{
+  "id": "u039",
+  "section": 2,
+  "title": "Special spellings and stopping",
+  "goal": "Read a few words with unusual spellings, and learn how to stop.",
+  "guide": "A few very common words have a long aa that is not written with a full alif. A small upright stroke shows it: هٰذَا, \"this\". When \"they\" did something, the word ends in ـُوا: كَتَبُوا, \"they wrote\". That last alif is silent.\n\nStopping: when you pause or reach the end of a sentence, you drop the last short vowel or \"n\" ending of the last word. كِتَابٌ becomes \"kitab\". The ending ـًا becomes a long aa, and ة becomes \"ah\". From now on, sentences are written with every ending in place, and you do the stopping yourself.",
+  "lamp": "هٰذَا",
+  "teaches": {
+    "letters": [],
+    "marks": [
+      "r-small-alif"
+    ],
+    "signs": [],
+    "words": [
+      "w-000197",
+      "w-000198",
+      "w-000199",
+      "w-000200",
+      "w-000201"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000095",
+      "ar": "هٰذَا كِتَابٌ جَدِيدٌ.",
+      "plain": "هذا كتاب جديد.",
+      "en": [
+        "This is a new book."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000096",
+      "ar": "هٰذِهِ مَدْرَسَةُ سَامِي.",
+      "plain": "هذه مدرسة سامي.",
+      "en": [
+        "This is Sami's school."
+      ],
+      "words": [
+        "w-000198",
+        "w-000148",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000097",
+      "ar": "هٰذَا الْبَيْتُ صَغِيرٌ، لٰكِنِ الْحَدِيقَةُ كَبِيرَةٌ.",
+      "plain": "هذا البيت صغير، لكن الحديقة كبيرة.",
+      "en": [
+        "This house is small, but the garden is big."
+      ],
+      "words": [
+        "w-000197",
+        "w-000125",
+        "w-000108",
+        "w-000200",
+        "w-000153",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000098",
+      "ar": "ذٰلِكَ الْجَبَلُ بَعِيدٌ جِدًّا.",
+      "plain": "ذلك الجبل بعيد جدا.",
+      "en": [
+        "That mountain is very far."
+      ],
+      "words": [
+        "w-000199",
+        "w-000022",
+        "w-000144",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000099",
+      "ar": "الْأَوْلَادُ كَتَبُوا الدَّرْسَ.",
+      "plain": "الأولاد كتبوا الدرس.",
+      "en": [
+        "The boys wrote the lesson."
+      ],
+      "words": [
+        "w-000021",
+        "w-000005",
+        "w-000010"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000100",
+      "ar": "هُمْ ذَهَبُوا إِلَى الْمَدْرَسَةِ.",
+      "plain": "هم ذهبوا إلى المدرسة.",
+      "en": [
+        "They went to the school."
+      ],
+      "words": [
+        "w-000201",
+        "w-000064",
+        "w-000161",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u039.1",
+      "title": "New shapes and sounds",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001673",
+        "x-0001674",
+        "x-0001675",
+        "x-0001676",
+        "x-0001677",
+        "x-0001678",
+        "x-0001679",
+        "x-0001680",
+        "x-0001681"
+      ]
+    },
+    {
+      "id": "u039.2",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001682",
+        "x-0001683",
+        "x-0001684",
+        "x-0001685",
+        "x-0001686",
+        "x-0001687",
+        "x-0001688",
+        "x-0001689",
+        "x-0001690",
+        "x-0001691"
+      ]
+    },
+    {
+      "id": "u039.3",
+      "title": "Read 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001692",
+        "x-0001693",
+        "x-0001694",
+        "x-0001695",
+        "x-0001696",
+        "x-0001697",
+        "x-0001698"
+      ]
+    },
+    {
+      "id": "u039.4",
+      "title": "Read 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001699",
+        "x-0001700",
+        "x-0001701",
+        "x-0001702",
+        "x-0001703",
+        "x-0001704",
+        "x-0001705"
+      ]
+    },
+    {
+      "id": "u039.5",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0001706",
+        "x-0001707",
+        "x-0001708",
+        "x-0001709",
+        "x-0001710",
+        "x-0001711",
+        "x-0001712",
+        "x-0001713",
+        "x-0001714",
+        "x-0001715"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0001673",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "هٰ",
+          "ذَ",
+          "ا"
+        ],
+        "options": [
+          "هٰذَا",
+          "أَسَد",
+          "أَكَلَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001674",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "هٰ",
+          "ذِ",
+          "هِ"
+        ],
+        "options": [
+          "هٰذِهِ",
+          "شُكْرًا",
+          "فَهِمَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001675",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000199",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "ذٰ",
+          "لِ",
+          "كَ"
+        ],
+        "options": [
+          "ذٰلِكَ",
+          "عَمَل",
+          "تَرَكَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001676",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000200",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "لٰ",
+          "كِ",
+          "نْ"
+        ],
+        "options": [
+          "لٰكِنْ",
+          "نُور",
+          "كَبِد"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001677",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000201",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "هُ",
+          "مْ"
+        ],
+        "options": [
+          "هُمْ",
+          "أَهْلًا",
+          "ثَلْج"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001678",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "كَ",
+          "تَ",
+          "بُ",
+          "و",
+          "ا"
+        ],
+        "options": [
+          "كَتَبُوا",
+          "جَلَسُوا",
+          "دَخَلُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001679",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000064",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "ذَ",
+          "هَ",
+          "بُ",
+          "و",
+          "ا"
+        ],
+        "options": [
+          "ذَهَبُوا",
+          "كَتَبُوا",
+          "جَلَسُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001680",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000024",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "جَ",
+          "لَ",
+          "سُ",
+          "و",
+          "ا"
+        ],
+        "options": [
+          "جَلَسُوا",
+          "دَخَلُوا",
+          "كَتَبُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001681",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000059",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "دَ",
+          "خَ",
+          "لُ",
+          "و",
+          "ا"
+        ],
+        "options": [
+          "دَخَلُوا",
+          "جَلَسُوا",
+          "كَتَبُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001682",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000197",
+        "options": [
+          "this (for a he-word)",
+          "building",
+          "but"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001683",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هٰذَا",
+        "word": "w-000197",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "رْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001684",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000198",
+        "options": [
+          "this (for a she-word)",
+          "beans",
+          "I was"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001685",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هٰذِهِ",
+        "word": "w-000198",
+        "prompt": "meaning",
+        "extra": [
+          "عِ",
+          "حَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001686",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000199",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000199",
+        "options": [
+          "that",
+          "he understood",
+          "Egypt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001687",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000199",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذٰلِكَ",
+        "word": "w-000199",
+        "prompt": "meaning",
+        "extra": [
+          "أَ",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001688",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000200",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000200",
+        "options": [
+          "but",
+          "he got down",
+          "cat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001689",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000200",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لٰكِنْ",
+        "word": "w-000200",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "خ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001690",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000201",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000201",
+        "options": [
+          "they",
+          "books",
+          "he looked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001691",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000201",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هُمْ",
+        "word": "w-000201",
+        "prompt": "meaning",
+        "extra": [
+          "وْ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001692",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000095",
+        "options": [
+          "This is a new book.",
+          "This house is small, but the garden is big.",
+          "The boys wrote the lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001693",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000096",
+        "options": [
+          "This is Sami's school.",
+          "The boys wrote the lesson.",
+          "This is a new book."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001694",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000097",
+        "options": [
+          "This house is small, but the garden is big.",
+          "That mountain is very far.",
+          "They went to the school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001695",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000199",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000098",
+        "options": [
+          "That mountain is very far.",
+          "This is Sami's school.",
+          "This is a new book."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001696",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000099",
+        "options": [
+          "The boys wrote the lesson.",
+          "This house is small, but the garden is big.",
+          "They went to the school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001697",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000201",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000100",
+        "options": [
+          "They went to the school.",
+          "This house is small, but the garden is big.",
+          "The boys wrote the lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001698",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000095"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001699",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000096"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001700",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000097"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001701",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000199",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000098",
+        "gap": 0,
+        "options": [
+          "ذٰلِكَ",
+          "ذَهَبُوا",
+          "هٰذِهِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001702",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000010",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000099",
+        "gap": 2,
+        "options": [
+          "الدَّرْسَ",
+          "جَدِيدٌ",
+          "هٰذَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001703",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000201",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000100",
+        "gap": 0,
+        "options": [
+          "هُمْ",
+          "لٰكِنِ",
+          "كَتَبُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001704",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000095",
+          "s-000096",
+          "s-000097",
+          "s-000098",
+          "s-000099",
+          "s-000100"
+        ],
+        "question": "What is big?",
+        "options": [
+          "The garden",
+          "The house",
+          "The book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001705",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000095",
+          "s-000096",
+          "s-000097",
+          "s-000098",
+          "s-000099",
+          "s-000100"
+        ],
+        "question": "What did the boys do?",
+        "options": [
+          "They wrote the lesson",
+          "They went to the market",
+          "They read a book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001706",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000187",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000187",
+        "options": [
+          "road",
+          "new",
+          "small"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001707",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000158",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000158",
+        "options": [
+          "hospital",
+          "child",
+          "he drank"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001708",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000147",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000147",
+        "options": [
+          "very",
+          "pen",
+          "he said"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001709",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000137",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000137",
+        "options": [
+          "window",
+          "country",
+          "bread"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001710",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000168",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000067",
+        "options": [
+          "Layla's question is an easy question.",
+          "Maha's oil is in a kitchen.",
+          "The big house is a beautiful place."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001711",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000064",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000086",
+        "options": [
+          "The friend went to the market, then to the shop.",
+          "Maha's grandfather's car is very old.",
+          "The boy got out of the car."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001712",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000125",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000077",
+        "options": [
+          "Maha's house is a house of peace.",
+          "The uncle went to the old city.",
+          "Maha's uncle is in Sami's grandfather's house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001713",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000184",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَكَان",
+        "word": "w-000184",
+        "prompt": "meaning",
+        "extra": [
+          "فْ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001714",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000170",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَاء",
+        "word": "w-000170",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "ي"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001715",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000128",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَيْت",
+        "word": "w-000128",
+        "prompt": "meaning",
+        "extra": [
+          "جَ",
+          "قَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

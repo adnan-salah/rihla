@@ -1,0 +1,2639 @@
+{
+  "id": "u098",
+  "section": 4,
+  "title": "One, two, many",
+  "goal": "Talk about two things, and about many.",
+  "guide": "Arabic has a form for exactly two. Add َانِ to the word: كِتَابٌ, a book; كِتَابَانِ, two books. A ة turns into ت first: قِطَّةٌ, قِطَّتَانِ. No number word is needed.\n\nAfter a doing word, or after a small word such as فِي or مِنْ, the ending is َيْنِ instead: رَأَيْتُ قِطَّتَيْنِ, \"I saw two cats\".\n\nA describing word copies it: قِطَّتَانِ صَغِيرَتَانِ, \"two small cats\". هُمَا means \"they\" for two.\n\nFor three or more there are three kinds of plural:\n\n1. People who are men, or a mixed group, often add ُونَ: مُعَلِّمُونَ, \"teachers\".\n2. Many she-words, and some others, add َاتٌ in place of ة: مُعَلِّمَاتٌ, حَيَوَانَاتٌ.\n3. Most words change inside. These have to be learned one by one: كِتَابٌ and كُتُبٌ; قَلَمٌ and أَقْلَامٌ; وَلَدٌ and أَوْلَادٌ; بِنْتٌ and بَنَاتٌ; بَيْتٌ and بُيُوتٌ; كَلْبٌ and كِلَابٌ; قِطٌّ and قِطَطٌ; طَائِرٌ and طُيُورٌ.\n\nAfter the numbers three to ten, use the plural: ثَلَاثَةُ طُيُورٍ, \"three birds\".",
+  "lamp": "قِطَّتَانِ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000952",
+      "w-000953",
+      "w-000954",
+      "w-000955",
+      "w-000956",
+      "w-000957",
+      "w-000958",
+      "w-000959",
+      "w-000960",
+      "w-000961"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001184",
+      "ar": "عِنْدِي كِتَابٌ وَاحِدٌ. عِنْدَ سَامِي كِتَابَانِ.",
+      "plain": "عندي كتاب واحد. عند سامي كتابان.",
+      "en": [
+        "I have one book. Sami has two books."
+      ],
+      "words": [
+        "w-000037",
+        "w-000101",
+        "w-000288",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001185",
+      "ar": "فِي الْبَيْتِ قِطَّتَانِ صَغِيرَتَانِ.",
+      "plain": "في البيت قطتان صغيرتان.",
+      "en": [
+        "In the house are two small cats."
+      ],
+      "words": [
+        "w-000110",
+        "w-000125",
+        "w-000150",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001186",
+      "ar": "رَأَيْتُ قِطَّتَيْنِ فِي الْحَدِيقَةِ.",
+      "plain": "رأيت قطتين في الحديقة.",
+      "en": [
+        "I saw two cats in the garden."
+      ],
+      "words": [
+        "w-000431",
+        "w-000150",
+        "w-000110",
+        "w-000153"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001187",
+      "ar": "لِلْعُصْفُورِ جَنَاحَانِ وَذَيْلٌ قَصِيرٌ.",
+      "plain": "للعصفور جناحان وذيل قصير.",
+      "en": [
+        "The little bird has two wings and a short tail."
+      ],
+      "words": [
+        "w-000952",
+        "w-000958",
+        "w-000959",
+        "w-000236"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001188",
+      "ar": "عَلَى الشَّجَرَةِ ثَلَاثَةُ طُيُورٍ.",
+      "plain": "على الشجرة ثلاثة طيور.",
+      "en": [
+        "On the tree are three birds."
+      ],
+      "words": [
+        "w-000155",
+        "w-000043",
+        "w-000290",
+        "w-000249"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001189",
+      "ar": "فِي الْحَقِيبَةِ خَمْسَةُ كُتُبٍ وَأَرْبَعَةُ أَقْلَامٍ.",
+      "plain": "في الحقيبة خمسة كتب وأربعة أقلام.",
+      "en": [
+        "In the bag are five books and four pens."
+      ],
+      "words": [
+        "w-000110",
+        "w-000272",
+        "w-000292",
+        "w-000011",
+        "w-000291",
+        "w-000052"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001190",
+      "ar": "فِي الْمَدْرَسَةِ مُعَلِّمُونَ وَمُعَلِّمَاتٌ.",
+      "plain": "في المدرسة معلمون ومعلمات.",
+      "en": [
+        "In the school are men teachers and women teachers."
+      ],
+      "words": [
+        "w-000110",
+        "w-000148",
+        "w-000134"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001191",
+      "ar": "الْأَوْلَادُ وَالْبَنَاتُ فِي السَّاحَةِ.",
+      "plain": "الأولاد والبنات في الساحة.",
+      "en": [
+        "The boys and the girls are in the yard."
+      ],
+      "words": [
+        "w-000021",
+        "w-000015",
+        "w-000110",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001192",
+      "ar": "فِي الشَّارِعِ بُيُوتٌ كَثِيرَةٌ.",
+      "plain": "في الشارع بيوت كثيرة.",
+      "en": [
+        "In the street are many houses."
+      ],
+      "words": [
+        "w-000110",
+        "w-000340",
+        "w-000125",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001193",
+      "ar": "لِلْجَارِ كَلْبَانِ كَبِيرَانِ.",
+      "plain": "للجار كلبان كبيران.",
+      "en": [
+        "The neighbour has two big dogs."
+      ],
+      "words": [
+        "w-000323",
+        "w-000016",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001194",
+      "ar": "فِي الْمَزْرَعَةِ حَيَوَانَاتٌ كَثِيرَةٌ: كِلَابٌ وَقِطَطٌ وَأَرَانِبُ.",
+      "plain": "في المزرعة حيوانات كثيرة: كلاب وقطط وأرانب.",
+      "en": [
+        "On the farm are many animals: dogs, cats and rabbits."
+      ],
+      "words": [
+        "w-000110",
+        "w-000250",
+        "w-000244",
+        "w-000473",
+        "w-000016",
+        "w-000133",
+        "w-000046"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001195",
+      "ar": "فِي الْقَفَصِ عُصْفُورٌ أَصْفَرُ.",
+      "plain": "في القفص عصفور أصفر.",
+      "en": [
+        "In the cage is a small yellow bird."
+      ],
+      "words": [
+        "w-000110",
+        "w-000956",
+        "w-000952",
+        "w-000255"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001196",
+      "ar": "فِي الْعُشِّ ثَلَاثَةُ عَصَافِيرَ صَغِيرَةٍ.",
+      "plain": "في العش ثلاثة عصافير صغيرة.",
+      "en": [
+        "In the nest are three little birds."
+      ],
+      "words": [
+        "w-000110",
+        "w-000957",
+        "w-000290",
+        "w-000952",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001197",
+      "ar": "الْفَرَاشَةُ عَلَى الزَّهْرَةِ وَالنَّحْلَةُ بِجَانِبِهَا.",
+      "plain": "الفراشة على الزهرة والنحلة بجانبها.",
+      "en": [
+        "The butterfly is on the flower and the bee is beside it."
+      ],
+      "words": [
+        "w-000953",
+        "w-000155",
+        "w-000096",
+        "w-000954",
+        "w-000264"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001198",
+      "ar": "فِي الْبِرْكَةِ بَطَّتَانِ.",
+      "plain": "في البركة بطتان.",
+      "en": [
+        "In the pool are two ducks."
+      ],
+      "words": [
+        "w-000110",
+        "w-000827",
+        "w-000955"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001199",
+      "ar": "تَعُدُّ مَهَا الطُّيُورَ: وَاحِدٌ، اثْنَانِ، ثَلَاثَةٌ!",
+      "plain": "تعد مها الطيور: واحد، اثنان، ثلاثة!",
+      "en": [
+        "Maha counts the birds: one, two, three!"
+      ],
+      "words": [
+        "w-000581",
+        "w-000106",
+        "w-000249",
+        "w-000288",
+        "w-000289",
+        "w-000290"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001200",
+      "ar": "تُطْعِمُ لَيْلَى الْقِطَطَ كُلَّ صَبَاحٍ.",
+      "plain": "تطعم ليلى القطط كل صباح.",
+      "en": [
+        "Layla feeds the cats every morning."
+      ],
+      "words": [
+        "w-000961",
+        "w-000160",
+        "w-000133",
+        "w-000358",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001201",
+      "ar": "مَنْ هُمَا؟ هُمَا صَدِيقَانِ مِنَ الْمَدْرَسَةِ.",
+      "plain": "من هما؟ هما صديقان من المدرسة.",
+      "en": [
+        "Who are those two? They are two friends from school."
+      ],
+      "words": [
+        "w-000235",
+        "w-000960",
+        "w-000186",
+        "w-000018",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001202",
+      "ar": "لِلْبَيْتِ بَابَانِ وَسِتُّ نَوَافِذَ.",
+      "plain": "للبيت بابان وست نوافذ.",
+      "en": [
+        "The house has two doors and six windows."
+      ],
+      "words": [
+        "w-000125",
+        "w-000100",
+        "w-000293",
+        "w-000224"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001203",
+      "ar": "لِلْأَرْنَبِ أُذُنَانِ طَوِيلَتَانِ.",
+      "plain": "للأرنب أذنان طويلتان.",
+      "en": [
+        "The rabbit has two long ears."
+      ],
+      "words": [
+        "w-000046",
+        "w-000783",
+        "w-000191"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001204",
+      "ar": "لِي عَيْنَانِ وَيَدَانِ.",
+      "plain": "لي عينان ويدان.",
+      "en": [
+        "I have two eyes and two hands."
+      ],
+      "words": [
+        "w-000381",
+        "w-000129",
+        "w-000034"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001205",
+      "ar": "عَدَّ سَامِي الْبُيُوتَ فِي الشَّارِعِ.",
+      "plain": "عد سامي البيوت في الشارع.",
+      "en": [
+        "Sami counted the houses in the street."
+      ],
+      "words": [
+        "w-000581",
+        "w-000112",
+        "w-000125",
+        "w-000110",
+        "w-000340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001206",
+      "ar": "أَطْعَمَتِ الْجَدَّةُ الدَّجَاجَةَ.",
+      "plain": "أطعمت الجدة الدجاجة.",
+      "en": [
+        "The grandmother fed the hen."
+      ],
+      "words": [
+        "w-000961",
+        "w-000154",
+        "w-000247"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001207",
+      "ar": "فِي حَدِيقَةِ الْجَدَّةِ شَجَرَةٌ كَبِيرَةٌ. عَلَى الشَّجَرَةِ عُشٌّ، وَفِي الْعُشِّ ثَلَاثَةُ طُيُورٍ صَغِيرَةٍ.",
+      "plain": "في حديقة الجدة شجرة كبيرة. على الشجرة عش، وفي العش ثلاثة طيور صغيرة.",
+      "en": [
+        "In the grandmother's garden is a big tree. On the tree is a nest, and in the nest are three little birds."
+      ],
+      "words": [
+        "w-000110",
+        "w-000153",
+        "w-000154",
+        "w-000043",
+        "w-000107",
+        "w-000155",
+        "w-000957",
+        "w-000290",
+        "w-000249",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001208",
+      "ar": "تَحْتَ الشَّجَرَةِ قِطَّتَانِ: قِطَّةٌ سَوْدَاءُ وَقِطَّةٌ بَيْضَاءُ.",
+      "plain": "تحت الشجرة قطتان: قطة سوداء وقطة بيضاء.",
+      "en": [
+        "Under the tree are two cats: a black cat and a white cat."
+      ],
+      "words": [
+        "w-000262",
+        "w-000043",
+        "w-000150",
+        "w-000256",
+        "w-000084"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001209",
+      "ar": "تَنْظُرُ الْقِطَّتَانِ إِلَى الْعُشِّ. هُمَا جَائِعَتَانِ!",
+      "plain": "تنظر القطتان إلى العش. هما جائعتان!",
+      "en": [
+        "The two cats look at the nest. They are hungry!"
+      ],
+      "words": [
+        "w-000088",
+        "w-000150",
+        "w-000161",
+        "w-000957",
+        "w-000960",
+        "w-000534"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001210",
+      "ar": "تَقُولُ مَهَا: لَا، لَا! الطُّيُورُ لَيْسَتْ طَعَامًا!",
+      "plain": "تقول مها: لا، لا! الطيور ليست طعاما!",
+      "en": [
+        "Maha says: no, no! The birds are not food!"
+      ],
+      "words": [
+        "w-000115",
+        "w-000106",
+        "w-000175",
+        "w-000249",
+        "w-000382",
+        "w-000143"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001211",
+      "ar": "تَذْهَبُ مَهَا إِلَى الْمَطْبَخِ وَتَرْجِعُ بِصَحْنَيْنِ مِنَ الْحَلِيبِ.",
+      "plain": "تذهب مها إلى المطبخ وترجع بصحنين من الحليب.",
+      "en": [
+        "Maha goes to the kitchen and comes back with two dishes of milk."
+      ],
+      "words": [
+        "w-000064",
+        "w-000106",
+        "w-000161",
+        "w-000092",
+        "w-000302",
+        "w-000477",
+        "w-000018",
+        "w-000313"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001212",
+      "ar": "تَشْرَبُ الْقِطَّتَانِ الْحَلِيبَ، ثُمَّ تَنَامُ الْقِطَّتَانِ فِي الشَّمْسِ.",
+      "plain": "تشرب القطتان الحليب، ثم تنام القطتان في الشمس.",
+      "en": [
+        "The two cats drink the milk, then the two cats sleep in the sun."
+      ],
+      "words": [
+        "w-000042",
+        "w-000150",
+        "w-000313",
+        "w-000189",
+        "w-000103",
+        "w-000110",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001213",
+      "ar": "الْآنَ تَعُدُّ مَهَا الطُّيُورَ: وَاحِدٌ، اثْنَانِ. أَيْنَ الطَّائِرُ الثَّالِثُ؟",
+      "plain": "الآن تعد مها الطيور: واحد، اثنان. أين الطائر الثالث؟",
+      "en": [
+        "Now Maha counts the birds: one, two. Where is the third bird?"
+      ],
+      "words": [
+        "w-000183",
+        "w-000581",
+        "w-000106",
+        "w-000249",
+        "w-000288",
+        "w-000289",
+        "w-000261",
+        "w-000692"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001214",
+      "ar": "تَبْحَثُ مَهَا تَحْتَ الشَّجَرَةِ وَخَلْفَ الْبَابِ.",
+      "plain": "تبحث مها تحت الشجرة وخلف الباب.",
+      "en": [
+        "Maha looks under the tree and behind the door."
+      ],
+      "words": [
+        "w-000384",
+        "w-000106",
+        "w-000262",
+        "w-000043",
+        "w-000185",
+        "w-000100"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001215",
+      "ar": "ثُمَّ تَضْحَكُ: الطَّائِرُ الثَّالِثُ عَلَى ظَهْرِ الْقِطَّةِ الْبَيْضَاءِ!",
+      "plain": "ثم تضحك: الطائر الثالث على ظهر القطة البيضاء!",
+      "en": [
+        "Then she laughs: the third bird is on the white cat's back!"
+      ],
+      "words": [
+        "w-000189",
+        "w-000081",
+        "w-000249",
+        "w-000692",
+        "w-000155",
+        "w-000085",
+        "w-000150",
+        "w-000084"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001216",
+      "ar": "الْقِطَّةُ نَائِمَةٌ وَالطَّائِرُ سَعِيدٌ. تَقُولُ مَهَا: الْآنَ هُمَا صَدِيقَانِ.",
+      "plain": "القطة نائمة والطائر سعيد. تقول مها: الآن هما صديقان.",
+      "en": [
+        "The cat is asleep and the bird is happy. Maha says: now they are two friends."
+      ],
+      "words": [
+        "w-000150",
+        "w-000753",
+        "w-000249",
+        "w-000239",
+        "w-000115",
+        "w-000106",
+        "w-000183",
+        "w-000960",
+        "w-000186"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u098.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005259",
+        "x-0005260",
+        "x-0005261",
+        "x-0005262",
+        "x-0005263",
+        "x-0005264",
+        "x-0005265",
+        "x-0005266",
+        "x-0005267",
+        "x-0005268"
+      ]
+    },
+    {
+      "id": "u098.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005269",
+        "x-0005270",
+        "x-0005271",
+        "x-0005272",
+        "x-0005273",
+        "x-0005274",
+        "x-0005275",
+        "x-0005276",
+        "x-0005277",
+        "x-0005278"
+      ]
+    },
+    {
+      "id": "u098.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005279",
+        "x-0005280",
+        "x-0005281",
+        "x-0005282",
+        "x-0005283",
+        "x-0005284",
+        "x-0005285",
+        "x-0005286"
+      ]
+    },
+    {
+      "id": "u098.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005287",
+        "x-0005288",
+        "x-0005289",
+        "x-0005290",
+        "x-0005291",
+        "x-0005292",
+        "x-0005293",
+        "x-0005294"
+      ]
+    },
+    {
+      "id": "u098.5",
+      "title": "Story: Two cats, three birds",
+      "kind": "lesson",
+      "exercises": [
+        "x-0005295",
+        "x-0005296",
+        "x-0005297",
+        "x-0005298",
+        "x-0005299",
+        "x-0005300",
+        "x-0005301",
+        "x-0005302"
+      ]
+    },
+    {
+      "id": "u098.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0005303",
+        "x-0005304",
+        "x-0005305",
+        "x-0005306",
+        "x-0005307",
+        "x-0005308",
+        "x-0005309",
+        "x-0005310",
+        "x-0005311",
+        "x-0005312"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0005259",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000952",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000952",
+        "options": [
+          "small bird",
+          "he stopped",
+          "skirt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005260",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000952",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُصْفُور",
+        "word": "w-000952",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "شَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005261",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000953",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000953",
+        "options": [
+          "butterfly",
+          "rope",
+          "painting"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005262",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000953",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَرَاشَة",
+        "word": "w-000953",
+        "prompt": "meaning",
+        "extra": [
+          "يَ",
+          "أ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005263",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000954",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000954",
+        "options": [
+          "bee",
+          "he watched",
+          "who"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005264",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000954",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَحْلَة",
+        "word": "w-000954",
+        "prompt": "meaning",
+        "extra": [
+          "لٰ",
+          "لَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005265",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000955",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000955",
+        "options": [
+          "duck",
+          "teacher",
+          "this (for a she-word)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005266",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000955",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطَّة",
+        "word": "w-000955",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "نِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005267",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000956",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000956",
+        "options": [
+          "cage",
+          "patience",
+          "grandmother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005268",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000956",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَفَص",
+        "word": "w-000956",
+        "prompt": "meaning",
+        "extra": [
+          "سِ",
+          "فُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005269",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000957",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000957",
+        "options": [
+          "nest",
+          "painting",
+          "Jordan"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005270",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000957",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُشّ",
+        "word": "w-000957",
+        "prompt": "meaning",
+        "extra": [
+          "بِ",
+          "عَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005271",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000958",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000958",
+        "options": [
+          "wing",
+          "between",
+          "noon (and the noon prayer)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005272",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000958",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَنَاح",
+        "word": "w-000958",
+        "prompt": "meaning",
+        "extra": [
+          "دً",
+          "ثُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005273",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000959",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000959",
+        "options": [
+          "tail",
+          "mark",
+          "station"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005274",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000959",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذَيْل",
+        "word": "w-000959",
+        "prompt": "meaning",
+        "extra": [
+          "لً",
+          "ه"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005275",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000960",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000960",
+        "options": [
+          "they (two)",
+          "sandwich",
+          "he plays"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005276",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000960",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هُمَا",
+        "word": "w-000960",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "جُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005277",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000961",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000961",
+        "options": [
+          "he fed",
+          "minaret",
+          "south"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005278",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000961",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَطْعَمَ",
+        "word": "w-000961",
+        "prompt": "meaning",
+        "extra": [
+          "جِ",
+          "وَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005279",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001184",
+        "options": [
+          "I have one book. Sami has two books.",
+          "The house has two doors and six windows.",
+          "In the school are men teachers and women teachers."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005280",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001185",
+        "options": [
+          "In the house are two small cats.",
+          "The boys and the girls are in the yard.",
+          "The little bird has two wings and a short tail."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005281",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000431",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001186",
+        "options": [
+          "I saw two cats in the garden.",
+          "In the bag are five books and four pens.",
+          "The grandmother fed the hen."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005282",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000952",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001187",
+        "options": [
+          "The little bird has two wings and a short tail.",
+          "The grandmother fed the hen.",
+          "I saw two cats in the garden."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005283",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001188",
+        "options": [
+          "On the tree are three birds.",
+          "In the school are men teachers and women teachers.",
+          "The house has two doors and six windows."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005284",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001189",
+        "options": [
+          "In the bag are five books and four pens.",
+          "In the street are many houses.",
+          "In the school are men teachers and women teachers."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005285",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001190",
+        "options": [
+          "In the school are men teachers and women teachers.",
+          "The little bird has two wings and a short tail.",
+          "In the nest are three little birds."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005286",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001191",
+        "options": [
+          "The boys and the girls are in the yard.",
+          "In the house are two small cats.",
+          "In the cage is a small yellow bird."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005287",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001184"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005288",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001185"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005289",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000431",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001186"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005290",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000952",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001187"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005291",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000191",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001203",
+        "gap": 2,
+        "options": [
+          "طَوِيلَتَانِ",
+          "رَأَيْتُ",
+          "وَقِطَّةٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005292",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000034",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001204",
+        "gap": 2,
+        "options": [
+          "وَيَدَانِ",
+          "خَمْسَةُ",
+          "تَحْتَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005293",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000340",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001205",
+        "gap": 4,
+        "options": [
+          "الشَّارِعِ",
+          "الْآنَ",
+          "وَأَرْبَعَةُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005294",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000961",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001206",
+        "gap": 0,
+        "options": [
+          "أَطْعَمَتِ",
+          "عَلَى",
+          "عِنْدَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005295",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000957",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001207",
+        "options": [
+          "In the grandmother's garden is a big tree. On the tree is a nest, and in the nest are three little birds.",
+          "The two cats drink the milk, then the two cats sleep in the sun.",
+          "Maha goes to the kitchen and comes back with two dishes of milk."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005296",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000262",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001208",
+        "options": [
+          "Under the tree are two cats: a black cat and a white cat.",
+          "Maha looks under the tree and behind the door.",
+          "Maha goes to the kitchen and comes back with two dishes of milk."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005297",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000957",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001209",
+        "options": [
+          "The two cats look at the nest. They are hungry!",
+          "Now Maha counts the birds: one, two. Where is the third bird?",
+          "Under the tree are two cats: a black cat and a white cat."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005298",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000115",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001210",
+        "options": [
+          "Maha says: no, no! The birds are not food!",
+          "Maha looks under the tree and behind the door.",
+          "The two cats look at the nest. They are hungry!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005299",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001207",
+          "s-001208",
+          "s-001209",
+          "s-001210",
+          "s-001211",
+          "s-001212",
+          "s-001213",
+          "s-001214",
+          "s-001215",
+          "s-001216"
+        ],
+        "question": "How many birds are in the nest at the start?",
+        "options": [
+          "Three",
+          "Two",
+          "Five"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005300",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001207",
+          "s-001208",
+          "s-001209",
+          "s-001210",
+          "s-001211",
+          "s-001212",
+          "s-001213",
+          "s-001214",
+          "s-001215",
+          "s-001216"
+        ],
+        "question": "What does Maha bring for the cats?",
+        "options": [
+          "Two dishes of milk",
+          "Two fish",
+          "A basket"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005301",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001207",
+          "s-001208",
+          "s-001209",
+          "s-001210",
+          "s-001211",
+          "s-001212",
+          "s-001213",
+          "s-001214",
+          "s-001215",
+          "s-001216"
+        ],
+        "question": "Where is the third bird?",
+        "options": [
+          "On the white cat's back",
+          "Behind the door",
+          "In the kitchen"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005302",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000037",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001207",
+          "s-001208",
+          "s-001209",
+          "s-001210",
+          "s-001211",
+          "s-001212",
+          "s-001213",
+          "s-001214",
+          "s-001215",
+          "s-001216"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005303",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000864",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000864",
+        "options": [
+          "he travelled",
+          "Egypt",
+          "brother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005304",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000921",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000921",
+        "options": [
+          "tear (from the eye)",
+          "ready",
+          "he switched off"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005305",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000828",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000828",
+        "options": [
+          "restaurant",
+          "Adam (a boy's name)",
+          "come! (to a boy)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005306",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000846",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000846",
+        "options": [
+          "he passed",
+          "June",
+          "really"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005307",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000206",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000891",
+        "options": [
+          "We write the homework before dinner.",
+          "Travel by train is comfortable.",
+          "The child is afraid of the dark."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005308",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001055",
+        "options": [
+          "Turn right at the traffic light.",
+          "I am happy because I am with the family.",
+          "The grandfather said: I like all the seasons, because every season has a gift."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005309",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000918",
+        "options": [
+          "At eight o'clock we put on our pyjamas and clean our teeth.",
+          "I make the bed and get the bag ready.",
+          "Do you wash your face in the morning?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005310",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000866",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَوَقَّفَ",
+        "word": "w-000866",
+        "prompt": "meaning",
+        "extra": [
+          "ؤْ",
+          "زِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005311",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000755",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَسْنَان",
+        "word": "w-000755",
+        "prompt": "meaning",
+        "extra": [
+          "ضِ",
+          "عً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0005312",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000771",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضَوْء",
+        "word": "w-000771",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "يَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

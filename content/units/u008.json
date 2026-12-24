@@ -1,0 +1,1456 @@
+{
+  "id": "u008",
+  "section": 1,
+  "title": "Waw and jim",
+  "goal": "Hear and recognise و and ج in longer words.",
+  "guide": "و has a small round head and a tail that dips below the line. Here it makes the sound \"w\". It never joins to the letter after it.\n\nج has a flat top stroke and one dot underneath. At the end of a word it has a large round belly below the line. It sounds like the j in \"jam\".\n\nو has a second job as a long vowel. You will learn that in a later section.",
+  "teaches": {
+    "letters": [
+      "l-waw",
+      "l-jim"
+    ],
+    "marks": [],
+    "words": [
+      "w-000021",
+      "w-000022",
+      "w-000023",
+      "w-000024",
+      "w-000025",
+      "w-000026",
+      "w-000027"
+    ]
+  },
+  "syllables": [
+    {
+      "id": "y-00016",
+      "ar": "وَ",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "y-00017",
+      "ar": "جَ",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u008.1",
+      "title": "Meet و",
+      "kind": "lesson",
+      "exercises": [
+        "x-0000240",
+        "x-0000241",
+        "x-0000242",
+        "x-0000243",
+        "x-0000244",
+        "x-0000245",
+        "x-0000246",
+        "x-0000247"
+      ]
+    },
+    {
+      "id": "u008.2",
+      "title": "Meet ج",
+      "kind": "lesson",
+      "exercises": [
+        "x-0000248",
+        "x-0000249",
+        "x-0000250",
+        "x-0000251",
+        "x-0000252",
+        "x-0000253",
+        "x-0000254",
+        "x-0000255"
+      ]
+    },
+    {
+      "id": "u008.3",
+      "title": "Words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0000256",
+        "x-0000257",
+        "x-0000258",
+        "x-0000259",
+        "x-0000260",
+        "x-0000261",
+        "x-0000262",
+        "x-0000263",
+        "x-0000264"
+      ]
+    },
+    {
+      "id": "u008.4",
+      "title": "More words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0000265",
+        "x-0000266",
+        "x-0000267",
+        "x-0000268",
+        "x-0000269",
+        "x-0000270",
+        "x-0000271"
+      ]
+    },
+    {
+      "id": "u008.5",
+      "title": "Practice sounds",
+      "kind": "lesson",
+      "exercises": [
+        "x-0000272",
+        "x-0000273",
+        "x-0000274",
+        "x-0000275",
+        "x-0000276",
+        "x-0000277",
+        "x-0000278",
+        "x-0000279",
+        "x-0000280",
+        "x-0000281"
+      ]
+    },
+    {
+      "id": "u008.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0000240",
+        "x-0000241",
+        "x-0000242",
+        "x-0000243",
+        "x-0000244",
+        "x-0000245",
+        "x-0000246",
+        "x-0000247",
+        "x-0000248",
+        "x-0000249",
+        "x-0000250",
+        "x-0000251",
+        "x-0000252",
+        "x-0000253",
+        "x-0000254",
+        "x-0000255",
+        "x-0000256",
+        "x-0000257",
+        "x-0000258",
+        "x-0000259",
+        "x-0000260",
+        "x-0000261",
+        "x-0000262",
+        "x-0000263",
+        "x-0000264",
+        "x-0000265",
+        "x-0000266",
+        "x-0000267",
+        "x-0000268",
+        "x-0000269",
+        "x-0000270",
+        "x-0000271",
+        "x-0000272",
+        "x-0000273",
+        "x-0000274",
+        "x-0000275",
+        "x-0000276",
+        "x-0000277",
+        "x-0000278",
+        "x-0000279",
+        "x-0000280",
+        "x-0000281"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0000240",
+      "type": "hear-choose-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "sound"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "audio": "l-waw",
+        "options": [
+          "و",
+          "ر",
+          "د"
+        ],
+        "optionItems": [
+          "l-waw",
+          "l-ra",
+          "l-dal"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000241",
+      "type": "trace",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "glyph": "و"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000242",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "وَمُكُ",
+        "target": "و",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000243",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "جَوِكَ",
+        "target": "و",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000244",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "كُسِوَ",
+        "target": "و",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000245",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "و",
+          "َ"
+        ],
+        "options": [
+          "وَ",
+          "رَ",
+          "و"
+        ],
+        "answer": 0,
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000246",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "و",
+          "ِ"
+        ],
+        "options": [
+          "وِ",
+          "وَ",
+          "رِ"
+        ],
+        "answer": 0,
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000247",
+      "type": "hear-choose-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "sound"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "audio": "y-00016",
+        "options": [
+          "وَ",
+          "رَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000248",
+      "type": "hear-choose-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "sound"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "audio": "l-jim",
+        "options": [
+          "ج",
+          "و",
+          "د"
+        ],
+        "optionItems": [
+          "l-jim",
+          "l-waw",
+          "l-dal"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000249",
+      "type": "trace",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "glyph": "ج"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000250",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "جِكِلَ",
+        "target": "ج",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000251",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "كِجَتُ",
+        "target": "ج",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000252",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "نِسِج",
+        "target": "ج",
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000253",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "ج",
+          "َ"
+        ],
+        "options": [
+          "جَ",
+          "وَ",
+          "ج"
+        ],
+        "answer": 0,
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000254",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "ج",
+          "ِ"
+        ],
+        "options": [
+          "جِ",
+          "جَ",
+          "وِ"
+        ],
+        "answer": 0,
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000255",
+      "type": "hear-choose-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "sound"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "audio": "y-00017",
+        "options": [
+          "جَ",
+          "وَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000256",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "وَ",
+          "لَ",
+          "د"
+        ],
+        "options": [
+          "وَلَد",
+          "وِلَد",
+          "وَلَت"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000257",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000021",
+        "options": [
+          "boy",
+          "he studied",
+          "he rode",
+          "he found"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000258",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000022",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "جَ",
+          "بَ",
+          "ل"
+        ],
+        "options": [
+          "جَبَل",
+          "جِبَل",
+          "جَبَت"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000259",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000022",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000022",
+        "options": [
+          "mountain",
+          "from",
+          "he broke",
+          "he lived (somewhere)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000260",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000023",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "رَ",
+          "جُ",
+          "ل"
+        ],
+        "options": [
+          "رَجُل",
+          "رِجُل",
+          "رَجُم"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000261",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000023",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000023",
+        "options": [
+          "man",
+          "hail",
+          "from",
+          "he studied"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000262",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000024",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "جَ",
+          "لَ",
+          "سَ"
+        ],
+        "options": [
+          "جَلَسَ",
+          "جِلَسَ",
+          "جَلَنَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000263",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000024",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000024",
+        "options": [
+          "he sat",
+          "girl",
+          "dog",
+          "he studied"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000264",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "وَلَد",
+        "target": "و",
+        "word": "w-000021"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000265",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000025",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "وَ",
+          "جَ",
+          "دَ"
+        ],
+        "options": [
+          "وَجَدَ",
+          "وِجَدَ",
+          "وَجَلَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000266",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000025",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000025",
+        "options": [
+          "he found",
+          "from",
+          "hail",
+          "books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000267",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000026",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "وَ",
+          "رْ",
+          "د"
+        ],
+        "options": [
+          "وَرْد",
+          "وِرْد",
+          "وَرْب"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000268",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000026",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000026",
+        "options": [
+          "roses",
+          "he left behind",
+          "he wrote",
+          "he sat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000269",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000027",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "جِ",
+          "سْ",
+          "م"
+        ],
+        "options": [
+          "جِسْم",
+          "جَسْم",
+          "جِسْن"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000270",
+      "type": "read-choose-meaning",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000027",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000027",
+        "options": [
+          "body",
+          "boy",
+          "he rode",
+          "I was"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000271",
+      "type": "spot-letter",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "text": "وَجَدَ",
+        "target": "و",
+        "word": "w-000025"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000272",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "l-waw",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَبَوُ",
+        "prompt": "letters",
+        "extra": [
+          "مِ"
+        ],
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000273",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جِسُوَ",
+        "prompt": "letters",
+        "extra": [
+          "جَ"
+        ],
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000274",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "l-jim",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَوُسَ",
+        "prompt": "letters",
+        "extra": [
+          "نُ"
+        ],
+        "practice": true
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000275",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000021",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَلَد",
+        "word": "w-000021",
+        "prompt": "meaning",
+        "extra": [
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000276",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000022",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَبَل",
+        "word": "w-000022",
+        "prompt": "meaning",
+        "extra": [
+          "مُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000277",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000023",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَجُل",
+        "word": "w-000023",
+        "prompt": "meaning",
+        "extra": [
+          "تِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000278",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000024",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَلَسَ",
+        "word": "w-000024",
+        "prompt": "meaning",
+        "extra": [
+          "كِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000279",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000025",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَجَدَ",
+        "word": "w-000025",
+        "prompt": "meaning",
+        "extra": [
+          "نِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000280",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000026",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَرْد",
+        "word": "w-000026",
+        "prompt": "meaning",
+        "extra": [
+          "لِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0000281",
+      "type": "build-word",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000027",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جِسْم",
+        "word": "w-000027",
+        "prompt": "meaning",
+        "extra": [
+          "كُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

@@ -1,0 +1,3185 @@
+{
+  "id": "u071",
+  "section": 4,
+  "title": "Describing food",
+  "goal": "Name fruit and vegetables and say what they are like.",
+  "guide": "A describing word comes after its noun and copies it. If the noun is a she-word, the describing word takes ة: خُبْزٌ طَازَجٌ, \"fresh bread\", but فَاكِهَةٌ طَازَجَةٌ, \"fresh fruit\". If the noun has ال, the describing word has ال too: الْفَاكِهَةُ الطَّازَجَةُ, \"the fresh fruit\". It copies the ending as well: اشْتَرَتْ فَاكِهَةً طَازَجَةً.\n\nWithout ال on the describing word you have a whole sentence: الْفَاكِهَةُ طَازَجَةٌ, \"the fruit is fresh\".\n\nMost fruit names mean the fruit in general: تُفَّاحٌ is \"apples\". Add ة for just one: تُفَّاحَةٌ, \"an apple\"; بُرْتُقَالَةٌ, \"an orange\"; بِطِّيخَةٌ, \"a watermelon\".\n\nThree colours have a she-form of their own: أَحْمَرُ becomes حَمْرَاءُ, أَخْضَرُ becomes خَضْرَاءُ and أَصْفَرُ becomes صَفْرَاءُ. So: تُفَّاحَةٌ حَمْرَاءُ, \"a red apple\".",
+  "lamp": "طَازَجٌ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000501",
+      "w-000502",
+      "w-000503",
+      "w-000504",
+      "w-000505",
+      "w-000506",
+      "w-000507",
+      "w-000508",
+      "w-000509",
+      "w-000510",
+      "w-000511",
+      "w-000512",
+      "w-000513",
+      "w-000514",
+      "w-000515",
+      "w-000516",
+      "w-000517",
+      "w-000518",
+      "w-000519",
+      "w-000520",
+      "w-000521",
+      "w-000522"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000471",
+      "ar": "الْمَوْزُ أَصْفَرُ وَحُلْوٌ.",
+      "plain": "الموز أصفر وحلو.",
+      "en": [
+        "Bananas are yellow and sweet."
+      ],
+      "words": [
+        "w-000501",
+        "w-000255",
+        "w-000517"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000472",
+      "ar": "اللَّيْمُونُ حَامِضٌ.",
+      "plain": "الليمون حامض.",
+      "en": [
+        "Lemons are sour."
+      ],
+      "words": [
+        "w-000505",
+        "w-000518"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000473",
+      "ar": "هٰذِهِ تُفَّاحَةٌ حَمْرَاءُ.",
+      "plain": "هذه تفاحة حمراء.",
+      "en": [
+        "This is a red apple."
+      ],
+      "words": [
+        "w-000198",
+        "w-000311",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000474",
+      "ar": "هٰذَا عِنَبٌ أَخْضَرُ.",
+      "plain": "هذا عنب أخضر.",
+      "en": [
+        "These are green grapes."
+      ],
+      "words": [
+        "w-000197",
+        "w-000503",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000475",
+      "ar": "الْبِطِّيخُ كَبِيرٌ وَثَقِيلٌ.",
+      "plain": "البطيخ كبير وثقيل.",
+      "en": [
+        "Watermelon is big and heavy."
+      ],
+      "words": [
+        "w-000504",
+        "w-000107",
+        "w-000277"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000476",
+      "ar": "التَّمْرُ حُلْوٌ جِدًّا.",
+      "plain": "التمر حلو جدا.",
+      "en": [
+        "Dates are very sweet."
+      ],
+      "words": [
+        "w-000506",
+        "w-000517",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000477",
+      "ar": "الْفَاكِهَةُ الطَّازَجَةُ لَذِيذَةٌ.",
+      "plain": "الفاكهة الطازجة لذيذة.",
+      "en": [
+        "Fresh fruit is delicious."
+      ],
+      "words": [
+        "w-000515",
+        "w-000516",
+        "w-000315"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000478",
+      "ar": "الْخُبْزُ الطَّازَجُ سَاخِنٌ.",
+      "plain": "الخبز الطازج ساخن.",
+      "en": [
+        "The fresh bread is hot."
+      ],
+      "words": [
+        "w-000057",
+        "w-000516",
+        "w-000493"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000479",
+      "ar": "هٰذَا الْبُرْتُقَالُ نَاضِجٌ وَذٰلِكَ التِّينُ لَيْسَ نَاضِجًا.",
+      "plain": "هذا البرتقال ناضج وذلك التين ليس ناضجا.",
+      "en": [
+        "These oranges are ripe and those figs are not ripe."
+      ],
+      "words": [
+        "w-000197",
+        "w-000502",
+        "w-000519",
+        "w-000199",
+        "w-000508",
+        "w-000382"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000480",
+      "ar": "اشْتَرَى الْوَالِدُ جَزَرًا وَخِيَارًا وَخَسًّا.",
+      "plain": "اشترى الوالد جزرا وخيارا وخسا.",
+      "en": [
+        "The father bought carrots, cucumbers and lettuce."
+      ],
+      "words": [
+        "w-000521",
+        "w-000233",
+        "w-000509",
+        "w-000510",
+        "w-000511"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000481",
+      "ar": "بَاعَ الْبَائِعُ الرُّمَّانَ.",
+      "plain": "باع البائع الرمان.",
+      "en": [
+        "The seller sold the pomegranates."
+      ],
+      "words": [
+        "w-000522",
+        "w-000336",
+        "w-000507"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000482",
+      "ar": "فِي السَّلَّةِ بَطَاطَا وَثُومٌ وَبَصَلٌ.",
+      "plain": "في السلة بطاطا وثوم وبصل.",
+      "en": [
+        "In the basket are potatoes, garlic and onions."
+      ],
+      "words": [
+        "w-000110",
+        "w-000439",
+        "w-000513",
+        "w-000512",
+        "w-000491"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000483",
+      "ar": "الطَّمَاطِمُ فِي الْكِيسِ.",
+      "plain": "الطماطم في الكيس.",
+      "en": [
+        "The tomatoes are in the bag."
+      ],
+      "words": [
+        "w-000514",
+        "w-000110",
+        "w-000465"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000484",
+      "ar": "الْخِيَارُ رَخِيصٌ الْيَوْمَ.",
+      "plain": "الخيار رخيص اليوم.",
+      "en": [
+        "Cucumbers are cheap today."
+      ],
+      "words": [
+        "w-000510",
+        "w-000520",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000485",
+      "ar": "اشْتَرَتِ الْأُمُّ فَاكِهَةً طَازَجَةً.",
+      "plain": "اشترت الأم فاكهة طازجة.",
+      "en": [
+        "The mother bought fresh fruit."
+      ],
+      "words": [
+        "w-000521",
+        "w-000131",
+        "w-000515",
+        "w-000516"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000486",
+      "ar": "الْجَزَرُ حُلْوٌ وَاللَّيْمُونُ حَامِضٌ.",
+      "plain": "الجزر حلو والليمون حامض.",
+      "en": [
+        "Carrots are sweet and lemons are sour."
+      ],
+      "words": [
+        "w-000509",
+        "w-000517",
+        "w-000505",
+        "w-000518"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000487",
+      "ar": "ذَهَبَتْ لَيْلَى مَعَ الْأُمِّ إِلَى بَائِعِ الْخُضَارِ.",
+      "plain": "ذهبت ليلى مع الأم إلى بائع الخضار.",
+      "en": [
+        "Layla went with the mother to the greengrocer."
+      ],
+      "words": [
+        "w-000064",
+        "w-000160",
+        "w-000036",
+        "w-000131",
+        "w-000161",
+        "w-000336",
+        "w-000310"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000488",
+      "ar": "قَالَ الْبَائِعُ: أَهْلًا! عِنْدِي الْيَوْمَ فَاكِهَةٌ طَازَجَةٌ.",
+      "plain": "قال البائع: أهلا! عندي اليوم فاكهة طازجة.",
+      "en": [
+        "The seller said: hello! Today I have fresh fruit."
+      ],
+      "words": [
+        "w-000104",
+        "w-000336",
+        "w-000180",
+        "w-000037",
+        "w-000040",
+        "w-000515",
+        "w-000516"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000489",
+      "ar": "سَأَلَتِ الْأُمُّ: هَلِ الْبُرْتُقَالُ حُلْوٌ؟",
+      "plain": "سألت الأم: هل البرتقال حلو؟",
+      "en": [
+        "The mother asked: are the oranges sweet?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000131",
+        "w-000266",
+        "w-000502",
+        "w-000517"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000490",
+      "ar": "قَالَ الْبَائِعُ: نَعَمْ، هُوَ حُلْوٌ وَنَاضِجٌ. تَفَضَّلِي!",
+      "plain": "قال البائع: نعم، هو حلو وناضج. تفضلي!",
+      "en": [
+        "The seller said: yes, they are sweet and ripe. Here you are!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000336",
+        "w-000213",
+        "w-000032",
+        "w-000517",
+        "w-000519",
+        "w-000432"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000491",
+      "ar": "ذَاقَتْ لَيْلَى بُرْتُقَالَةً. قَالَتْ: لَذِيذَةٌ!",
+      "plain": "ذاقت ليلى برتقالة. قالت: لذيذة!",
+      "en": [
+        "Layla tasted an orange. She said: delicious!"
+      ],
+      "words": [
+        "w-000497",
+        "w-000160",
+        "w-000502",
+        "w-000104",
+        "w-000315"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000492",
+      "ar": "اشْتَرَتِ الْأُمُّ بُرْتُقَالًا وَمَوْزًا وَعِنَبًا أَخْضَرَ.",
+      "plain": "اشترت الأم برتقالا وموزا وعنبا أخضر.",
+      "en": [
+        "The mother bought oranges, bananas and green grapes."
+      ],
+      "words": [
+        "w-000521",
+        "w-000131",
+        "w-000502",
+        "w-000501",
+        "w-000503",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000493",
+      "ar": "ثُمَّ اشْتَرَتْ جَزَرًا وَخِيَارًا وَطَمَاطِمَ.",
+      "plain": "ثم اشترت جزرا وخيارا وطماطم.",
+      "en": [
+        "Then she bought carrots, cucumbers and tomatoes."
+      ],
+      "words": [
+        "w-000189",
+        "w-000521",
+        "w-000509",
+        "w-000510",
+        "w-000514"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000494",
+      "ar": "رَأَتْ لَيْلَى بِطِّيخَةً كَبِيرَةً. قَالَتْ: هٰذِهِ الْبِطِّيخَةُ ثَقِيلَةٌ جِدًّا!",
+      "plain": "رأت ليلى بطيخة كبيرة. قالت: هذه البطيخة ثقيلة جدا!",
+      "en": [
+        "Layla saw a big watermelon. She said: this watermelon is very heavy!"
+      ],
+      "words": [
+        "w-000431",
+        "w-000160",
+        "w-000504",
+        "w-000107",
+        "w-000104",
+        "w-000198",
+        "w-000277",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000495",
+      "ar": "ضَحِكَ الْبَائِعُ وَحَمَلَ الْبِطِّيخَةَ إِلَى السَّيَّارَةِ.",
+      "plain": "ضحك البائع وحمل البطيخة إلى السيارة.",
+      "en": [
+        "The seller laughed and carried the watermelon to the car."
+      ],
+      "words": [
+        "w-000081",
+        "w-000336",
+        "w-000468",
+        "w-000504",
+        "w-000161",
+        "w-000149"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u071.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003390",
+        "x-0003391",
+        "x-0003392",
+        "x-0003393",
+        "x-0003394",
+        "x-0003395",
+        "x-0003396",
+        "x-0003397",
+        "x-0003398"
+      ]
+    },
+    {
+      "id": "u071.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003399",
+        "x-0003400",
+        "x-0003401",
+        "x-0003402",
+        "x-0003403",
+        "x-0003404",
+        "x-0003405",
+        "x-0003406",
+        "x-0003407"
+      ]
+    },
+    {
+      "id": "u071.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003408",
+        "x-0003409",
+        "x-0003410",
+        "x-0003411",
+        "x-0003412",
+        "x-0003413",
+        "x-0003414",
+        "x-0003415",
+        "x-0003416"
+      ]
+    },
+    {
+      "id": "u071.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003417",
+        "x-0003418",
+        "x-0003419",
+        "x-0003420",
+        "x-0003421",
+        "x-0003422",
+        "x-0003423",
+        "x-0003424",
+        "x-0003425"
+      ]
+    },
+    {
+      "id": "u071.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003426",
+        "x-0003427",
+        "x-0003428",
+        "x-0003429",
+        "x-0003430",
+        "x-0003431",
+        "x-0003432",
+        "x-0003433"
+      ]
+    },
+    {
+      "id": "u071.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003434",
+        "x-0003435",
+        "x-0003436",
+        "x-0003437",
+        "x-0003438",
+        "x-0003439",
+        "x-0003440",
+        "x-0003441"
+      ]
+    },
+    {
+      "id": "u071.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003442",
+        "x-0003443",
+        "x-0003444",
+        "x-0003445",
+        "x-0003446",
+        "x-0003447",
+        "x-0003448",
+        "x-0003449"
+      ]
+    },
+    {
+      "id": "u071.8",
+      "title": "Story: At the greengrocer",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003450",
+        "x-0003451",
+        "x-0003452",
+        "x-0003453",
+        "x-0003454",
+        "x-0003455",
+        "x-0003456",
+        "x-0003457"
+      ]
+    },
+    {
+      "id": "u071.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0003458",
+        "x-0003459",
+        "x-0003460",
+        "x-0003461",
+        "x-0003462",
+        "x-0003463",
+        "x-0003464",
+        "x-0003465",
+        "x-0003466",
+        "x-0003467"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0003390",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000501",
+        "options": [
+          "bananas",
+          "inside",
+          "he welcomed (with بِ)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003391",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَوْز",
+        "word": "w-000501",
+        "prompt": "meaning",
+        "extra": [
+          "حْ",
+          "سُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003392",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000502",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000502",
+        "options": [
+          "oranges",
+          "aeroplane (with وَرَقِيَّة: a kite)",
+          "mountain"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003393",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000502",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بُرْتُقَال",
+        "word": "w-000502",
+        "prompt": "meaning",
+        "extra": [
+          "طِ",
+          "مِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003394",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000503",
+        "options": [
+          "grapes",
+          "there is",
+          "ring"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003395",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000503",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عِنَب",
+        "word": "w-000503",
+        "prompt": "meaning",
+        "extra": [
+          "طَ",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003396",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000504",
+        "options": [
+          "watermelon",
+          "who",
+          "sad"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003397",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000504",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بِطِّيخ",
+        "word": "w-000504",
+        "prompt": "meaning",
+        "extra": [
+          "بْ",
+          "ث"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003398",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000505",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000505",
+        "options": [
+          "lemons",
+          "street",
+          "ten"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003399",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000505",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَيْمُون",
+        "word": "w-000505",
+        "prompt": "meaning",
+        "extra": [
+          "عً",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003400",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000506",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000506",
+        "options": [
+          "dates",
+          "made of paper",
+          "hello"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003401",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000506",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَمْر",
+        "word": "w-000506",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "دُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003402",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000507",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000507",
+        "options": [
+          "pomegranates",
+          "I",
+          "they"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003403",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000507",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُمَّان",
+        "word": "w-000507",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003404",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000508",
+        "options": [
+          "figs",
+          "cupboard",
+          "aunt (father's sister)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003405",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000508",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تِين",
+        "word": "w-000508",
+        "prompt": "meaning",
+        "extra": [
+          "ءَ",
+          "حْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003406",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000509",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000509",
+        "options": [
+          "carrots",
+          "Palestine",
+          "hat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003407",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000509",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَزَر",
+        "word": "w-000509",
+        "prompt": "meaning",
+        "extra": [
+          "صْ",
+          "بْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003408",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000510",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000510",
+        "options": [
+          "cucumbers",
+          "fire",
+          "eggs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003409",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000510",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خِيَار",
+        "word": "w-000510",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "ح"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003410",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000511",
+        "options": [
+          "lettuce",
+          "market",
+          "knife"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003411",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000511",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَسّ",
+        "word": "w-000511",
+        "prompt": "meaning",
+        "extra": [
+          "ى",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003412",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000512",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000512",
+        "options": [
+          "garlic",
+          "he stopped",
+          "watermelon"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003413",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000512",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثُوم",
+        "word": "w-000512",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "يْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003414",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000513",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000513",
+        "options": [
+          "potatoes",
+          "where",
+          "eggs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003415",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000513",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطَاطَا",
+        "word": "w-000513",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "س"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003416",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000514",
+        "options": [
+          "tomatoes",
+          "street",
+          "outside"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003417",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000514",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَمَاطِم",
+        "word": "w-000514",
+        "prompt": "meaning",
+        "extra": [
+          "كَّ",
+          "ة"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003418",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000515",
+        "options": [
+          "fruit",
+          "maybe",
+          "curtain"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003419",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000515",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَاكِهَة",
+        "word": "w-000515",
+        "prompt": "meaning",
+        "extra": [
+          "ي",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003420",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000516",
+        "options": [
+          "fresh",
+          "he asked",
+          "body"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003421",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000516",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "طَازَج",
+        "word": "w-000516",
+        "prompt": "meaning",
+        "extra": [
+          "فَ",
+          "ثَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003422",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000517",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000517",
+        "options": [
+          "sweet",
+          "rabbit",
+          "visit"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003423",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000517",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حُلْو",
+        "word": "w-000517",
+        "prompt": "meaning",
+        "extra": [
+          "فَّ",
+          "بْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003424",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000518",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000518",
+        "options": [
+          "sour",
+          "on",
+          "vegetables"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003425",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000518",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَامِض",
+        "word": "w-000518",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "ظْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003426",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000519",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000519",
+        "options": [
+          "ripe",
+          "house",
+          "ceiling"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003427",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000519",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَاضِج",
+        "word": "w-000519",
+        "prompt": "meaning",
+        "extra": [
+          "كَّ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003428",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000520",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000520",
+        "options": [
+          "cheap",
+          "clean",
+          "outside"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003429",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000520",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَخِيص",
+        "word": "w-000520",
+        "prompt": "meaning",
+        "extra": [
+          "وِ",
+          "رً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003430",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000521",
+        "options": [
+          "he bought",
+          "family",
+          "happy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003431",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000521",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اشْتَرَى",
+        "word": "w-000521",
+        "prompt": "meaning",
+        "extra": [
+          "طَّ",
+          "هُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003432",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000522",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000522",
+        "options": [
+          "he sold",
+          "student",
+          "snow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003433",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000522",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَاعَ",
+        "word": "w-000522",
+        "prompt": "meaning",
+        "extra": [
+          "قَّ",
+          "زّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003434",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000471",
+        "options": [
+          "Bananas are yellow and sweet.",
+          "Cucumbers are cheap today.",
+          "The tomatoes are in the bag."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003435",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000505",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000472",
+        "options": [
+          "Lemons are sour.",
+          "The fresh bread is hot.",
+          "This is a red apple."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003436",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000473",
+        "options": [
+          "This is a red apple.",
+          "Cucumbers are cheap today.",
+          "The father bought carrots, cucumbers and lettuce."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003437",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000474",
+        "options": [
+          "These are green grapes.",
+          "The tomatoes are in the bag.",
+          "These oranges are ripe and those figs are not ripe."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003438",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000475",
+        "options": [
+          "Watermelon is big and heavy.",
+          "Dates are very sweet.",
+          "Cucumbers are cheap today."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003439",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000506",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000476",
+        "options": [
+          "Dates are very sweet.",
+          "The seller sold the pomegranates.",
+          "The mother bought fresh fruit."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003440",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000477",
+        "options": [
+          "Fresh fruit is delicious.",
+          "The mother bought fresh fruit.",
+          "Cucumbers are cheap today."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003441",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000478",
+        "options": [
+          "The fresh bread is hot.",
+          "These oranges are ripe and those figs are not ripe.",
+          "Fresh fruit is delicious."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003442",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000471"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003443",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000473"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003444",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000474"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003445",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000475"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003446",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000514",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000483",
+        "gap": 0,
+        "options": [
+          "الطَّمَاطِمُ",
+          "الْبِطِّيخَةَ",
+          "الْوَالِدُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003447",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000510",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000484",
+        "gap": 0,
+        "options": [
+          "الْخِيَارُ",
+          "لَيْسَ",
+          "هُوَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003448",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000521",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000485",
+        "gap": 0,
+        "options": [
+          "اشْتَرَتِ",
+          "جَزَرًا",
+          "بَطَاطَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003449",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000509",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000486",
+        "gap": 0,
+        "options": [
+          "الْجَزَرُ",
+          "وَخَسًّا",
+          "كَبِيرَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003450",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000064",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000487",
+        "options": [
+          "Layla went with the mother to the greengrocer.",
+          "The mother bought oranges, bananas and green grapes.",
+          "Layla saw a big watermelon. She said: this watermelon is very heavy!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003451",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000488",
+        "options": [
+          "The seller said: hello! Today I have fresh fruit.",
+          "The seller said: yes, they are sweet and ripe. Here you are!",
+          "Layla tasted an orange. She said: delicious!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003452",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000502",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000489",
+        "options": [
+          "The mother asked: are the oranges sweet?",
+          "The seller said: hello! Today I have fresh fruit.",
+          "The seller said: yes, they are sweet and ripe. Here you are!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003453",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000517",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000490",
+        "options": [
+          "The seller said: yes, they are sweet and ripe. Here you are!",
+          "Layla went with the mother to the greengrocer.",
+          "The mother asked: are the oranges sweet?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003454",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000487",
+          "s-000488",
+          "s-000489",
+          "s-000490",
+          "s-000491",
+          "s-000492",
+          "s-000493",
+          "s-000494",
+          "s-000495"
+        ],
+        "question": "Where did Layla go with her mother?",
+        "options": [
+          "To the greengrocer",
+          "To the bakery",
+          "To school"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003455",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000487",
+          "s-000488",
+          "s-000489",
+          "s-000490",
+          "s-000491",
+          "s-000492",
+          "s-000493",
+          "s-000494",
+          "s-000495"
+        ],
+        "question": "What did Layla taste?",
+        "options": [
+          "An orange",
+          "A fig",
+          "Grapes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003456",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000487",
+          "s-000488",
+          "s-000489",
+          "s-000490",
+          "s-000491",
+          "s-000492",
+          "s-000493",
+          "s-000494",
+          "s-000495"
+        ],
+        "question": "Who carried the watermelon to the car?",
+        "options": [
+          "The seller",
+          "Layla",
+          "The mother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003457",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000501",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000487",
+          "s-000488",
+          "s-000489",
+          "s-000490",
+          "s-000491",
+          "s-000492",
+          "s-000493",
+          "s-000494",
+          "s-000495"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003458",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000391",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000391",
+        "options": [
+          "Palestine",
+          "he said",
+          "blossom"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003459",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000327",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000327",
+        "options": [
+          "driver",
+          "smaller",
+          "I"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003460",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000400",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000400",
+        "options": [
+          "map",
+          "he stopped",
+          "fruit"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003461",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000329",
+        "options": [
+          "farmer",
+          "before",
+          "garment"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003462",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000458",
+        "options": [
+          "Suddenly the plate fell!",
+          "The people are at the market.",
+          "A new neighbour came to live in Sami's street."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003463",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000352",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000282",
+        "options": [
+          "The parents are at home with the baby.",
+          "The new classmate came from Morocco.",
+          "This coffee cup is small and that jug is big."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003464",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000432",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000375",
+        "options": [
+          "Please come in, Khalid! This is our house.",
+          "Sami said: hello! What is your name?",
+          "The father said: come in! The guest room is ready on the upper floor."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003465",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000455",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثَلَّاجَة",
+        "word": "w-000455",
+        "prompt": "meaning",
+        "extra": [
+          "هْ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003466",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000357",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَعًا",
+        "word": "w-000357",
+        "prompt": "meaning",
+        "extra": [
+          "مِ",
+          "ن"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003467",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000352",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَالِدَانِ",
+        "word": "w-000352",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "طّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

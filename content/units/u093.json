@@ -1,0 +1,3043 @@
+{
+  "id": "u093",
+  "section": 4,
+  "title": "Directions",
+  "goal": "Ask the way, and follow directions.",
+  "guide": "To tell someone what to do, Arabic has a short form of the doing word: اذْهَبْ, \"go\"; امْشِ, \"walk\"; انْعَطِفْ, \"turn\"; قِفْ, \"stop\"; اعْبُرْ, \"cross\"; خُذْ, \"take\". When you speak to a girl or a woman, add ي: اذْهَبِي, امْشِي, انْعَطِفِي, قِفِي, اعْبُرِي, خُذِي.\n\nWhen ال comes straight after one of these, its last letter takes a kasra to join the two words: اعْبُرِ الشَّارِعَ, \"cross the street\".\n\nيَمِينًا is \"to the right\" and يَسَارًا is \"to the left\". إِلَى الْأَمَامِ is \"straight ahead\". عَلَى الْيَمِينِ is \"on the right\".\n\nBegin with مِنْ فَضْلِكَ, \"please\", when you ask the way: مِنْ فَضْلِكَ، أَيْنَ الْمَكْتَبَةُ؟ To a girl or a woman it is مِنْ فَضْلِكِ.",
+  "lamp": "يَمِينًا",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000868",
+      "w-000869",
+      "w-000870",
+      "w-000871",
+      "w-000872",
+      "w-000873",
+      "w-000874",
+      "w-000875",
+      "w-000876",
+      "w-000877",
+      "w-000878",
+      "w-000879",
+      "w-000880",
+      "w-000881",
+      "w-000882",
+      "w-000883",
+      "w-000884",
+      "w-000885",
+      "w-000886"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001052",
+      "ar": "مِنْ فَضْلِكَ، أَيْنَ الْمَكْتَبَةُ؟",
+      "plain": "من فضلك، أين المكتبة؟",
+      "en": [
+        "Please, where is the library?"
+      ],
+      "words": [
+        "w-000018",
+        "w-000878",
+        "w-000261",
+        "w-000437"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001053",
+      "ar": "اذْهَبْ إِلَى نِهَايَةِ الشَّارِعِ.",
+      "plain": "اذهب إلى نهاية الشارع.",
+      "en": [
+        "Go to the end of the street."
+      ],
+      "words": [
+        "w-000881",
+        "w-000161",
+        "w-000731",
+        "w-000340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001054",
+      "ar": "امْشِ إِلَى الْأَمَامِ. الطَّرِيقُ مُسْتَقِيمٌ.",
+      "plain": "امش إلى الأمام. الطريق مستقيم.",
+      "en": [
+        "Walk straight ahead. The road is straight."
+      ],
+      "words": [
+        "w-000882",
+        "w-000161",
+        "w-000166",
+        "w-000187",
+        "w-000869"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001055",
+      "ar": "انْعَطِفْ يَمِينًا عِنْدَ الْإِشَارَةِ.",
+      "plain": "انعطف يمينا عند الإشارة.",
+      "en": [
+        "Turn right at the traffic light."
+      ],
+      "words": [
+        "w-000883",
+        "w-000447",
+        "w-000037",
+        "w-000875"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001056",
+      "ar": "انْعَطِفْ يَسَارًا عِنْدَ التَّقَاطُعِ.",
+      "plain": "انعطف يسارا عند التقاطع.",
+      "en": [
+        "Turn left at the intersection."
+      ],
+      "words": [
+        "w-000883",
+        "w-000448",
+        "w-000037",
+        "w-000873"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001057",
+      "ar": "قِفْ! الْإِشَارَةُ حَمْرَاءُ.",
+      "plain": "قف! الإشارة حمراء.",
+      "en": [
+        "Stop! The light is red."
+      ],
+      "words": [
+        "w-000884",
+        "w-000875",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001058",
+      "ar": "اعْبُرِ الشَّارِعَ عِنْدَ الْإِشَارَةِ الْخَضْرَاءِ.",
+      "plain": "اعبر الشارع عند الإشارة الخضراء.",
+      "en": [
+        "Cross the street at the green light."
+      ],
+      "words": [
+        "w-000885",
+        "w-000340",
+        "w-000037",
+        "w-000875",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001059",
+      "ar": "خُذِ الشَّارِعَ الثَّانِيَ عَلَى الْيَمِينِ.",
+      "plain": "خذ الشارع الثاني على اليمين.",
+      "en": [
+        "Take the second street on the right."
+      ],
+      "words": [
+        "w-000886",
+        "w-000340",
+        "w-000686",
+        "w-000155",
+        "w-000447"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001060",
+      "ar": "الْمَسْجِدُ فِي شَمَالِ الْمَدِينَةِ وَالسُّوقُ فِي جَنُوبِهَا.",
+      "plain": "المسجد في شمال المدينة والسوق في جنوبها.",
+      "en": [
+        "The mosque is in the north of the city and the market is in its south."
+      ],
+      "words": [
+        "w-000093",
+        "w-000110",
+        "w-000870",
+        "w-000152",
+        "w-000114",
+        "w-000871"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001061",
+      "ar": "الْبَحْرُ فِي الشَّرْقِ وَالْجَبَلُ فِي الْغَرْبِ.",
+      "plain": "البحر في الشرق والجبل في الغرب.",
+      "en": [
+        "The sea is in the east and the mountain is in the west."
+      ],
+      "words": [
+        "w-000048",
+        "w-000110",
+        "w-000872",
+        "w-000022",
+        "w-000079"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001062",
+      "ar": "فِي أَيِّ اتِّجَاهٍ الْمَحَطَّةُ؟",
+      "plain": "في أي اتجاه المحطة؟",
+      "en": [
+        "In which direction is the station?"
+      ],
+      "words": [
+        "w-000110",
+        "w-000408",
+        "w-000868",
+        "w-000832"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001063",
+      "ar": "الصَّيْدَلِيَّةُ مُقَابِلَ الْبَنْكِ.",
+      "plain": "الصيدلية مقابل البنك.",
+      "en": [
+        "The pharmacy is opposite the bank."
+      ],
+      "words": [
+        "w-000829",
+        "w-000880",
+        "w-000830"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001064",
+      "ar": "عِنْدَ الدَّوَّارِ لَافِتَةٌ كَبِيرَةٌ.",
+      "plain": "عند الدوار لافتة كبيرة.",
+      "en": [
+        "At the roundabout is a big sign."
+      ],
+      "words": [
+        "w-000037",
+        "w-000874",
+        "w-000876",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001065",
+      "ar": "مَا عُنْوَانُ بَيْتِكَ؟",
+      "plain": "ما عنوان بيتك؟",
+      "en": [
+        "What is the address of your house?"
+      ],
+      "words": [
+        "w-000221",
+        "w-000877",
+        "w-000125"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001066",
+      "ar": "أَنَا تَائِهٌ. أَيْنَ الطَّرِيقُ إِلَى الْمَحَطَّةِ؟",
+      "plain": "أنا تائه. أين الطريق إلى المحطة؟",
+      "en": [
+        "I am lost. Where is the way to the station?"
+      ],
+      "words": [
+        "w-000203",
+        "w-000879",
+        "w-000261",
+        "w-000187",
+        "w-000161",
+        "w-000832"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001067",
+      "ar": "الْمَكْتَبَةُ قَرِيبَةٌ مِنْ هُنَا، وَالْمَطَارُ بَعِيدٌ.",
+      "plain": "المكتبة قريبة من هنا، والمطار بعيد.",
+      "en": [
+        "The library is near here, and the airport is far."
+      ],
+      "words": [
+        "w-000437",
+        "w-000145",
+        "w-000018",
+        "w-000259",
+        "w-000852",
+        "w-000144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001068",
+      "ar": "اذْهَبِي إِلَى الْيَسَارِ يَا لَيْلَى.",
+      "plain": "اذهبي إلى اليسار يا ليلى.",
+      "en": [
+        "Go to the left, Layla."
+      ],
+      "words": [
+        "w-000881",
+        "w-000161",
+        "w-000448",
+        "w-000316",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001069",
+      "ar": "مَهَا تَبْحَثُ عَنِ الْمَكْتَبَةِ الْعَامَّةِ. مَعَهَا خَرِيطَةٌ، لٰكِنْ هِيَ تَائِهَةٌ.",
+      "plain": "مها تبحث عن المكتبة العامة. معها خريطة، لكن هي تائهة.",
+      "en": [
+        "Maha is looking for the public library. She has a map, but she is lost."
+      ],
+      "words": [
+        "w-000106",
+        "w-000384",
+        "w-000219",
+        "w-000437",
+        "w-000843",
+        "w-000036",
+        "w-000400",
+        "w-000200",
+        "w-000202",
+        "w-000879"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001070",
+      "ar": "تَسْأَلُ مَهَا شُرْطِيًّا: مِنْ فَضْلِكَ، أَيْنَ الْمَكْتَبَةُ الْعَامَّةُ؟",
+      "plain": "تسأل مها شرطيا: من فضلك، أين المكتبة العامة؟",
+      "en": [
+        "Maha asks a police officer: please, where is the public library?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000106",
+        "w-000330",
+        "w-000018",
+        "w-000878",
+        "w-000261",
+        "w-000437",
+        "w-000843"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001071",
+      "ar": "يَقُولُ الشُّرْطِيُّ: اذْهَبِي إِلَى الْأَمَامِ حَتَّى الْإِشَارَةِ.",
+      "plain": "يقول الشرطي: اذهبي إلى الأمام حتى الإشارة.",
+      "en": [
+        "The police officer says: go straight ahead as far as the traffic light."
+      ],
+      "words": [
+        "w-000115",
+        "w-000330",
+        "w-000881",
+        "w-000161",
+        "w-000166",
+        "w-000706",
+        "w-000875"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001072",
+      "ar": "ثُمَّ انْعَطِفِي يَمِينًا وَاعْبُرِي الشَّارِعَ.",
+      "plain": "ثم انعطفي يمينا واعبري الشارع.",
+      "en": [
+        "Then turn right and cross the street."
+      ],
+      "words": [
+        "w-000189",
+        "w-000883",
+        "w-000447",
+        "w-000885",
+        "w-000340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001073",
+      "ar": "خُذِي الشَّارِعَ الثَّانِيَ عَلَى الْيَسَارِ. الْمَكْتَبَةُ مُقَابِلَ الْمَسْجِدِ.",
+      "plain": "خذي الشارع الثاني على اليسار. المكتبة مقابل المسجد.",
+      "en": [
+        "Take the second street on the left. The library is opposite the mosque."
+      ],
+      "words": [
+        "w-000886",
+        "w-000340",
+        "w-000686",
+        "w-000155",
+        "w-000448",
+        "w-000437",
+        "w-000880",
+        "w-000093"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001074",
+      "ar": "تَقُولُ مَهَا: شُكْرًا! وَتَمْشِي إِلَى الْإِشَارَةِ.",
+      "plain": "تقول مها: شكرا! وتمشي إلى الإشارة.",
+      "en": [
+        "Maha says: thank you! And she walks to the traffic light."
+      ],
+      "words": [
+        "w-000115",
+        "w-000106",
+        "w-000146",
+        "w-000156",
+        "w-000161",
+        "w-000875"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001075",
+      "ar": "عِنْدَ الْإِشَارَةِ تَذْهَبُ مَهَا يَمِينًا، ثُمَّ تَعْبُرُ الشَّارِعَ.",
+      "plain": "عند الإشارة تذهب مها يمينا، ثم تعبر الشارع.",
+      "en": [
+        "At the traffic light Maha goes right, then she crosses the street."
+      ],
+      "words": [
+        "w-000037",
+        "w-000875",
+        "w-000064",
+        "w-000106",
+        "w-000447",
+        "w-000189",
+        "w-000847",
+        "w-000340"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001076",
+      "ar": "فِي الشَّارِعِ الثَّانِي عَلَى الْيَسَارِ تَرَى مَهَا لَافِتَةً كَبِيرَةً: الْمَكْتَبَةُ الْعَامَّةُ.",
+      "plain": "في الشارع الثاني على اليسار ترى مها لافتة كبيرة: المكتبة العامة.",
+      "en": [
+        "In the second street on the left Maha sees a big sign: the public library."
+      ],
+      "words": [
+        "w-000110",
+        "w-000340",
+        "w-000686",
+        "w-000155",
+        "w-000448",
+        "w-000431",
+        "w-000106",
+        "w-000876",
+        "w-000107",
+        "w-000437",
+        "w-000843"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001077",
+      "ar": "تَدْخُلُ مَهَا الْمَكْتَبَةَ وَتَقُولُ: أَخِيرًا! وَجَدْتُ الْمَكْتَبَةَ.",
+      "plain": "تدخل مها المكتبة وتقول: أخيرا! وجدت المكتبة.",
+      "en": [
+        "Maha goes into the library and says: at last! I have found the library."
+      ],
+      "words": [
+        "w-000059",
+        "w-000106",
+        "w-000437",
+        "w-000115",
+        "w-000321",
+        "w-000025"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u093.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004910",
+        "x-0004911",
+        "x-0004912",
+        "x-0004913",
+        "x-0004914",
+        "x-0004915",
+        "x-0004916",
+        "x-0004917",
+        "x-0004918",
+        "x-0004919"
+      ]
+    },
+    {
+      "id": "u093.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004920",
+        "x-0004921",
+        "x-0004922",
+        "x-0004923",
+        "x-0004924",
+        "x-0004925",
+        "x-0004926",
+        "x-0004927",
+        "x-0004928"
+      ]
+    },
+    {
+      "id": "u093.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004929",
+        "x-0004930",
+        "x-0004931",
+        "x-0004932",
+        "x-0004933",
+        "x-0004934",
+        "x-0004935",
+        "x-0004936",
+        "x-0004937",
+        "x-0004938"
+      ]
+    },
+    {
+      "id": "u093.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004939",
+        "x-0004940",
+        "x-0004941",
+        "x-0004942",
+        "x-0004943",
+        "x-0004944",
+        "x-0004945",
+        "x-0004946",
+        "x-0004947"
+      ]
+    },
+    {
+      "id": "u093.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004948",
+        "x-0004949",
+        "x-0004950",
+        "x-0004951",
+        "x-0004952",
+        "x-0004953",
+        "x-0004954",
+        "x-0004955"
+      ]
+    },
+    {
+      "id": "u093.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004956",
+        "x-0004957",
+        "x-0004958",
+        "x-0004959",
+        "x-0004960",
+        "x-0004961",
+        "x-0004962",
+        "x-0004963"
+      ]
+    },
+    {
+      "id": "u093.7",
+      "title": "Story: Find the library",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004964",
+        "x-0004965",
+        "x-0004966",
+        "x-0004967",
+        "x-0004968",
+        "x-0004969",
+        "x-0004970",
+        "x-0004971"
+      ]
+    },
+    {
+      "id": "u093.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004972",
+        "x-0004973",
+        "x-0004974",
+        "x-0004975",
+        "x-0004976",
+        "x-0004977",
+        "x-0004978",
+        "x-0004979",
+        "x-0004980",
+        "x-0004981"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004910",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000868",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000868",
+        "options": [
+          "direction",
+          "with",
+          "new"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004911",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000868",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اتِّجَاه",
+        "word": "w-000868",
+        "prompt": "meaning",
+        "extra": [
+          "ضَ",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004912",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000869",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000869",
+        "options": [
+          "straight",
+          "pyjamas",
+          "last"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004913",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000869",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُسْتَقِيم",
+        "word": "w-000869",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "يِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004914",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000870",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000870",
+        "options": [
+          "north",
+          "sleep",
+          "window"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004915",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000870",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَمَال",
+        "word": "w-000870",
+        "prompt": "meaning",
+        "extra": [
+          "إِ",
+          "ؤْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004916",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000871",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000871",
+        "options": [
+          "south",
+          "reading",
+          "bird"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004917",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000871",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَنُوب",
+        "word": "w-000871",
+        "prompt": "meaning",
+        "extra": [
+          "ء",
+          "د"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004918",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000872",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000872",
+        "options": [
+          "east",
+          "neck",
+          "farmer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004919",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000872",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَرْق",
+        "word": "w-000872",
+        "prompt": "meaning",
+        "extra": [
+          "رّ",
+          "هُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004920",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000873",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000873",
+        "options": [
+          "intersection",
+          "he thought",
+          "he went quiet"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004921",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000873",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَقَاطُع",
+        "word": "w-000873",
+        "prompt": "meaning",
+        "extra": [
+          "خُ",
+          "بَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004922",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000874",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000874",
+        "options": [
+          "roundabout",
+          "chance",
+          "delicious"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004923",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000874",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَوَّار",
+        "word": "w-000874",
+        "prompt": "meaning",
+        "extra": [
+          "زَّ",
+          "تَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004924",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000875",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000875",
+        "options": [
+          "traffic light",
+          "head",
+          "plate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004925",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000875",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِشَارَة",
+        "word": "w-000875",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "رْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004926",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000876",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000876",
+        "options": [
+          "sign",
+          "garden",
+          "trousers"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004927",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000876",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَافِتَة",
+        "word": "w-000876",
+        "prompt": "meaning",
+        "extra": [
+          "هِ",
+          "يّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004928",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000877",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000877",
+        "options": [
+          "address",
+          "figs",
+          "Eid"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004929",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000877",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُنْوَان",
+        "word": "w-000877",
+        "prompt": "meaning",
+        "extra": [
+          "خَ",
+          "صَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004930",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000878",
+        "options": [
+          "kindness (مِنْ فَضْلِكَ: please)",
+          "break",
+          "salad"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004931",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَضْل",
+        "word": "w-000878",
+        "prompt": "meaning",
+        "extra": [
+          "ظِ",
+          "رَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004932",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000879",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000879",
+        "options": [
+          "lost (of a person)",
+          "he washed for prayer",
+          "he ran"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004933",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000879",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَائِه",
+        "word": "w-000879",
+        "prompt": "meaning",
+        "extra": [
+          "طِ",
+          "ضْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004934",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000880",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000880",
+        "options": [
+          "opposite",
+          "pyjamas",
+          "team"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004935",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000880",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُقَابِلَ",
+        "word": "w-000880",
+        "prompt": "meaning",
+        "extra": [
+          "ءَ",
+          "شَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004936",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000881",
+        "options": [
+          "go!",
+          "notebook",
+          "how"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004937",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اذْهَبْ",
+        "word": "w-000881",
+        "prompt": "meaning",
+        "extra": [
+          "رِّ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004938",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000882",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000882",
+        "options": [
+          "walk!",
+          "stairs",
+          "he brought"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004939",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000882",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "امْشِ",
+        "word": "w-000882",
+        "prompt": "meaning",
+        "extra": [
+          "خْ",
+          "قَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004940",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000883",
+        "options": [
+          "turn!",
+          "nose",
+          "fish"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004941",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "انْعَطِفْ",
+        "word": "w-000883",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004942",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000884",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000884",
+        "options": [
+          "stop!",
+          "dish",
+          "he ate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004943",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000884",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِفْ",
+        "word": "w-000884",
+        "prompt": "meaning",
+        "extra": [
+          "ثَ",
+          "شِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004944",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000885",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000885",
+        "options": [
+          "cross!",
+          "hair",
+          "kindness (مِنْ فَضْلِكَ: please)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004945",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000885",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اعْبُرْ",
+        "word": "w-000885",
+        "prompt": "meaning",
+        "extra": [
+          "ضِ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004946",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000886",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000886",
+        "options": [
+          "take!",
+          "he wrote",
+          "onions"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004947",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000886",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خُذْ",
+        "word": "w-000886",
+        "prompt": "meaning",
+        "extra": [
+          "ظُ",
+          "بِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004948",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001052",
+        "options": [
+          "Please, where is the library?",
+          "The mosque is in the north of the city and the market is in its south.",
+          "Turn left at the intersection."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004949",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001053",
+        "options": [
+          "Go to the end of the street.",
+          "Go to the left, Layla.",
+          "Please, where is the library?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004950",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000882",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001054",
+        "options": [
+          "Walk straight ahead. The road is straight.",
+          "I am lost. Where is the way to the station?",
+          "Cross the street at the green light."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004951",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001055",
+        "options": [
+          "Turn right at the traffic light.",
+          "The mosque is in the north of the city and the market is in its south.",
+          "Go to the end of the street."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004952",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001056",
+        "options": [
+          "Turn left at the intersection.",
+          "Turn right at the traffic light.",
+          "Take the second street on the right."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004953",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000884",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001057",
+        "options": [
+          "Stop! The light is red.",
+          "Take the second street on the right.",
+          "At the roundabout is a big sign."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004954",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000885",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001058",
+        "options": [
+          "Cross the street at the green light.",
+          "At the roundabout is a big sign.",
+          "In which direction is the station?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004955",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000886",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001059",
+        "options": [
+          "Take the second street on the right.",
+          "The mosque is in the north of the city and the market is in its south.",
+          "In which direction is the station?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004956",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001052"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004957",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001053"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004958",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000882",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001054"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004959",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001055"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004960",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000877",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001065",
+        "gap": 1,
+        "options": [
+          "عُنْوَانُ",
+          "حَتَّى",
+          "الشَّرْقِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004961",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000879",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001066",
+        "gap": 1,
+        "options": [
+          "تَائِهٌ",
+          "وَجَدْتُ",
+          "نِهَايَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004962",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000144",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001067",
+        "gap": 5,
+        "options": [
+          "بَعِيدٌ",
+          "نِهَايَةِ",
+          "وَجَدْتُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004963",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001068",
+        "gap": 0,
+        "options": [
+          "اذْهَبِي",
+          "تَبْحَثُ",
+          "وَالْجَبَلُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004964",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000879",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001069",
+        "options": [
+          "Maha is looking for the public library. She has a map, but she is lost.",
+          "Take the second street on the left. The library is opposite the mosque.",
+          "At the traffic light Maha goes right, then she crosses the street."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004965",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001070",
+        "options": [
+          "Maha asks a police officer: please, where is the public library?",
+          "At the traffic light Maha goes right, then she crosses the street.",
+          "In the second street on the left Maha sees a big sign: the public library."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004966",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000881",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001071",
+        "options": [
+          "The police officer says: go straight ahead as far as the traffic light.",
+          "At the traffic light Maha goes right, then she crosses the street.",
+          "Maha says: thank you! And she walks to the traffic light."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004967",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000883",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001072",
+        "options": [
+          "Then turn right and cross the street.",
+          "Maha says: thank you! And she walks to the traffic light.",
+          "Take the second street on the left. The library is opposite the mosque."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004968",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001069",
+          "s-001070",
+          "s-001071",
+          "s-001072",
+          "s-001073",
+          "s-001074",
+          "s-001075",
+          "s-001076",
+          "s-001077"
+        ],
+        "question": "Who does Maha ask for the way?",
+        "options": [
+          "A police officer",
+          "A teacher",
+          "A neighbour"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004969",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001069",
+          "s-001070",
+          "s-001071",
+          "s-001072",
+          "s-001073",
+          "s-001074",
+          "s-001075",
+          "s-001076",
+          "s-001077"
+        ],
+        "question": "Where does Maha turn right?",
+        "options": [
+          "At the traffic light",
+          "At the roundabout",
+          "At the bank"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004970",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001069",
+          "s-001070",
+          "s-001071",
+          "s-001072",
+          "s-001073",
+          "s-001074",
+          "s-001075",
+          "s-001076",
+          "s-001077"
+        ],
+        "question": "What is opposite the library?",
+        "options": [
+          "The mosque",
+          "The school",
+          "The station"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004971",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000878",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001069",
+          "s-001070",
+          "s-001071",
+          "s-001072",
+          "s-001073",
+          "s-001074",
+          "s-001075",
+          "s-001076",
+          "s-001077"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004972",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000683",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000683",
+        "options": [
+          "year",
+          "high",
+          "for"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004973",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000785",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000785",
+        "options": [
+          "leg",
+          "three",
+          "heart"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004974",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000832",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000832",
+        "options": [
+          "station",
+          "he hurried",
+          "shop"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004975",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000758",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000758",
+        "options": [
+          "sleepy",
+          "then",
+          "cupboard"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004976",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000301",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000874",
+        "options": [
+          "I take my bag and leave the house straight away.",
+          "At eight o'clock we put on our pyjamas and clean our teeth.",
+          "School begins at the end of January."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004977",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000780",
+        "options": [
+          "At half past seven Layla ate breakfast with Sami.",
+          "The wet clothes are in the washing machine.",
+          "The doctor said: you have a cold. This medicine is for you: a spoonful in the morning and a spoonful in the evening."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004978",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000115",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001019",
+        "options": [
+          "Layla says: I am tired! This is a long walk.",
+          "Dawn is before sunrise.",
+          "What time is it now?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004979",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000756",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَعْجُون",
+        "word": "w-000756",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "ص"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004980",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000836",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرْكَز",
+        "word": "w-000836",
+        "prompt": "meaning",
+        "extra": [
+          "دً",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004981",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000786",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذِرَاع",
+        "word": "w-000786",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "لُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

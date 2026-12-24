@@ -1,0 +1,2044 @@
+{
+  "id": "u196",
+  "section": 6,
+  "title": "Other print and handwriting",
+  "goal": "Read the same words in a second print style and in a handwriting style.",
+  "guide": "Until now every Arabic word in this course has been shown in one style of print. Real Arabic comes in many. This unit shows two more.\n\nYou know خط as \"line\". It is also the word for handwriting and for a style of script.\n\nخط النسخ, Naskh, is the style of printed books, and the one this course uses.\n\nThe second print style in this unit is a modern one with straight, even strokes, of the kind used on signs, screens and packets. The letters are the same; only their dress has changed.\n\nخط الرقعة, Ruq'ah, is a quick script for writing by hand. Three things surprise a new reader:\n\nTwo dots are written as one short dash.\n\nThree dots are written as a small pointed mark, like a tent.\n\nThe teeth of س and ش are smoothed into a line.\n\nSome letters at the end of a word change shape too. Do not try to learn every shape. Read the whole word, and let the sentence help, as you did with words that have no marks.\n\nIn this unit the Arabic takes turns between the two new styles. If you are stuck, press \"Show the usual print\".\n\nAn honest note: the handwriting here is a computer font drawn in the Ruq'ah style. Real handwriting is less tidy and differs from person to person. Ask someone in the family to write you a short note in Arabic, and try to read it.",
+  "lamp": "خط",
+  "faces": [
+    "print2",
+    "hand"
+  ],
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002511",
+      "w-002512",
+      "w-002513",
+      "w-002514",
+      "w-002515",
+      "w-002516"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003838",
+      "ar": "هٰذَا الْكِتَابُ مَطْبُوعٌ، وَهٰذِهِ الرِّسَالَةُ مَكْتُوبَةٌ بِخَطِّ الْيَدِ.",
+      "plain": "هذا الكتاب مطبوع، وهذه الرسالة مكتوبة بخط اليد.",
+      "en": [
+        "This book is printed, and this letter is written by hand."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-002511",
+        "w-000198",
+        "w-001188",
+        "w-001179",
+        "w-001544",
+        "w-000034"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003839",
+      "ar": "فِي كَلِمَةِ «بَاب» نُقْطَتَانِ.",
+      "plain": "في كلمة «باب» نقطتان.",
+      "en": [
+        "In the word \"door\" there are two dots."
+      ],
+      "words": [
+        "w-000110",
+        "w-000600",
+        "w-000100",
+        "w-002512"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003840",
+      "ar": "عَلَى الْعُلْبَةِ مُلْصَقٌ صَغِيرٌ.",
+      "plain": "على العلبة ملصق صغير.",
+      "en": [
+        "On the tin there is a small label."
+      ],
+      "words": [
+        "w-000155",
+        "w-000464",
+        "w-002513",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003841",
+      "ar": "كَتَبَتْ أُمِّي مُلَاحَظَةً عَلَى وَرَقَةٍ صَغِيرَةٍ.",
+      "plain": "كتبت أمي ملاحظة على ورقة صغيرة.",
+      "en": [
+        "My mother wrote a note on a small sheet of paper."
+      ],
+      "words": [
+        "w-000005",
+        "w-000131",
+        "w-001581",
+        "w-000155",
+        "w-002514",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003842",
+      "ar": "خَطُّ النَّسْخِ هُوَ خَطُّ الْكُتُبِ.",
+      "plain": "خط النسخ هو خط الكتب.",
+      "en": [
+        "Naskh is the script of books."
+      ],
+      "words": [
+        "w-001544",
+        "w-002515",
+        "w-000032",
+        "w-000011"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003843",
+      "ar": "خَطُّ الرُّقْعَةِ خَطٌّ سَرِيعٌ لِلْكِتَابَةِ بِالْيَدِ.",
+      "plain": "خط الرقعة خط سريع للكتابة باليد.",
+      "en": [
+        "Ruq'ah is a quick script for writing by hand."
+      ],
+      "words": [
+        "w-001544",
+        "w-002516",
+        "w-000237",
+        "w-000646",
+        "w-000034"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003844",
+      "ar": "جَارُنَا يَكْتُبُ بِخَطٍّ جَمِيلٍ.",
+      "plain": "جارنا يكتب بخط جميل.",
+      "en": [
+        "Our neighbour writes in beautiful handwriting."
+      ],
+      "words": [
+        "w-000323",
+        "w-000005",
+        "w-001544",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003845",
+      "ar": "زَارَتْ لَيْلَى جَدَّتَهَا فِي الْعُطْلَةِ. فِي الصَّبَاحِ لَمْ تَجِدِ الْجَدَّةَ فِي الْبَيْتِ.",
+      "plain": "زارت ليلى جدتها في العطلة. في الصباح لم تجد الجدة في البيت.",
+      "en": [
+        "Layla visited her grandmother in the holidays. In the morning she did not find the grandmother in the house."
+      ],
+      "words": [
+        "w-000410",
+        "w-000160",
+        "w-000154",
+        "w-000110",
+        "w-000639",
+        "w-000209",
+        "w-001056",
+        "w-000025",
+        "w-000125"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003846",
+      "ar": "عَلَى بَابِ الثَّلَّاجَةِ وَرَقَةٌ صَغِيرَةٌ، وَعَلَيْهَا مُلَاحَظَةٌ بِخَطِّ الْيَدِ.",
+      "plain": "على باب الثلاجة ورقة صغيرة، وعليها ملاحظة بخط اليد.",
+      "en": [
+        "On the fridge door was a small sheet of paper, and on it a note in handwriting."
+      ],
+      "words": [
+        "w-000155",
+        "w-000100",
+        "w-000455",
+        "w-002514",
+        "w-000108",
+        "w-001581",
+        "w-001544",
+        "w-000034"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003847",
+      "ar": "نَظَرَتْ لَيْلَى إِلَى الْوَرَقَةِ وَقَالَتْ: مَا هٰذَا الْخَطُّ؟ أَيْنَ النُّقَطُ؟ لَا أَرَى نُقْطَةً وَاحِدَةً!",
+      "plain": "نظرت ليلى إلى الورقة وقالت: ما هذا الخط؟ أين النقط؟ لا أرى نقطة واحدة!",
+      "en": [
+        "Layla looked at the sheet and said: what is this handwriting? Where are the dots? I do not see a single dot!"
+      ],
+      "words": [
+        "w-000088",
+        "w-000160",
+        "w-000161",
+        "w-002514",
+        "w-000104",
+        "w-000221",
+        "w-000197",
+        "w-001544",
+        "w-000261",
+        "w-002512",
+        "w-000175",
+        "w-000431",
+        "w-000288"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003848",
+      "ar": "ثُمَّ تَذَكَّرَتْ كَلَامَ أُمِّهَا: فِي خَطِّ الرُّقْعَةِ، النُّقْطَتَانِ خَطٌّ صَغِيرٌ، وَالنُّقَطُ الثَّلَاثُ مِثْلُ خَيْمَةٍ صَغِيرَةٍ.",
+      "plain": "ثم تذكرت كلام أمها: في خط الرقعة، النقطتان خط صغير، والنقط الثلاث مثل خيمة صغيرة.",
+      "en": [
+        "Then she remembered her mother's words: in Ruq'ah, the two dots are a small line, and the three dots are like a small tent."
+      ],
+      "words": [
+        "w-000189",
+        "w-000453",
+        "w-000178",
+        "w-000131",
+        "w-000110",
+        "w-001544",
+        "w-002516",
+        "w-002512",
+        "w-000108",
+        "w-000290",
+        "w-000359",
+        "w-001038"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003849",
+      "ar": "قَرَأَتْ لَيْلَى بِبُطْءٍ، كَلِمَةً بَعْدَ كَلِمَةٍ: «ذَهَبْتُ إِلَى السُّوقِ. الْفُطُورُ فِي الثَّلَّاجَةِ.»",
+      "plain": "قرأت ليلى ببطء، كلمة بعد كلمة: «ذهبت إلى السوق. الفطور في الثلاجة.»",
+      "en": [
+        "Layla read slowly, word after word: \"I have gone to the market. Breakfast is in the fridge.\""
+      ],
+      "words": [
+        "w-000172",
+        "w-000160",
+        "w-001866",
+        "w-000600",
+        "w-000216",
+        "w-002309",
+        "w-000161",
+        "w-000114",
+        "w-002432",
+        "w-000110",
+        "w-000455"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003850",
+      "ar": "فَتَحَتِ الثَّلَّاجَةَ. عَلَى عُلْبَةٍ مُلْصَقٌ مَطْبُوعٌ: «جُبْنٌ أَبْيَضُ». وَعَلَى عُلْبَةٍ أُخْرَى مُلْصَقٌ بِخَطِّ الْجَدَّةِ: «مُرَبَّى التِّينِ».",
+      "plain": "فتحت الثلاجة. على علبة ملصق مطبوع: «جبن أبيض». وعلى علبة أخرى ملصق بخط الجدة: «مربى التين».",
+      "en": [
+        "She opened the fridge. On one tin was a printed label: \"white cheese\". And on another tin was a label in the grandmother's handwriting: \"fig jam\"."
+      ],
+      "words": [
+        "w-000056",
+        "w-000455",
+        "w-000155",
+        "w-000464",
+        "w-002513",
+        "w-002511",
+        "w-000490",
+        "w-000084",
+        "w-001080",
+        "w-001544",
+        "w-000154",
+        "w-000527",
+        "w-000508"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003851",
+      "ar": "قَالَتْ لَيْلَى: الْمَطْبُوعُ سَهْلٌ. وَلٰكِنْ قَرَأْتُ خَطَّ الْجَدَّةِ أَيْضًا!",
+      "plain": "قالت ليلى: المطبوع سهل. ولكن قرأت خط الجدة أيضا!",
+      "en": [
+        "Layla said: the printed one is easy. But I read the grandmother's handwriting too!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-002511",
+        "w-000033",
+        "w-000200",
+        "w-000172",
+        "w-001544",
+        "w-000154",
+        "w-000342"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003852",
+      "ar": "عَلَى الطَّاوِلَةِ ظَرْفٌ عَلَيْهِ اسْمُهَا. فِي الظَّرْفِ رِسَالَةٌ قَصِيرَةٌ مِنَ الْجَدَّةِ.",
+      "plain": "على الطاولة ظرف عليه اسمها. في الظرف رسالة قصيرة من الجدة.",
+      "en": [
+        "On the table was an envelope with her name on it. In the envelope was a short letter from the grandmother."
+      ],
+      "words": [
+        "w-000155",
+        "w-000223",
+        "w-000086",
+        "w-000193",
+        "w-000110",
+        "w-001188",
+        "w-000236",
+        "w-000018",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003853",
+      "ar": "«يَا لَيْلَى، قَرَأْتِ الْيَوْمَ خَطَّ الْيَدِ، لَا الْمَطْبُوعَ فَقَطْ. هٰذِهِ خُطْوَةٌ كَبِيرَةٌ! وَالْآنَ اُنْظُرِي تَحْتَ الظَّرْفِ.»",
+      "plain": "«يا ليلى، قرأت اليوم خط اليد، لا المطبوع فقط. هذه خطوة كبيرة! والآن انظري تحت الظرف.»",
+      "en": [
+        "\"Layla, today you have read handwriting, not only print. This is a big step! And now look under the envelope.\""
+      ],
+      "words": [
+        "w-000316",
+        "w-000160",
+        "w-000172",
+        "w-000040",
+        "w-001544",
+        "w-000034",
+        "w-000175",
+        "w-002511",
+        "w-000360",
+        "w-000198",
+        "w-001384",
+        "w-000107",
+        "w-000183",
+        "w-000088",
+        "w-000262",
+        "w-000086"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003854",
+      "ar": "تَحْتَ الظَّرْفِ كَانَتْ قِطْعَةُ حَلْوَى. ضَحِكَتْ لَيْلَى وَكَتَبَتْ تَحْتَ الرِّسَالَةِ بِخَطِّهَا: شُكْرًا يَا جَدَّتِي!",
+      "plain": "تحت الظرف كانت قطعة حلوى. ضحكت ليلى وكتبت تحت الرسالة بخطها: شكرا يا جدتي!",
+      "en": [
+        "Under the envelope was a sweet. Layla laughed and wrote under the letter in her own handwriting: thank you, Grandma!"
+      ],
+      "words": [
+        "w-000262",
+        "w-000086",
+        "w-001329",
+        "w-001365",
+        "w-000553",
+        "w-000081",
+        "w-000160",
+        "w-000005",
+        "w-001188",
+        "w-001544",
+        "w-000146",
+        "w-000316",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u196.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011918",
+        "x-0011919",
+        "x-0011920",
+        "x-0011921",
+        "x-0011922",
+        "x-0011923"
+      ]
+    },
+    {
+      "id": "u196.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011924",
+        "x-0011925",
+        "x-0011926",
+        "x-0011927",
+        "x-0011928",
+        "x-0011929"
+      ]
+    },
+    {
+      "id": "u196.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011930",
+        "x-0011931",
+        "x-0011932",
+        "x-0011933",
+        "x-0011934",
+        "x-0011935",
+        "x-0011936",
+        "x-0011937"
+      ]
+    },
+    {
+      "id": "u196.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011938",
+        "x-0011939",
+        "x-0011940",
+        "x-0011941",
+        "x-0011942",
+        "x-0011943",
+        "x-0011944"
+      ]
+    },
+    {
+      "id": "u196.5",
+      "title": "Story: Grandmother's handwriting",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011945",
+        "x-0011946",
+        "x-0011947",
+        "x-0011948",
+        "x-0011949",
+        "x-0011950",
+        "x-0011951",
+        "x-0011952",
+        "x-0011953"
+      ]
+    },
+    {
+      "id": "u196.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011954",
+        "x-0011955",
+        "x-0011956",
+        "x-0011957",
+        "x-0011958",
+        "x-0011959",
+        "x-0011960",
+        "x-0011961",
+        "x-0011962",
+        "x-0011963"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011918",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002511",
+        "options": [
+          "printed",
+          "plant nursery",
+          "dirham (money)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011919",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَطْبُوع",
+        "word": "w-002511",
+        "prompt": "meaning",
+        "extra": [
+          "فِ",
+          "قًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011920",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002512",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002512",
+        "options": [
+          "dot",
+          "glue",
+          "suitable"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011921",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002512",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نُقْطَة",
+        "word": "w-002512",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011922",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002513",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002513",
+        "options": [
+          "label",
+          "June",
+          "he poured"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011923",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002513",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُلْصَق",
+        "word": "w-002513",
+        "prompt": "meaning",
+        "extra": [
+          "حِّ",
+          "شَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011924",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002514",
+        "options": [
+          "sheet of paper",
+          "a hundred",
+          "he smiled"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011925",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَرَقَة",
+        "word": "w-002514",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011926",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002515",
+        "options": [
+          "Naskh (the script of printed books)",
+          "Yusuf",
+          "oxygen"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011927",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002515",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَسْخ",
+        "word": "w-002515",
+        "prompt": "meaning",
+        "extra": [
+          "أُ",
+          "مِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011928",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002516",
+        "options": [
+          "Ruq'ah (a quick handwriting script)",
+          "square (in a town)",
+          "frame"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011929",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002516",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُقْعَة",
+        "word": "w-002516",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011930",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003838",
+        "options": [
+          "This book is printed, and this letter is written by hand.",
+          "Naskh is the script of books.",
+          "Our neighbour writes in beautiful handwriting."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011931",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002512",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003839",
+        "options": [
+          "In the word \"door\" there are two dots.",
+          "My mother wrote a note on a small sheet of paper.",
+          "On the tin there is a small label."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011932",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002513",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003840",
+        "options": [
+          "On the tin there is a small label.",
+          "This book is printed, and this letter is written by hand.",
+          "My mother wrote a note on a small sheet of paper."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011933",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003841",
+        "options": [
+          "My mother wrote a note on a small sheet of paper.",
+          "Our neighbour writes in beautiful handwriting.",
+          "Naskh is the script of books."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011934",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003842",
+        "options": [
+          "Naskh is the script of books.",
+          "Ruq'ah is a quick script for writing by hand.",
+          "On the tin there is a small label."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011935",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003843",
+        "options": [
+          "Ruq'ah is a quick script for writing by hand.",
+          "This book is printed, and this letter is written by hand.",
+          "Naskh is the script of books."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011936",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000323",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003844",
+        "options": [
+          "Our neighbour writes in beautiful handwriting.",
+          "On the tin there is a small label.",
+          "My mother wrote a note on a small sheet of paper."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011937",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003838"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011938",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002512",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003839"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011939",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002513",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003840"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011940",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003841"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011941",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003841",
+        "gap": 4,
+        "options": [
+          "وَرَقَةٍ",
+          "حَلْوَى",
+          "سَرِيعٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011942",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002515",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003842",
+        "gap": 1,
+        "options": [
+          "النَّسْخِ",
+          "قَالَتْ",
+          "أُخْرَى"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011943",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002516",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003843",
+        "gap": 1,
+        "options": [
+          "الرُّقْعَةِ",
+          "جُبْنٌ",
+          "عَلَيْهِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011944",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000111",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003844",
+        "gap": 3,
+        "options": [
+          "جَمِيلٍ",
+          "زَارَتْ",
+          "بَاب"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011945",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000410",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003845",
+        "options": [
+          "Layla visited her grandmother in the holidays. In the morning she did not find the grandmother in the house.",
+          "Layla said: the printed one is easy. But I read the grandmother's handwriting too!",
+          "She opened the fridge. On one tin was a printed label: \"white cheese\". And on another tin was a label in the grandmother's handwriting: \"fig jam\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011946",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003846",
+        "options": [
+          "On the fridge door was a small sheet of paper, and on it a note in handwriting.",
+          "\"Layla, today you have read handwriting, not only print. This is a big step! And now look under the envelope.\"",
+          "Layla looked at the sheet and said: what is this handwriting? Where are the dots? I do not see a single dot!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011947",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003847",
+        "options": [
+          "Layla looked at the sheet and said: what is this handwriting? Where are the dots? I do not see a single dot!",
+          "Layla read slowly, word after word: \"I have gone to the market. Breakfast is in the fridge.\"",
+          "\"Layla, today you have read handwriting, not only print. This is a big step! And now look under the envelope.\""
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011948",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002516",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003848",
+        "options": [
+          "Then she remembered her mother's words: in Ruq'ah, the two dots are a small line, and the three dots are like a small tent.",
+          "Layla said: the printed one is easy. But I read the grandmother's handwriting too!",
+          "Layla read slowly, word after word: \"I have gone to the market. Breakfast is in the fridge.\""
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011949",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003845",
+          "s-003846",
+          "s-003847",
+          "s-003848",
+          "s-003849",
+          "s-003850",
+          "s-003851",
+          "s-003852",
+          "s-003853",
+          "s-003854"
+        ],
+        "question": "Why could Layla not read the note at first?",
+        "options": [
+          "She could not see any dots",
+          "It was written in another language",
+          "The paper was torn"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011950",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003845",
+          "s-003846",
+          "s-003847",
+          "s-003848",
+          "s-003849",
+          "s-003850",
+          "s-003851",
+          "s-003852",
+          "s-003853",
+          "s-003854"
+        ],
+        "question": "What do two dots become in Ruq'ah, as her mother said?",
+        "options": [
+          "A small line",
+          "A small tent",
+          "A circle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011951",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003845",
+          "s-003846",
+          "s-003847",
+          "s-003848",
+          "s-003849",
+          "s-003850",
+          "s-003851",
+          "s-003852",
+          "s-003853",
+          "s-003854"
+        ],
+        "question": "Which label was printed?",
+        "options": [
+          "The one on the white cheese",
+          "The one on the fig jam",
+          "Both of them"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011952",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003845",
+          "s-003846",
+          "s-003847",
+          "s-003848",
+          "s-003849",
+          "s-003850",
+          "s-003851",
+          "s-003852",
+          "s-003853",
+          "s-003854"
+        ],
+        "question": "What was under the envelope?",
+        "options": [
+          "A sweet",
+          "A key",
+          "Another letter"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011953",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002511",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003845",
+          "s-003846",
+          "s-003847",
+          "s-003848",
+          "s-003849",
+          "s-003850",
+          "s-003851",
+          "s-003852",
+          "s-003853",
+          "s-003854"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011954",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002476",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002476",
+        "options": [
+          "explanation",
+          "university",
+          "Egyptian"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011955",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002509",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002509",
+        "options": [
+          "stolen",
+          "teeth",
+          "essential"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011956",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002454",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002454",
+        "options": [
+          "cup",
+          "new moon",
+          "ninth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011957",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002474",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002474",
+        "options": [
+          "dwelling",
+          "chamber",
+          "mechanic"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011958",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000088",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003768",
+        "options": [
+          "The sailor looked through the telescope.",
+          "My brother is a beginner at swimming.",
+          "The newspaper: and what is the cause? Abu Khalid: I think the cause is the little rain: few flowers, little honey. But this is only my opinion."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011959",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001384",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003820",
+        "options": [
+          "The fourth step: go back to the sentence. Which meaning is right here? Many words have more than one meaning.",
+          "In the garden there is a green bush.",
+          "Olive Town, from the newspaper's reporter."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011960",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002444",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003683",
+        "options": [
+          "According to the teacher, the exam is easy.",
+          "In the market there is varied fruit.",
+          "The uncle said: do not be afraid. Look there. Sami لَمَحَ a light in the fog: he saw it for a short moment and then it disappeared."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011961",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002440",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "انْخِفَاض",
+        "word": "w-002440",
+        "prompt": "meaning",
+        "extra": [
+          "هَّ",
+          "غْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011962",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002496",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَمَحَ",
+        "word": "w-002496",
+        "prompt": "meaning",
+        "extra": [
+          "بُ",
+          "س"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011963",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002437",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِسْم",
+        "word": "w-002437",
+        "prompt": "meaning",
+        "extra": [
+          "ئْ",
+          "غُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

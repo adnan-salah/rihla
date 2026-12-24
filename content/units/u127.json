@@ -1,0 +1,3646 @@
+{
+  "id": "u127",
+  "section": 5,
+  "title": "How much is it?",
+  "goal": "Read prices, and say whether there is enough.",
+  "guide": "To ask a price: بِكَمْ هٰذَا؟, \"how much is this?\", or كَمْ سِعْرُ الْكِتَابِ؟, \"what is the price of the book?\".\n\nThe answer often starts with بِـ: بِعِشْرِينَ دِينَارًا, \"for twenty dinars\".\n\nMore and less: أَكْثَرُ مِنْ, أَقَلُّ مِنْ. Dearer and cheaper: أَغْلَى مِنْ, أَرْخَصُ مِنْ.\n\nيَكْفِي means \"it is enough\": الْمَالُ يَكْفِي, \"the money is enough\"; لَا يَكْفِي, \"it is not enough\".\n\nThe word for \"expensive\" has an unusual ending. On its own it is غَالٍ, with two kasras and no ي. With ال the ي comes back: الْغَالِي. For a feminine thing: غَالِيَةٌ. A few other words behave the same way; عَالٍ, \"high\", is one.\n\nAfter the numbers 11 to 99 the thing counted is one, not many, and ends in two fathas: عِشْرُونَ دِينَارًا.",
+  "lamp": "سِعْرٌ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001491",
+      "w-001492",
+      "w-001493",
+      "w-001494",
+      "w-001495",
+      "w-001496",
+      "w-001497",
+      "w-001498",
+      "w-001499",
+      "w-001500",
+      "w-001501",
+      "w-001502",
+      "w-001503",
+      "w-001504",
+      "w-001505",
+      "w-001506",
+      "w-001507",
+      "w-001508",
+      "w-001509",
+      "w-001510",
+      "w-001511",
+      "w-001512",
+      "w-001513",
+      "w-001514"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-002035",
+      "ar": "بِكَمْ هٰذَا السِّوَارُ؟ بِعِشْرِينَ دِينَارًا.",
+      "plain": "بكم هذا السوار؟ بعشرين دينارا.",
+      "en": [
+        "How much is this bracelet? Twenty dinars."
+      ],
+      "words": [
+        "w-000271",
+        "w-000197",
+        "w-001508",
+        "w-000565",
+        "w-000566"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002036",
+      "ar": "كَمْ سِعْرُ الْكِتَابِ؟ خَمْسَةُ دَنَانِيرَ.",
+      "plain": "كم سعر الكتاب؟ خمسة دنانير.",
+      "en": [
+        "What is the price of the book? Five dinars."
+      ],
+      "words": [
+        "w-000271",
+        "w-001491",
+        "w-000101",
+        "w-000292",
+        "w-000566"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002037",
+      "ar": "هٰذَا الْحِذَاءُ غَالٍ جِدًّا.",
+      "plain": "هذا الحذاء غال جدا.",
+      "en": [
+        "These shoes are very expensive."
+      ],
+      "words": [
+        "w-000197",
+        "w-000365",
+        "w-001494",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002038",
+      "ar": "الْحَقِيبَةُ غَالِيَةٌ، لٰكِنِ الْقُبَّعَةُ رَخِيصَةٌ.",
+      "plain": "الحقيبة غالية، لكن القبعة رخيصة.",
+      "en": [
+        "The bag is expensive, but the hat is cheap."
+      ],
+      "words": [
+        "w-000272",
+        "w-001494",
+        "w-000200",
+        "w-000368",
+        "w-000520"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002039",
+      "ar": "لَا أُرِيدُ الْقَمِيصَ الْغَالِيَ.",
+      "plain": "لا أريد القميص الغالي.",
+      "en": [
+        "I do not want the expensive shirt."
+      ],
+      "words": [
+        "w-000175",
+        "w-000544",
+        "w-000366",
+        "w-001494"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002040",
+      "ar": "مَعِي عَشَرَةُ دَنَانِيرَ. هَلْ يَكْفِي هٰذَا؟",
+      "plain": "معي عشرة دنانير. هل يكفي هذا؟",
+      "en": [
+        "I have ten dinars with me. Is that enough?"
+      ],
+      "words": [
+        "w-000036",
+        "w-000297",
+        "w-000566",
+        "w-000266",
+        "w-001509",
+        "w-000197"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002041",
+      "ar": "الْمَالُ لَا يَكْفِي. يَنْقُصُ دِينَارَانِ.",
+      "plain": "المال لا يكفي. ينقص ديناران.",
+      "en": [
+        "The money is not enough. It is two dinars short."
+      ],
+      "words": [
+        "w-001492",
+        "w-000175",
+        "w-001509",
+        "w-001514",
+        "w-000566"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002042",
+      "ar": "فِي الْحَصَّالَةِ مَالٌ كَثِيرٌ.",
+      "plain": "في الحصالة مال كثير.",
+      "en": [
+        "There is a lot of money in the money box."
+      ],
+      "words": [
+        "w-000110",
+        "w-001497",
+        "w-001492",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002043",
+      "ar": "ادَّخَرَتْ لَيْلَى مَصْرُوفَهَا لِمُدَّةِ شَهْرَيْنِ.",
+      "plain": "ادخرت ليلى مصروفها لمدة شهرين.",
+      "en": [
+        "Layla saved up her pocket money for two months."
+      ],
+      "words": [
+        "w-001510",
+        "w-000160",
+        "w-001498",
+        "w-001153",
+        "w-000684"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002044",
+      "ar": "صَرَفَ سَامِي كُلَّ الْمَصْرُوفِ عَلَى الْحَلْوَى.",
+      "plain": "صرف سامي كل المصروف على الحلوى.",
+      "en": [
+        "Sami spent all the pocket money on sweets."
+      ],
+      "words": [
+        "w-001511",
+        "w-000112",
+        "w-000358",
+        "w-001498",
+        "w-000155",
+        "w-000553"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002045",
+      "ar": "كَمْ يُكَلِّفُ هٰذَا؟ يُكَلِّفُ أَكْثَرَ مِنْ مِئَةِ دِرْهَمٍ.",
+      "plain": "كم يكلف هذا؟ يكلف أكثر من مئة درهم.",
+      "en": [
+        "How much does this cost? It costs more than a hundred dirhams."
+      ],
+      "words": [
+        "w-000271",
+        "w-001512",
+        "w-000197",
+        "w-000687",
+        "w-000018",
+        "w-000679",
+        "w-001505"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002046",
+      "ar": "الْيَوْمَ خَصْمٌ كَبِيرٌ فِي الْمَحَلِّ.",
+      "plain": "اليوم خصم كبير في المحل.",
+      "en": [
+        "Today there is a big discount in the shop."
+      ],
+      "words": [
+        "w-000040",
+        "w-001495",
+        "w-000107",
+        "w-000110",
+        "w-001246"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002047",
+      "ar": "عِنْدَنَا عَرْضٌ: كِتَابَانِ بِسِعْرِ كِتَابٍ وَاحِدٍ!",
+      "plain": "عندنا عرض: كتابان بسعر كتاب واحد!",
+      "en": [
+        "We have an offer: two books for the price of one!"
+      ],
+      "words": [
+        "w-000037",
+        "w-001496",
+        "w-000101",
+        "w-001491",
+        "w-000288"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002048",
+      "ar": "دَفَعَ الْوَالِدُ الْفَاتُورَةَ.",
+      "plain": "دفع الوالد الفاتورة.",
+      "en": [
+        "The father paid the bill."
+      ],
+      "words": [
+        "w-000580",
+        "w-000233",
+        "w-001500"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002049",
+      "ar": "أَخَذَ الزَّبُونُ الْبَاقِيَ مِنَ الْبَائِعِ.",
+      "plain": "أخذ الزبون الباقي من البائع.",
+      "en": [
+        "The customer took the change from the seller."
+      ],
+      "words": [
+        "w-000301",
+        "w-000572",
+        "w-001493",
+        "w-000018",
+        "w-000336"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002050",
+      "ar": "زَادَ سِعْرُ الْخُبْزِ وَنَقَصَ سِعْرُ السُّكَّرِ.",
+      "plain": "زاد سعر الخبز ونقص سعر السكر.",
+      "en": [
+        "The price of bread went up and the price of sugar went down."
+      ],
+      "words": [
+        "w-001513",
+        "w-001491",
+        "w-000057",
+        "w-001514",
+        "w-000138"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002051",
+      "ar": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ.",
+      "plain": "في المكتبة ألف كتاب.",
+      "en": [
+        "There are a thousand books in the library."
+      ],
+      "words": [
+        "w-000110",
+        "w-000437",
+        "w-001504",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002052",
+      "ar": "هٰذَا مَبْلَغٌ كَبِيرٌ.",
+      "plain": "هذا مبلغ كبير.",
+      "en": [
+        "This is a large amount."
+      ],
+      "words": [
+        "w-000197",
+        "w-001499",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002053",
+      "ar": "الْمَاءُ مَجَّانِيٌّ فِي الْمَطْعَمِ.",
+      "plain": "الماء مجاني في المطعم.",
+      "en": [
+        "Water is free in the restaurant."
+      ],
+      "words": [
+        "w-000170",
+        "w-001503",
+        "w-000110",
+        "w-000828"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002054",
+      "ar": "قِيمَةُ الْهَدِيَّةِ لَيْسَتْ فِي سِعْرِهَا.",
+      "plain": "قيمة الهدية ليست في سعرها.",
+      "en": [
+        "The value of a gift is not in its price."
+      ],
+      "words": [
+        "w-001502",
+        "w-000379",
+        "w-000382",
+        "w-000110",
+        "w-001491"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002055",
+      "ar": "هَلِ السِّعْرُ بِالرِّيَالِ أَوْ بِالدِّرْهَمِ؟",
+      "plain": "هل السعر بالريال أو بالدرهم؟",
+      "en": [
+        "Is the price in riyals or in dirhams?"
+      ],
+      "words": [
+        "w-000266",
+        "w-001491",
+        "w-001506",
+        "w-000215",
+        "w-001505"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002056",
+      "ar": "تَكْلِفَةُ الرِّحْلَةِ خَمْسُونَ دِينَارًا.",
+      "plain": "تكلفة الرحلة خمسون دينارا.",
+      "en": [
+        "The cost of the trip is fifty dinars."
+      ],
+      "words": [
+        "w-001501",
+        "w-000190",
+        "w-000674",
+        "w-000566"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002057",
+      "ar": "عِيدُ مِيلَادِ أُخْتِي يَوْمَ الْأَحَدِ.",
+      "plain": "عيد ميلاد أختي يوم الأحد.",
+      "en": [
+        "My sister's birthday is on Sunday."
+      ],
+      "words": [
+        "w-000728",
+        "w-001507",
+        "w-000228",
+        "w-000040",
+        "w-000628"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002058",
+      "ar": "كَفَى الْمَالُ لِلْهَدِيَّةِ.",
+      "plain": "كفى المال للهدية.",
+      "en": [
+        "The money was enough for the gift."
+      ],
+      "words": [
+        "w-001509",
+        "w-001492",
+        "w-000379"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002059",
+      "ar": "عِيدُ مِيلَادِ الْجَدَّةِ بَعْدَ أُسْبُوعٍ. قَالَ سَامِي لِلَيْلَى: سَنَشْتَرِي هَدِيَّةً.",
+      "plain": "عيد ميلاد الجدة بعد أسبوع. قال سامي لليلى: سنشتري هدية.",
+      "en": [
+        "The grandmother's birthday is in a week. Sami said to Layla: we will buy a gift."
+      ],
+      "words": [
+        "w-000728",
+        "w-001507",
+        "w-000154",
+        "w-000216",
+        "w-000634",
+        "w-000104",
+        "w-000112",
+        "w-000160",
+        "w-000521",
+        "w-000379"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002060",
+      "ar": "فَتَحَ سَامِي الْحَصَّالَةَ وَعَدَّ الْمَالَ: سَبْعَةُ دَنَانِيرَ. وَفِي حَصَّالَةِ لَيْلَى خَمْسَةٌ.",
+      "plain": "فتح سامي الحصالة وعد المال: سبعة دنانير. وفي حصالة ليلى خمسة.",
+      "en": [
+        "Sami opened the money box and counted the money: seven dinars. And in Layla's money box are five."
+      ],
+      "words": [
+        "w-000056",
+        "w-000112",
+        "w-001497",
+        "w-000581",
+        "w-001492",
+        "w-000294",
+        "w-000566",
+        "w-000110",
+        "w-000160",
+        "w-000292"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002061",
+      "ar": "فِي الْمَحَلِّ سِوَارٌ جَمِيلٌ. سَأَلَتْ لَيْلَى: بِكَمْ هٰذَا السِّوَارُ؟",
+      "plain": "في المحل سوار جميل. سألت ليلى: بكم هذا السوار؟",
+      "en": [
+        "In the shop is a beautiful bracelet. Layla asked: how much is this bracelet?"
+      ],
+      "words": [
+        "w-000110",
+        "w-001246",
+        "w-001508",
+        "w-000111",
+        "w-000173",
+        "w-000160",
+        "w-000271",
+        "w-000197"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002062",
+      "ar": "قَالَ الْبَائِعُ: بِعِشْرِينَ دِينَارًا. قَالَ سَامِي: هٰذَا غَالٍ! الْمَالُ لَا يَكْفِي.",
+      "plain": "قال البائع: بعشرين دينارا. قال سامي: هذا غال! المال لا يكفي.",
+      "en": [
+        "The seller said: twenty dinars. Sami said: that is expensive! The money is not enough."
+      ],
+      "words": [
+        "w-000104",
+        "w-000336",
+        "w-000565",
+        "w-000566",
+        "w-000112",
+        "w-000197",
+        "w-001494",
+        "w-001492",
+        "w-000175",
+        "w-001509"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002063",
+      "ar": "سَأَلَتْ لَيْلَى: وَهٰذَا الْعِطْرُ؟ قَالَ الْبَائِعُ: هُوَ أَيْضًا أَغْلَى مِنَ الْمَبْلَغِ.",
+      "plain": "سألت ليلى: وهذا العطر؟ قال البائع: هو أيضا أغلى من المبلغ.",
+      "en": [
+        "Layla asked: and this perfume? The seller said: it too is dearer than the amount."
+      ],
+      "words": [
+        "w-000173",
+        "w-000160",
+        "w-000197",
+        "w-000908",
+        "w-000104",
+        "w-000336",
+        "w-000032",
+        "w-000342",
+        "w-001311",
+        "w-000018",
+        "w-001499"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002064",
+      "ar": "نَظَرَتْ لَيْلَى إِلَى رَفٍّ صَغِيرٍ. هُنَاكَ إِطَارُ صُورَةٍ مِنَ الْخَشَبِ. السِّعْرُ: عَشَرَةُ دَنَانِيرَ.",
+      "plain": "نظرت ليلى إلى رف صغير. هناك إطار صورة من الخشب. السعر: عشرة دنانير.",
+      "en": [
+        "Layla looked at a small shelf. There is a wooden picture frame there. The price: ten dinars."
+      ],
+      "words": [
+        "w-000088",
+        "w-000160",
+        "w-000161",
+        "w-000284",
+        "w-000108",
+        "w-000260",
+        "w-001363",
+        "w-000227",
+        "w-000018",
+        "w-000063",
+        "w-001491",
+        "w-000297",
+        "w-000566"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002065",
+      "ar": "قَالَ الْبَائِعُ: وَالْيَوْمَ عِنْدَنَا خَصْمٌ. الْإِطَارُ بِثَمَانِيَةِ دَنَانِيرَ فَقَطْ.",
+      "plain": "قال البائع: واليوم عندنا خصم. الإطار بثمانية دنانير فقط.",
+      "en": [
+        "The seller said: and today we have a discount. The frame is only eight dinars."
+      ],
+      "words": [
+        "w-000104",
+        "w-000336",
+        "w-000040",
+        "w-000037",
+        "w-001495",
+        "w-001363",
+        "w-000295",
+        "w-000566",
+        "w-000360"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002066",
+      "ar": "دَفَعَ سَامِي ثَمَانِيَةَ دَنَانِيرَ، وَبِالْبَاقِي طَبَعَتْ لَيْلَى صُورَةَ الْعَائِلَةِ.",
+      "plain": "دفع سامي ثمانية دنانير، وبالباقي طبعت ليلى صورة العائلة.",
+      "en": [
+        "Sami paid eight dinars, and with the rest Layla printed the family picture."
+      ],
+      "words": [
+        "w-000580",
+        "w-000112",
+        "w-000295",
+        "w-000566",
+        "w-001493",
+        "w-001201",
+        "w-000160",
+        "w-000227",
+        "w-000232"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002067",
+      "ar": "بَعْدَ أُسْبُوعٍ فَتَحَتِ الْجَدَّةُ الْهَدِيَّةَ وَابْتَسَمَتْ.",
+      "plain": "بعد أسبوع فتحت الجدة الهدية وابتسمت.",
+      "en": [
+        "A week later the grandmother opened the gift and smiled."
+      ],
+      "words": [
+        "w-000216",
+        "w-000634",
+        "w-000056",
+        "w-000154",
+        "w-000379",
+        "w-000906"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-002068",
+      "ar": "قَالَتْ: هٰذِهِ أَغْلَى هَدِيَّةٍ! ضَحِكَ سَامِي: لَا يَا جَدَّتِي، هِيَ الْأَرْخَصُ فِي الْمَحَلِّ!",
+      "plain": "قالت: هذه أغلى هدية! ضحك سامي: لا يا جدتي، هي الأرخص في المحل!",
+      "en": [
+        "She said: this is the dearest gift! Sami laughed: no, Grandma, it is the cheapest in the shop!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000198",
+        "w-001311",
+        "w-000379",
+        "w-000081",
+        "w-000112",
+        "w-000175",
+        "w-000316",
+        "w-000154",
+        "w-000202",
+        "w-001312",
+        "w-000110",
+        "w-001246"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u127.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007389",
+        "x-0007390",
+        "x-0007391",
+        "x-0007392",
+        "x-0007393",
+        "x-0007394",
+        "x-0007395",
+        "x-0007396",
+        "x-0007397",
+        "x-0007398"
+      ]
+    },
+    {
+      "id": "u127.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007399",
+        "x-0007400",
+        "x-0007401",
+        "x-0007402",
+        "x-0007403",
+        "x-0007404",
+        "x-0007405",
+        "x-0007406",
+        "x-0007407",
+        "x-0007408"
+      ]
+    },
+    {
+      "id": "u127.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007409",
+        "x-0007410",
+        "x-0007411",
+        "x-0007412",
+        "x-0007413",
+        "x-0007414",
+        "x-0007415",
+        "x-0007416",
+        "x-0007417"
+      ]
+    },
+    {
+      "id": "u127.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007418",
+        "x-0007419",
+        "x-0007420",
+        "x-0007421",
+        "x-0007422",
+        "x-0007423",
+        "x-0007424",
+        "x-0007425",
+        "x-0007426",
+        "x-0007427"
+      ]
+    },
+    {
+      "id": "u127.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007428",
+        "x-0007429",
+        "x-0007430",
+        "x-0007431",
+        "x-0007432",
+        "x-0007433",
+        "x-0007434",
+        "x-0007435",
+        "x-0007436"
+      ]
+    },
+    {
+      "id": "u127.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007437",
+        "x-0007438",
+        "x-0007439",
+        "x-0007440",
+        "x-0007441",
+        "x-0007442",
+        "x-0007443",
+        "x-0007444"
+      ]
+    },
+    {
+      "id": "u127.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007445",
+        "x-0007446",
+        "x-0007447",
+        "x-0007448",
+        "x-0007449",
+        "x-0007450",
+        "x-0007451",
+        "x-0007452"
+      ]
+    },
+    {
+      "id": "u127.8",
+      "title": "Story: The birthday present",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007453",
+        "x-0007454",
+        "x-0007455",
+        "x-0007456",
+        "x-0007457",
+        "x-0007458",
+        "x-0007459",
+        "x-0007460",
+        "x-0007461"
+      ]
+    },
+    {
+      "id": "u127.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0007462",
+        "x-0007463",
+        "x-0007464",
+        "x-0007465",
+        "x-0007466",
+        "x-0007467",
+        "x-0007468",
+        "x-0007469",
+        "x-0007470",
+        "x-0007471"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0007389",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001491",
+        "options": [
+          "price",
+          "rooster",
+          "activity"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007390",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001491",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سِعْر",
+        "word": "w-001491",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "ذُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007391",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001492",
+        "options": [
+          "money",
+          "congratulations",
+          "rug"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007392",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001492",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَال",
+        "word": "w-001492",
+        "prompt": "meaning",
+        "extra": [
+          "شْ",
+          "زْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007393",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001493",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001493",
+        "options": [
+          "the change",
+          "laundry",
+          "ground (of a floor)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007394",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001493",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْبَاقِي",
+        "word": "w-001493",
+        "prompt": "meaning",
+        "extra": [
+          "ذَّ",
+          "ة"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007395",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001494",
+        "options": [
+          "expensive",
+          "lighthouse",
+          "chimney"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007396",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَالٍ",
+        "word": "w-001494",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "رِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007397",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001495",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001495",
+        "options": [
+          "discount",
+          "west",
+          "month"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007398",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001495",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَصْم",
+        "word": "w-001495",
+        "prompt": "meaning",
+        "extra": [
+          "مُّ",
+          "كُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007399",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001496",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001496",
+        "options": [
+          "offer",
+          "rest",
+          "he won"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007400",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001496",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَرْض",
+        "word": "w-001496",
+        "prompt": "meaning",
+        "extra": [
+          "دّ",
+          "ع"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007401",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001497",
+        "options": [
+          "money box",
+          "teeth",
+          "narrow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007402",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001497",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَصَّالَة",
+        "word": "w-001497",
+        "prompt": "meaning",
+        "extra": [
+          "لّ",
+          "وَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007403",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001498",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001498",
+        "options": [
+          "pocket money",
+          "all together",
+          "whole"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007404",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001498",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَصْرُوف",
+        "word": "w-001498",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "لَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007405",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001499",
+        "options": [
+          "amount (of money)",
+          "eye",
+          "cucumbers"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007406",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001499",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَبْلَغ",
+        "word": "w-001499",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "ة"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007407",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001500",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001500",
+        "options": [
+          "bill",
+          "stem",
+          "people on foot"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007408",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001500",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَاتُورَة",
+        "word": "w-001500",
+        "prompt": "meaning",
+        "extra": [
+          "دًّ",
+          "يَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007409",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001501",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001501",
+        "options": [
+          "cost",
+          "chance",
+          "he likes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007410",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001501",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَكْلِفَة",
+        "word": "w-001501",
+        "prompt": "meaning",
+        "extra": [
+          "ثِّ",
+          "قَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007411",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001502",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001502",
+        "options": [
+          "value",
+          "glad",
+          "quarter (of an old town)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007412",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001502",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِيمَة",
+        "word": "w-001502",
+        "prompt": "meaning",
+        "extra": [
+          "ظ",
+          "ا"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007413",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001503",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001503",
+        "options": [
+          "free (costing nothing)",
+          "skilful",
+          "brush"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007414",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001503",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَجَّانِيّ",
+        "word": "w-001503",
+        "prompt": "meaning",
+        "extra": [
+          "جْ",
+          "لً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007415",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001504",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001504",
+        "options": [
+          "a thousand",
+          "entry",
+          "orange (colour)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007416",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001504",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَلْف",
+        "word": "w-001504",
+        "prompt": "meaning",
+        "extra": [
+          "جُ",
+          "عَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007417",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001505",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001505",
+        "options": [
+          "dirham (money)",
+          "he sold",
+          "he donated"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007418",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001505",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دِرْهَم",
+        "word": "w-001505",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "أَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007419",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001506",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001506",
+        "options": [
+          "riyal (money)",
+          "trees",
+          "restaurant"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007420",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001506",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيَال",
+        "word": "w-001506",
+        "prompt": "meaning",
+        "extra": [
+          "ز",
+          "نً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007421",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001507",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001507",
+        "options": [
+          "birth (عِيدُ مِيلَادٍ: a birthday)",
+          "you (to a boy or man)",
+          "he moved away"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007422",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001507",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِيلَاد",
+        "word": "w-001507",
+        "prompt": "meaning",
+        "extra": [
+          "خْ",
+          "شَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007423",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001508",
+        "options": [
+          "bracelet",
+          "cage",
+          "shelf"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007424",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سِوَار",
+        "word": "w-001508",
+        "prompt": "meaning",
+        "extra": [
+          "تُّ",
+          "ش"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007425",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001509",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001509",
+        "options": [
+          "it was enough",
+          "Muslim",
+          "it landed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007426",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001509",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَفَى",
+        "word": "w-001509",
+        "prompt": "meaning",
+        "extra": [
+          "كِّ",
+          "حُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007427",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001510",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001510",
+        "options": [
+          "he saved up",
+          "copper",
+          "youth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007428",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001510",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ادَّخَرَ",
+        "word": "w-001510",
+        "prompt": "meaning",
+        "extra": [
+          "ثِّ",
+          "حِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007429",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001511",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001511",
+        "options": [
+          "he spent (money)",
+          "polite",
+          "tired"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007430",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001511",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَرَفَ",
+        "word": "w-001511",
+        "prompt": "meaning",
+        "extra": [
+          "صُ",
+          "كَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007431",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001512",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001512",
+        "options": [
+          "it cost",
+          "ready",
+          "a piece of news"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007432",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001512",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَلَّفَ",
+        "word": "w-001512",
+        "prompt": "meaning",
+        "extra": [
+          "عْ",
+          "حْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007433",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001513",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001513",
+        "options": [
+          "it went up",
+          "team",
+          "bear"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007434",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001513",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَادَ",
+        "word": "w-001513",
+        "prompt": "meaning",
+        "extra": [
+          "سِ",
+          "كْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007435",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001514",
+        "options": [
+          "it went down",
+          "he obeyed",
+          "head"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007436",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001514",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَقَصَ",
+        "word": "w-001514",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007437",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002035",
+        "options": [
+          "How much is this bracelet? Twenty dinars.",
+          "Today there is a big discount in the shop.",
+          "I do not want the expensive shirt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007438",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002036",
+        "options": [
+          "What is the price of the book? Five dinars.",
+          "The cost of the trip is fifty dinars.",
+          "The father paid the bill."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007439",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002037",
+        "options": [
+          "These shoes are very expensive.",
+          "The value of a gift is not in its price.",
+          "I do not want the expensive shirt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007440",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002038",
+        "options": [
+          "The bag is expensive, but the hat is cheap.",
+          "The money is not enough. It is two dinars short.",
+          "What is the price of the book? Five dinars."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007441",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002039",
+        "options": [
+          "I do not want the expensive shirt.",
+          "Water is free in the restaurant.",
+          "Sami spent all the pocket money on sweets."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007442",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001509",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002040",
+        "options": [
+          "I have ten dinars with me. Is that enough?",
+          "How much does this cost? It costs more than a hundred dirhams.",
+          "Water is free in the restaurant."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007443",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002041",
+        "options": [
+          "The money is not enough. It is two dinars short.",
+          "The bag is expensive, but the hat is cheap.",
+          "Today there is a big discount in the shop."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007444",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002042",
+        "options": [
+          "There is a lot of money in the money box.",
+          "The price of bread went up and the price of sugar went down.",
+          "What is the price of the book? Five dinars."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007445",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002035"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007446",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002036"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007447",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002037"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007448",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002038"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007449",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001491",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002055",
+        "gap": 1,
+        "options": [
+          "السِّعْرُ",
+          "الْيَوْمَ",
+          "صَرَفَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007450",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001501",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002056",
+        "gap": 0,
+        "options": [
+          "تَكْلِفَةُ",
+          "رَفٍّ",
+          "السُّكَّرِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007451",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001507",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002057",
+        "gap": 1,
+        "options": [
+          "مِيلَادِ",
+          "رَخِيصَةٌ",
+          "صَرَفَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007452",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001509",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002058",
+        "gap": 0,
+        "options": [
+          "كَفَى",
+          "لِمُدَّةِ",
+          "أَلْفُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007453",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001507",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002059",
+        "options": [
+          "The grandmother's birthday is in a week. Sami said to Layla: we will buy a gift.",
+          "She said: this is the dearest gift! Sami laughed: no, Grandma, it is the cheapest in the shop!",
+          "Sami opened the money box and counted the money: seven dinars. And in Layla's money box are five."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007454",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002060",
+        "options": [
+          "Sami opened the money box and counted the money: seven dinars. And in Layla's money box are five.",
+          "Layla asked: and this perfume? The seller said: it too is dearer than the amount.",
+          "The seller said: and today we have a discount. The frame is only eight dinars."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007455",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002061",
+        "options": [
+          "In the shop is a beautiful bracelet. Layla asked: how much is this bracelet?",
+          "A week later the grandmother opened the gift and smiled.",
+          "Sami paid eight dinars, and with the rest Layla printed the family picture."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007456",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002062",
+        "options": [
+          "The seller said: twenty dinars. Sami said: that is expensive! The money is not enough.",
+          "The grandmother's birthday is in a week. Sami said to Layla: we will buy a gift.",
+          "She said: this is the dearest gift! Sami laughed: no, Grandma, it is the cheapest in the shop!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007457",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002059",
+          "s-002060",
+          "s-002061",
+          "s-002062",
+          "s-002063",
+          "s-002064",
+          "s-002065",
+          "s-002066",
+          "s-002067",
+          "s-002068"
+        ],
+        "question": "How much money do the children have altogether?",
+        "options": [
+          "Twelve dinars",
+          "Twenty dinars",
+          "Seven dinars"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007458",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002059",
+          "s-002060",
+          "s-002061",
+          "s-002062",
+          "s-002063",
+          "s-002064",
+          "s-002065",
+          "s-002066",
+          "s-002067",
+          "s-002068"
+        ],
+        "question": "Why did they not buy the bracelet?",
+        "options": [
+          "It cost more than they had",
+          "Layla did not like it",
+          "The shop was closing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007459",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002059",
+          "s-002060",
+          "s-002061",
+          "s-002062",
+          "s-002063",
+          "s-002064",
+          "s-002065",
+          "s-002066",
+          "s-002067",
+          "s-002068"
+        ],
+        "question": "How much did they pay for the frame?",
+        "options": [
+          "Eight dinars",
+          "Ten dinars",
+          "Five dinars"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007460",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002059",
+          "s-002060",
+          "s-002061",
+          "s-002062",
+          "s-002063",
+          "s-002064",
+          "s-002065",
+          "s-002066",
+          "s-002067",
+          "s-002068"
+        ],
+        "question": "What did Layla do with the rest of the money?",
+        "options": [
+          "She printed the family picture",
+          "She bought sweets",
+          "She put it back in the money box"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007461",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001508",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-002059",
+          "s-002060",
+          "s-002061",
+          "s-002062",
+          "s-002063",
+          "s-002064",
+          "s-002065",
+          "s-002066",
+          "s-002067",
+          "s-002068"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007462",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001327",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001327",
+        "options": [
+          "he compared",
+          "copper",
+          "programmer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007463",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001441",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001441",
+        "options": [
+          "entry",
+          "expensive",
+          "leg"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007464",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001450",
+        "options": [
+          "waiting",
+          "soap",
+          "pure"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007465",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001380",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001380",
+        "options": [
+          "flowerpot",
+          "flour",
+          "closing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007466",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000366",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001833",
+        "options": [
+          "The shirt is dry now.",
+          "The mechanic is fixing the car.",
+          "The dog dug in the garden."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007467",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001060",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001941",
+        "options": [
+          "Adam slipped on the wet ground.",
+          "The farmer put the compost in the garden bed.",
+          "Sami said: open the door! The robot opened the door. Good!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007468",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001793",
+        "options": [
+          "My grandfather said: and there, under the lantern, was the copper shop. In my youth I worked there.",
+          "The lifeguard warned the boys.",
+          "The distance between the house and the school is short."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007469",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001389",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَوْض",
+        "word": "w-001389",
+        "prompt": "meaning",
+        "extra": [
+          "نِ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007470",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001314",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَصْعَب",
+        "word": "w-001314",
+        "prompt": "meaning",
+        "extra": [
+          "طِّ",
+          "لَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007471",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001457",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِيجَار",
+        "word": "w-001457",
+        "prompt": "meaning",
+        "extra": [
+          "نُ",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

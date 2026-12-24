@@ -1,0 +1,10 @@
+{
+  "name": "rihla",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "check": "node tools/check.js",
+    "start": "node tools/serve.js"
+  }
+}

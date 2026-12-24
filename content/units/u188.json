@@ -1,0 +1,2397 @@
+{
+  "id": "u188",
+  "section": 6,
+  "title": "Weather and sport",
+  "goal": "Read numbers and results inside a piece of news.",
+  "guide": "Weather and sport news are full of numbers. The skill is to know what each number is counting.\n\nIn a forecast, two numbers come as a pair: درجة الحرارة العظمى, \"the highest temperature\", and الصغرى, \"the lowest\". Wind has a direction and a speed.\n\nThe word متوقع, \"expected\", tells you a forecast is a careful guess, not a fact.\n\nIn a match report, the score is often written in words: بهدفين مقابل هدف, \"by two goals to one\". The winner's number comes first.\n\nA number after الدقيقة is the minute of the match: في الدقيقة 88.\n\nA match has two halves: الشوط الأول and الشوط الثاني.\n\nAs you read the match, keep the score in your head. After each goal, say what the score is now.\n\nThe forecast, the teams and the match are made up. The first line says so.",
+  "lamp": "كأس",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002450",
+      "w-002451",
+      "w-002452",
+      "w-002453",
+      "w-002454",
+      "w-002455",
+      "w-002456",
+      "w-002457",
+      "w-002458",
+      "w-002459"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003699",
+      "ar": "سَمِعْنَا نَشْرَةَ الطَّقْسِ.",
+      "plain": "سمعنا نشرة الطقس.",
+      "en": [
+        "We heard the weather forecast."
+      ],
+      "words": [
+        "w-000749",
+        "w-002450",
+        "w-000931"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003700",
+      "ar": "دَرَجَةُ الْحَرَارَةِ الْعُظْمَى الْيَوْمَ ثَلَاثُونَ.",
+      "plain": "درجة الحرارة العظمى اليوم ثلاثون.",
+      "en": [
+        "The highest temperature today is thirty."
+      ],
+      "words": [
+        "w-000940",
+        "w-000796",
+        "w-002451",
+        "w-000040",
+        "w-000672"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003701",
+      "ar": "دَرَجَةُ الْحَرَارَةِ الصُّغْرَى فِي اللَّيْلِ.",
+      "plain": "درجة الحرارة الصغرى في الليل.",
+      "en": [
+        "The lowest temperature is in the night."
+      ],
+      "words": [
+        "w-000940",
+        "w-000796",
+        "w-002452",
+        "w-000110",
+        "w-000127"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003702",
+      "ar": "الْمَطَرُ مُتَوَقَّعٌ غَدًا.",
+      "plain": "المطر متوقع غدا.",
+      "en": [
+        "Rain is expected tomorrow."
+      ],
+      "words": [
+        "w-000071",
+        "w-002453",
+        "w-000725"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003703",
+      "ar": "فَازَ فَرِيقُنَا بِالْكَأْسِ.",
+      "plain": "فاز فريقنا بالكأس.",
+      "en": [
+        "Our team won the cup."
+      ],
+      "words": [
+        "w-000665",
+        "w-000650",
+        "w-002454"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003704",
+      "ar": "تَبْدَأُ الْبُطُولَةُ فِي الصَّيْفِ.",
+      "plain": "تبدأ البطولة في الصيف.",
+      "en": [
+        "The championship begins in summer."
+      ],
+      "words": [
+        "w-000606",
+        "w-002455",
+        "w-000110",
+        "w-000130"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003705",
+      "ar": "انْتَهَى الشَّوْطُ الْأَوَّلُ.",
+      "plain": "انتهى الشوط الأول.",
+      "en": [
+        "The first half ended."
+      ],
+      "words": [
+        "w-000708",
+        "w-002456",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003706",
+      "ar": "تَعَادَلَ الْفَرِيقَانِ.",
+      "plain": "تعادل الفريقان.",
+      "en": [
+        "The two teams drew."
+      ],
+      "words": [
+        "w-002457",
+        "w-000650"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003707",
+      "ar": "لَعِبْنَا ضِدَّ فَرِيقِ الْمَدْرَسَةِ.",
+      "plain": "لعبنا ضد فريق المدرسة.",
+      "en": [
+        "We played against the school team."
+      ],
+      "words": [
+        "w-000038",
+        "w-002458",
+        "w-000650",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003708",
+      "ar": "فُزْنَا بِثَلَاثَةِ أَهْدَافٍ مُقَابِلَ هَدَفٍ.",
+      "plain": "فزنا بثلاثة أهداف مقابل هدف.",
+      "en": [
+        "We won by three goals to one."
+      ],
+      "words": [
+        "w-000665",
+        "w-000290",
+        "w-000652",
+        "w-000880"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003709",
+      "ar": "أَقْرَأُ الْأَخْبَارَ الرِّيَاضِيَّةَ.",
+      "plain": "أقرأ الأخبار الرياضية.",
+      "en": [
+        "I read the sports news."
+      ],
+      "words": [
+        "w-000172",
+        "w-000768",
+        "w-002459"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003710",
+      "ar": "الطَّقْسُ وَالرِّيَاضَةُ مِنْ صَحِيفَةِ «أَخْبَارُ الزَّيْتُونِ». كُلُّ مَا هُنَا مِنَ الْخَيَالِ.",
+      "plain": "الطقس والرياضة من صحيفة «أخبار الزيتون». كل ما هنا من الخيال.",
+      "en": [
+        "Weather and sport from the newspaper \"Olive Town News\". Everything here is from the imagination."
+      ],
+      "words": [
+        "w-000931",
+        "w-000643",
+        "w-000018",
+        "w-002435",
+        "w-000768",
+        "w-000528",
+        "w-000358",
+        "w-000221",
+        "w-000259",
+        "w-001186"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003711",
+      "ar": "نَشْرَةُ الطَّقْسِ. غَدًا الْأَحَدَ: الْجَوُّ غَائِمٌ فِي الصَّبَاحِ، وَالْمَطَرُ مُتَوَقَّعٌ بَعْدَ الظُّهْرِ.",
+      "plain": "نشرة الطقس. غدا الأحد: الجو غائم في الصباح، والمطر متوقع بعد الظهر.",
+      "en": [
+        "The weather forecast. Tomorrow, Sunday: cloudy in the morning, and rain is expected in the afternoon."
+      ],
+      "words": [
+        "w-002450",
+        "w-000931",
+        "w-000725",
+        "w-000628",
+        "w-002378",
+        "w-000935",
+        "w-000110",
+        "w-000209",
+        "w-000071",
+        "w-002453",
+        "w-000216",
+        "w-000733"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003712",
+      "ar": "دَرَجَةُ الْحَرَارَةِ الْعُظْمَى 17، وَالصُّغْرَى 9.",
+      "plain": "درجة الحرارة العظمى 17، والصغرى 9.",
+      "en": [
+        "The highest temperature 17, and the lowest 9."
+      ],
+      "words": [
+        "w-000940",
+        "w-000796",
+        "w-002451",
+        "w-002452"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003713",
+      "ar": "الرِّيَاحُ مِنَ الشَّمَالِ، وَسُرْعَتُهَا 30 كِيلُومِتْرًا فِي السَّاعَةِ.",
+      "plain": "الرياح من الشمال، وسرعتها 30 كيلومترا في الساعة.",
+      "en": [
+        "The winds are from the north, and their speed is 30 kilometres an hour."
+      ],
+      "words": [
+        "w-000932",
+        "w-000018",
+        "w-000870",
+        "w-000659",
+        "w-000862",
+        "w-000110",
+        "w-000225"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003714",
+      "ar": "يَوْمَ الِاثْنَيْنِ: الْجَوُّ مُشْمِسٌ، وَالْحَرَارَةُ تَرْتَفِعُ إِلَى 21 دَرَجَةً.",
+      "plain": "يوم الاثنين: الجو مشمس، والحرارة ترتفع إلى 21 درجة.",
+      "en": [
+        "On Monday: sunny, and the temperature rises to 21 degrees."
+      ],
+      "words": [
+        "w-000040",
+        "w-000629",
+        "w-002378",
+        "w-000934",
+        "w-000796",
+        "w-001148",
+        "w-000161",
+        "w-000940"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003715",
+      "ar": "الْأَخْبَارُ الرِّيَاضِيَّةُ. فَازَ فَرِيقُ الزَّيْتُونِ أَمْسِ بِكَأْسِ الْبُطُولَةِ، بَعْدَ فَوْزِهِ عَلَى فَرِيقِ الْمِينَاءِ بِهَدَفَيْنِ مُقَابِلَ هَدَفٍ.",
+      "plain": "الأخبار الرياضية. فاز فريق الزيتون أمس بكأس البطولة، بعد فوزه على فريق الميناء بهدفين مقابل هدف.",
+      "en": [
+        "The sports news. The Olive Town team won the championship cup yesterday, after its win over the Port team by two goals to one."
+      ],
+      "words": [
+        "w-000768",
+        "w-002459",
+        "w-000665",
+        "w-000650",
+        "w-000528",
+        "w-000724",
+        "w-002454",
+        "w-002455",
+        "w-000216",
+        "w-002151",
+        "w-000155",
+        "w-000853",
+        "w-000652",
+        "w-000880"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003716",
+      "ar": "فِي الشَّوْطِ الْأَوَّلِ سَجَّلَ فَرِيقُ الْمِينَاءِ هَدَفًا فِي الدَّقِيقَةِ 12.",
+      "plain": "في الشوط الأول سجل فريق الميناء هدفا في الدقيقة 12.",
+      "en": [
+        "In the first half the Port team scored a goal in the 12th minute."
+      ],
+      "words": [
+        "w-000110",
+        "w-002456",
+        "w-000604",
+        "w-001563",
+        "w-000650",
+        "w-000853",
+        "w-000652",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003717",
+      "ar": "فِي الشَّوْطِ الثَّانِي تَعَادَلَ الْفَرِيقَانِ فِي الدَّقِيقَةِ 60، ثُمَّ سَجَّلَ الزَّيْتُونُ هَدَفَ الْفَوْزِ فِي الدَّقِيقَةِ 88.",
+      "plain": "في الشوط الثاني تعادل الفريقان في الدقيقة 60، ثم سجل الزيتون هدف الفوز في الدقيقة 88.",
+      "en": [
+        "In the second half the two teams drew level in the 60th minute, then Olive Town scored the winning goal in the 88th minute."
+      ],
+      "words": [
+        "w-000110",
+        "w-002456",
+        "w-000686",
+        "w-002457",
+        "w-000650",
+        "w-000685",
+        "w-000189",
+        "w-001563",
+        "w-000528",
+        "w-000652",
+        "w-002151"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003718",
+      "ar": "حَضَرَ الْمُبَارَاةَ 4,000 شَخْصٍ. قَالَ مُدَرِّبُ الزَّيْتُونِ: «لَعِبْنَا ضِدَّ فَرِيقٍ قَوِيٍّ، وَلَمْ نَتَوَقَّفْ حَتَّى آخِرِ دَقِيقَةٍ».",
+      "plain": "حضر المباراة 4,000 شخص. قال مدرب الزيتون: «لعبنا ضد فريق قوي، ولم نتوقف حتى آخر دقيقة».",
+      "en": [
+        "4,000 people attended the match. The Olive Town coach said: \"We played against a strong team, and we did not stop until the last minute.\""
+      ],
+      "words": [
+        "w-001124",
+        "w-000651",
+        "w-000337",
+        "w-000104",
+        "w-001096",
+        "w-000528",
+        "w-000038",
+        "w-002458",
+        "w-000650",
+        "w-000242",
+        "w-001056",
+        "w-000866",
+        "w-000706",
+        "w-000167",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003719",
+      "ar": "هٰذِهِ أَوَّلُ مَرَّةٍ يَفُوزُ فِيهَا الْفَرِيقُ بِالْكَأْسِ مُنْذُ عَشْرِ سَنَوَاتٍ.",
+      "plain": "هذه أول مرة يفوز فيها الفريق بالكأس منذ عشر سنوات.",
+      "en": [
+        "This is the first time the team has won the cup in ten years."
+      ],
+      "words": [
+        "w-000198",
+        "w-000604",
+        "w-000898",
+        "w-000665",
+        "w-000110",
+        "w-000650",
+        "w-002454",
+        "w-001152",
+        "w-000297",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u188.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011511",
+        "x-0011512",
+        "x-0011513",
+        "x-0011514",
+        "x-0011515",
+        "x-0011516",
+        "x-0011517",
+        "x-0011518",
+        "x-0011519",
+        "x-0011520"
+      ]
+    },
+    {
+      "id": "u188.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011521",
+        "x-0011522",
+        "x-0011523",
+        "x-0011524",
+        "x-0011525",
+        "x-0011526",
+        "x-0011527",
+        "x-0011528",
+        "x-0011529",
+        "x-0011530"
+      ]
+    },
+    {
+      "id": "u188.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011531",
+        "x-0011532",
+        "x-0011533",
+        "x-0011534",
+        "x-0011535",
+        "x-0011536",
+        "x-0011537",
+        "x-0011538"
+      ]
+    },
+    {
+      "id": "u188.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011539",
+        "x-0011540",
+        "x-0011541",
+        "x-0011542",
+        "x-0011543",
+        "x-0011544",
+        "x-0011545",
+        "x-0011546"
+      ]
+    },
+    {
+      "id": "u188.5",
+      "title": "Story: Tomorrow's weather and the final",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011547",
+        "x-0011548",
+        "x-0011549",
+        "x-0011550",
+        "x-0011551",
+        "x-0011552",
+        "x-0011553",
+        "x-0011554",
+        "x-0011555"
+      ]
+    },
+    {
+      "id": "u188.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011556",
+        "x-0011557",
+        "x-0011558",
+        "x-0011559",
+        "x-0011560",
+        "x-0011561",
+        "x-0011562",
+        "x-0011563",
+        "x-0011564",
+        "x-0011565"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011511",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002450",
+        "options": [
+          "bulletin (نَشْرَةُ الطَّقْسِ: the weather forecast)",
+          "the Tigris",
+          "fist"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011512",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَشْرَة",
+        "word": "w-002450",
+        "prompt": "meaning",
+        "extra": [
+          "ثُّ",
+          "صْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011513",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002451",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002451",
+        "options": [
+          "highest",
+          "clerk",
+          "he drew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011514",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002451",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُظْمَى",
+        "word": "w-002451",
+        "prompt": "meaning",
+        "extra": [
+          "سِ",
+          "قّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011515",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002452",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002452",
+        "options": [
+          "lowest",
+          "he found",
+          "money"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011516",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002452",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صُغْرَى",
+        "word": "w-002452",
+        "prompt": "meaning",
+        "extra": [
+          "ضِ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011517",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002453",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002453",
+        "options": [
+          "expected",
+          "shy",
+          "brave"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011518",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002453",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَوَقَّع",
+        "word": "w-002453",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "دِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011519",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002454",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002454",
+        "options": [
+          "cup",
+          "please (on notices)",
+          "cabin"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011520",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002454",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَأْس",
+        "word": "w-002454",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "ظ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011521",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002455",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002455",
+        "options": [
+          "championship",
+          "hotel",
+          "taking part"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011522",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002455",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بُطُولَة",
+        "word": "w-002455",
+        "prompt": "meaning",
+        "extra": [
+          "ظِ",
+          "ا"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011523",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002456",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002456",
+        "options": [
+          "half (of a match)",
+          "he accepted",
+          "zero"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011524",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002456",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَوْط",
+        "word": "w-002456",
+        "prompt": "meaning",
+        "extra": [
+          "نً",
+          "ثَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011525",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002457",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002457",
+        "options": [
+          "he drew level",
+          "he needed",
+          "he was surprised"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011526",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002457",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَعَادَلَ",
+        "word": "w-002457",
+        "prompt": "meaning",
+        "extra": [
+          "أ",
+          "ف"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011527",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002458",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002458",
+        "options": [
+          "against",
+          "thank you",
+          "he understood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011528",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002458",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ضِدَّ",
+        "word": "w-002458",
+        "prompt": "meaning",
+        "extra": [
+          "نِ",
+          "رِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011529",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002459",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002459",
+        "options": [
+          "sporting",
+          "he compared",
+          "he got wet"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011530",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002459",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِيَاضِيّ",
+        "word": "w-002459",
+        "prompt": "meaning",
+        "extra": [
+          "جِّ",
+          "طُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011531",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003699",
+        "options": [
+          "We heard the weather forecast.",
+          "The lowest temperature is in the night.",
+          "I read the sports news."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011532",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002451",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003700",
+        "options": [
+          "The highest temperature today is thirty.",
+          "Rain is expected tomorrow.",
+          "The two teams drew."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011533",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002452",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003701",
+        "options": [
+          "The lowest temperature is in the night.",
+          "Our team won the cup.",
+          "We heard the weather forecast."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011534",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002453",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003702",
+        "options": [
+          "Rain is expected tomorrow.",
+          "The highest temperature today is thirty.",
+          "We won by three goals to one."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011535",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002454",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003703",
+        "options": [
+          "Our team won the cup.",
+          "The two teams drew.",
+          "The first half ended."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011536",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002455",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003704",
+        "options": [
+          "The championship begins in summer.",
+          "Rain is expected tomorrow.",
+          "The first half ended."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011537",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002456",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003705",
+        "options": [
+          "The first half ended.",
+          "Rain is expected tomorrow.",
+          "I read the sports news."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011538",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002457",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003706",
+        "options": [
+          "The two teams drew.",
+          "Our team won the cup.",
+          "We played against the school team."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011539",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003699"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011540",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002451",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003700"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011541",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002452",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003701"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011542",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002453",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003702"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011543",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002457",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003706",
+        "gap": 0,
+        "options": [
+          "تَعَادَلَ",
+          "الشَّوْطِ",
+          "دَرَجَةُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011544",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002458",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003707",
+        "gap": 1,
+        "options": [
+          "ضِدَّ",
+          "فَرِيقٍ",
+          "تَعَادَلَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011545",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000652",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003708",
+        "gap": 4,
+        "options": [
+          "هَدَفٍ",
+          "وَالصُّغْرَى",
+          "الرِّيَاضِيَّةَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011546",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002459",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003709",
+        "gap": 2,
+        "options": [
+          "الرِّيَاضِيَّةَ",
+          "الشَّوْطِ",
+          "الشَّمَالِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011547",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000931",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003710",
+        "options": [
+          "Weather and sport from the newspaper \"Olive Town News\". Everything here is from the imagination.",
+          "The sports news. The Olive Town team won the championship cup yesterday, after its win over the Port team by two goals to one.",
+          "On Monday: sunny, and the temperature rises to 21 degrees."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011548",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003711",
+        "options": [
+          "The weather forecast. Tomorrow, Sunday: cloudy in the morning, and rain is expected in the afternoon.",
+          "The sports news. The Olive Town team won the championship cup yesterday, after its win over the Port team by two goals to one.",
+          "The highest temperature 17, and the lowest 9."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011549",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002451",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003712",
+        "options": [
+          "The highest temperature 17, and the lowest 9.",
+          "On Monday: sunny, and the temperature rises to 21 degrees.",
+          "Weather and sport from the newspaper \"Olive Town News\". Everything here is from the imagination."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011550",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000932",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003713",
+        "options": [
+          "The winds are from the north, and their speed is 30 kilometres an hour.",
+          "This is the first time the team has won the cup in ten years.",
+          "On Monday: sunny, and the temperature rises to 21 degrees."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011551",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003710",
+          "s-003711",
+          "s-003712",
+          "s-003713",
+          "s-003714",
+          "s-003715",
+          "s-003716",
+          "s-003717",
+          "s-003718",
+          "s-003719"
+        ],
+        "question": "What is the highest temperature expected on Sunday?",
+        "options": [
+          "17",
+          "9",
+          "21"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011552",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003710",
+          "s-003711",
+          "s-003712",
+          "s-003713",
+          "s-003714",
+          "s-003715",
+          "s-003716",
+          "s-003717",
+          "s-003718",
+          "s-003719"
+        ],
+        "question": "What was the final score?",
+        "options": [
+          "Olive Town two, Port one",
+          "Port two, Olive Town one",
+          "One each"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011553",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003710",
+          "s-003711",
+          "s-003712",
+          "s-003713",
+          "s-003714",
+          "s-003715",
+          "s-003716",
+          "s-003717",
+          "s-003718",
+          "s-003719"
+        ],
+        "question": "What was the score at half-time?",
+        "options": [
+          "Port were winning by one goal to nil",
+          "Olive Town were winning by one goal to nil",
+          "One each"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011554",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003710",
+          "s-003711",
+          "s-003712",
+          "s-003713",
+          "s-003714",
+          "s-003715",
+          "s-003716",
+          "s-003717",
+          "s-003718",
+          "s-003719"
+        ],
+        "question": "In which minute was the winning goal scored?",
+        "options": [
+          "The 88th",
+          "The 60th",
+          "The 12th"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011555",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003710",
+          "s-003711",
+          "s-003712",
+          "s-003713",
+          "s-003714",
+          "s-003715",
+          "s-003716",
+          "s-003717",
+          "s-003718",
+          "s-003719"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011556",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002392",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002392",
+        "options": [
+          "privacy",
+          "Morocco",
+          "feathers"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011557",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002354",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002354",
+        "options": [
+          "fist",
+          "prank",
+          "aunt (mother's sister)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011558",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002385",
+        "options": [
+          "device",
+          "torn",
+          "lantern"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011559",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002388",
+        "options": [
+          "advantage",
+          "stairs",
+          "so"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011560",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002352",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003490",
+        "options": [
+          "The artery carries blood from the heart.",
+          "The Sun is a star. We see it as bigger than the other stars because it is the nearest star to us.",
+          "The scientist looked at the stars with the telescope."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011561",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000686",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003579",
+        "options": [
+          "Second: it breaks concentration. Every new message takes you away from the lesson or the book.",
+          "Why? Because in vegetables and fruit there are vitamins the body needs.",
+          "Mercury is the nearest planet to the Sun and the smallest of the planets. And the Earth is the third planet."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011562",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003540",
+        "options": [
+          "In the oceans is more than 96 per cent of all the water on Earth. From here the journey of the drop of water begins.",
+          "Third: on the internet you look up any piece of information in seconds, and on the phone there are apps that help you in studying languages.",
+          "The second solution: every family began to sort its rubbish: paper in one bag, plastic in one bag, and glass in one bag, for recycling."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011563",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002376",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَكَاثَفَ",
+        "word": "w-002376",
+        "prompt": "meaning",
+        "extra": [
+          "قًّ",
+          "طْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011564",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002369",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دُهْن",
+        "word": "w-002369",
+        "prompt": "meaning",
+        "extra": [
+          "عِ",
+          "أ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011565",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002408",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَطْلَسِيّ",
+        "word": "w-002408",
+        "prompt": "meaning",
+        "extra": [
+          "دِ",
+          "ب"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

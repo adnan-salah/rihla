@@ -1,0 +1,2665 @@
+{
+  "id": "u168",
+  "section": 6,
+  "title": "A mathematician's life",
+  "goal": "Read a biography that tells where two everyday words came from.",
+  "guide": "Some biographies are short on life and long on work. We know little about this man's days, but a great deal about his books. So the passage is mostly a list of what he wrote and what came of it.\n\nWatch for كتب كتابا في, \"he wrote a book on\", and كتب كتابا آخر عن, \"he wrote another book about\". Each one starts a new item. Count them as you read.\n\nWatch for من ... جاءت كلمة, \"from ... came the word\". This passage tells you where two words came from: one from the title of a book, one from the writer's own name.\n\nNotice ترجم, \"it was translated\". Much of this story is about books moving from one language to another: into Arabic, and later out of Arabic into Latin.\n\nThe dates both have نحو, \"about\". Nobody knows the exact years.\n\nThe facts in this passage were looked up. The sources are in the review notes.",
+  "lamp": "جبر",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002232",
+      "w-002233",
+      "w-002234",
+      "w-002235",
+      "w-002236",
+      "w-002237",
+      "w-002238",
+      "w-002239",
+      "w-002240",
+      "w-002241",
+      "w-002242",
+      "w-002243",
+      "w-002244"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003293",
+      "ar": "دَرْسُ الْحِسَابِ فِي السَّاعَةِ التَّاسِعَةِ.",
+      "plain": "درس الحساب في الساعة التاسعة.",
+      "en": [
+        "The arithmetic lesson is at nine o'clock."
+      ],
+      "words": [
+        "w-000017",
+        "w-002232",
+        "w-000110",
+        "w-000225",
+        "w-000698"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003294",
+      "ar": "يَدْرُسُ أَخِي الْجَبْرَ فِي الْمَدْرَسَةِ.",
+      "plain": "يدرس أخي الجبر في المدرسة.",
+      "en": [
+        "My brother studies algebra at school."
+      ],
+      "words": [
+        "w-000010",
+        "w-000062",
+        "w-002233",
+        "w-000110",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003295",
+      "ar": "هٰذِهِ مُعَادَلَةٌ صَعْبَةٌ.",
+      "plain": "هذه معادلة صعبة.",
+      "en": [
+        "This is a hard equation."
+      ],
+      "words": [
+        "w-000198",
+        "w-002234",
+        "w-000647"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003296",
+      "ar": "الْخَوَارِزْمِيَّةُ طَرِيقَةٌ لَهَا خُطُوَاتٌ.",
+      "plain": "الخوارزمية طريقة لها خطوات.",
+      "en": [
+        "An algorithm is a method that has steps."
+      ],
+      "words": [
+        "w-002235",
+        "w-002221",
+        "w-000381",
+        "w-001384"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003297",
+      "ar": "عَاشَ الْخَلِيفَةُ فِي بَغْدَادَ.",
+      "plain": "عاش الخليفة في بغداد.",
+      "en": [
+        "The caliph lived in Baghdad."
+      ],
+      "words": [
+        "w-000363",
+        "w-002236",
+        "w-000110",
+        "w-002242"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003298",
+      "ar": "نَدْرُسُ الْجُغْرَافِيَا يَوْمَ الِاثْنَيْنِ.",
+      "plain": "ندرس الجغرافيا يوم الاثنين.",
+      "en": [
+        "We study geography on Monday."
+      ],
+      "words": [
+        "w-000010",
+        "w-002237",
+        "w-000040",
+        "w-000629"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003299",
+      "ar": "فِي الِامْتِحَانِ مَسْأَلَةٌ عَنِ الْأَرْقَامِ.",
+      "plain": "في الامتحان مسألة عن الأرقام.",
+      "en": [
+        "In the test is a problem about numbers."
+      ],
+      "words": [
+        "w-000110",
+        "w-000617",
+        "w-002238",
+        "w-000219",
+        "w-000603"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003300",
+      "ar": "هٰذَا كِتَابٌ يُونَانِيٌّ قَدِيمٌ.",
+      "plain": "هذا كتاب يوناني قديم.",
+      "en": [
+        "This is an old Greek book."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-002239",
+        "w-000142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003301",
+      "ar": "لِكُلِّ حَضَارَةٍ عُلَمَاءُ.",
+      "plain": "لكل حضارة علماء.",
+      "en": [
+        "Every civilisation has scholars."
+      ],
+      "words": [
+        "w-000358",
+        "w-002240",
+        "w-000123"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003302",
+      "ar": "فِي كَلَامِ الْجَدَّةِ حِكْمَةٌ.",
+      "plain": "في كلام الجدة حكمة.",
+      "en": [
+        "There is wisdom in Grandma's words."
+      ],
+      "words": [
+        "w-000110",
+        "w-000178",
+        "w-000154",
+        "w-001751"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003303",
+      "ar": "أَكَلْنَا فِي مَطْعَمٍ هِنْدِيٍّ.",
+      "plain": "أكلنا في مطعم هندي.",
+      "en": [
+        "We ate in an Indian restaurant."
+      ],
+      "words": [
+        "w-000044",
+        "w-000110",
+        "w-000828",
+        "w-002241"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003304",
+      "ar": "بَغْدَادُ مَدِينَةٌ كَبِيرَةٌ فِي الْعِرَاقِ.",
+      "plain": "بغداد مدينة كبيرة في العراق.",
+      "en": [
+        "Baghdad is a big city in Iraq."
+      ],
+      "words": [
+        "w-002242",
+        "w-000152",
+        "w-000107",
+        "w-000110",
+        "w-000390"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003305",
+      "ar": "عَاشَ الْخَوَارِزْمِيُّ فِي بَغْدَادَ. وُلِدَ نَحْوَ سَنَةِ 780 وَتُوُفِّيَ نَحْوَ سَنَةِ 850.",
+      "plain": "عاش الخوارزمي في بغداد. ولد نحو سنة 780 وتوفي نحو سنة 850.",
+      "en": [
+        "Al-Khwarizmi lived in Baghdad. He was born about the year 780 and died about the year 850."
+      ],
+      "words": [
+        "w-000363",
+        "w-002243",
+        "w-000110",
+        "w-002242",
+        "w-001962",
+        "w-002199",
+        "w-000683",
+        "w-002211"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003306",
+      "ar": "عَمِلَ فِي «بَيْتِ الْحِكْمَةِ» فِي أَيَّامِ الْخَلِيفَةِ الْمَأْمُونِ.",
+      "plain": "عمل في «بيت الحكمة» في أيام الخليفة المأمون.",
+      "en": [
+        "He worked in the \"House of Wisdom\" in the days of the caliph al-Ma'mun."
+      ],
+      "words": [
+        "w-000341",
+        "w-000110",
+        "w-000125",
+        "w-001751",
+        "w-000040",
+        "w-002236",
+        "w-002244"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003307",
+      "ar": "فِي بَيْتِ الْحِكْمَةِ تُرْجِمَتْ كُتُبُ الْعِلْمِ مِنْ لُغَاتٍ أُخْرَى، وَكَثِيرٌ مِنْهَا مِنَ الْيُونَانِيَّةِ.",
+      "plain": "في بيت الحكمة ترجمت كتب العلم من لغات أخرى، وكثير منها من اليونانية.",
+      "en": [
+        "In the House of Wisdom books of science were translated from other languages, many of them from Greek."
+      ],
+      "words": [
+        "w-000110",
+        "w-000125",
+        "w-001751",
+        "w-002225",
+        "w-000011",
+        "w-001933",
+        "w-000018",
+        "w-000395",
+        "w-001080",
+        "w-000473",
+        "w-002239"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003308",
+      "ar": "كَتَبَ الْخَوَارِزْمِيُّ كِتَابًا فِي الْحِسَابِ يَشْرَحُ كَيْفَ نَحُلُّ الْمُعَادَلَاتِ. فِي اسْمِ الْكِتَابِ كَلِمَةُ «الْجَبْرِ».",
+      "plain": "كتب الخوارزمي كتابا في الحساب يشرح كيف نحل المعادلات. في اسم الكتاب كلمة «الجبر».",
+      "en": [
+        "Al-Khwarizmi wrote a book on calculation that explains how we solve equations. In the book's title is the word \"al-jabr\"."
+      ],
+      "words": [
+        "w-000005",
+        "w-002243",
+        "w-000101",
+        "w-000110",
+        "w-002232",
+        "w-000624",
+        "w-000211",
+        "w-001902",
+        "w-002234",
+        "w-000193",
+        "w-000600",
+        "w-002233"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003309",
+      "ar": "بَعْدَ قُرُونٍ تُرْجِمَ هٰذَا الْكِتَابُ إِلَى اللَّاتِينِيَّةِ، وَمِنْ كَلِمَةِ «الْجَبْرِ» جَاءَ اسْمُ هٰذَا الْعِلْمِ فِي لُغَاتِ أُورُوبَّا.",
+      "plain": "بعد قرون ترجم هذا الكتاب إلى اللاتينية، ومن كلمة «الجبر» جاء اسم هذا العلم في لغات أوروبا.",
+      "en": [
+        "Centuries later this book was translated into Latin, and from the word \"al-jabr\" came the name of this science in the languages of Europe: algebra."
+      ],
+      "words": [
+        "w-000216",
+        "w-001345",
+        "w-002225",
+        "w-000197",
+        "w-000101",
+        "w-000161",
+        "w-002226",
+        "w-000018",
+        "w-000600",
+        "w-002233",
+        "w-000404",
+        "w-000193",
+        "w-001933",
+        "w-000110",
+        "w-000395",
+        "w-002228"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003310",
+      "ar": "وَكَتَبَ كِتَابًا آخَرَ عَنِ الْأَرْقَامِ الْهِنْدِيَّةِ وَالْحِسَابِ بِهٰذِهِ الْأَرْقَامِ. مِنْ هٰذَا الْكِتَابِ تَعَلَّمَتْ أُورُوبَّا هٰذِهِ الْأَرْقَامَ.",
+      "plain": "وكتب كتابا آخر عن الأرقام الهندية والحساب بهذه الأرقام. من هذا الكتاب تعلمت أوروبا هذه الأرقام.",
+      "en": [
+        "He wrote another book about the Indian numerals and calculating with them. From this book Europe learnt these numerals."
+      ],
+      "words": [
+        "w-000005",
+        "w-000101",
+        "w-000167",
+        "w-000219",
+        "w-000603",
+        "w-002241",
+        "w-002232",
+        "w-000198",
+        "w-000018",
+        "w-000197",
+        "w-001016",
+        "w-002228"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003311",
+      "ar": "فِي اللَّاتِينِيَّةِ كُتِبَ اسْمُهُ بِشَكْلٍ آخَرَ، وَمِنْ هٰذَا الِاسْمِ جَاءَتْ كَلِمَةُ «خَوَارِزْمِيَّةٍ».",
+      "plain": "في اللاتينية كتب اسمه بشكل آخر، ومن هذا الاسم جاءت كلمة «خوارزمية».",
+      "en": [
+        "In Latin his name was written in another form, and from this name came the word \"algorithm\"."
+      ],
+      "words": [
+        "w-000110",
+        "w-002226",
+        "w-001958",
+        "w-000193",
+        "w-001190",
+        "w-000167",
+        "w-000018",
+        "w-000197",
+        "w-000404",
+        "w-000600",
+        "w-002235"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003312",
+      "ar": "الْخَوَارِزْمِيَّةُ طَرِيقَةٌ لِحَلِّ مَسْأَلَةٍ خُطْوَةً بَعْدَ خُطْوَةٍ. كُلُّ حَاسُوبٍ يَعْمَلُ بِالْخَوَارِزْمِيَّاتِ.",
+      "plain": "الخوارزمية طريقة لحل مسألة خطوة بعد خطوة. كل حاسوب يعمل بالخوارزميات.",
+      "en": [
+        "An algorithm is a method for solving a problem step after step. Every computer works by algorithms."
+      ],
+      "words": [
+        "w-002235",
+        "w-002221",
+        "w-001902",
+        "w-002238",
+        "w-001384",
+        "w-000216",
+        "w-000358",
+        "w-000376",
+        "w-000341"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003313",
+      "ar": "لَمْ يَكْتُبْ فِي الْحِسَابِ فَقَطْ. كَتَبَ كِتَابًا فِي الْجُغْرَافِيَا اسْمُهُ «صُورَةُ الْأَرْضِ»، وَسَاعَدَ فِي رَسْمِ خَرِيطَةٍ لِلْعَالَمِ لِلْخَلِيفَةِ.",
+      "plain": "لم يكتب في الحساب فقط. كتب كتابا في الجغرافيا اسمه «صورة الأرض»، وساعد في رسم خريطة للعالم للخليفة.",
+      "en": [
+        "He did not write only on calculation. He wrote a book on geography called \"The Image of the Earth\", and helped to draw a map of the world for the caliph."
+      ],
+      "words": [
+        "w-001056",
+        "w-000005",
+        "w-000110",
+        "w-002232",
+        "w-000360",
+        "w-000101",
+        "w-002237",
+        "w-000193",
+        "w-000227",
+        "w-000080",
+        "w-000304",
+        "w-000644",
+        "w-000400",
+        "w-000401",
+        "w-002236"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003314",
+      "ar": "وَكَتَبَ أَيْضًا فِي الْفَلَكِ.",
+      "plain": "وكتب أيضا في الفلك.",
+      "en": [
+        "He also wrote on astronomy."
+      ],
+      "words": [
+        "w-000005",
+        "w-000342",
+        "w-000110",
+        "w-002224"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003315",
+      "ar": "كَلِمَةُ الْجَبْرِ وَكَلِمَةُ الْخَوَارِزْمِيَّةِ: الْأُولَى مِنْ كِتَابِهِ، وَالثَّانِيَةُ مِنِ اسْمِهِ.",
+      "plain": "كلمة الجبر وكلمة الخوارزمية: الأولى من كتابه، والثانية من اسمه.",
+      "en": [
+        "The word algebra and the word algorithm: the first is from his book, and the second from his name."
+      ],
+      "words": [
+        "w-000600",
+        "w-002233",
+        "w-002235",
+        "w-000604",
+        "w-000018",
+        "w-000101",
+        "w-000686",
+        "w-000193"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u168.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010353",
+        "x-0010354",
+        "x-0010355",
+        "x-0010356",
+        "x-0010357",
+        "x-0010358",
+        "x-0010359",
+        "x-0010360",
+        "x-0010361"
+      ]
+    },
+    {
+      "id": "u168.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010362",
+        "x-0010363",
+        "x-0010364",
+        "x-0010365",
+        "x-0010366",
+        "x-0010367",
+        "x-0010368",
+        "x-0010369",
+        "x-0010370"
+      ]
+    },
+    {
+      "id": "u168.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010371",
+        "x-0010372",
+        "x-0010373",
+        "x-0010374",
+        "x-0010375",
+        "x-0010376",
+        "x-0010377",
+        "x-0010378"
+      ]
+    },
+    {
+      "id": "u168.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010379",
+        "x-0010380",
+        "x-0010381",
+        "x-0010382",
+        "x-0010383",
+        "x-0010384",
+        "x-0010385",
+        "x-0010386"
+      ]
+    },
+    {
+      "id": "u168.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010387",
+        "x-0010388",
+        "x-0010389",
+        "x-0010390",
+        "x-0010391",
+        "x-0010392",
+        "x-0010393",
+        "x-0010394"
+      ]
+    },
+    {
+      "id": "u168.6",
+      "title": "Story: Al-Khwarizmi",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010395",
+        "x-0010396",
+        "x-0010397",
+        "x-0010398",
+        "x-0010399",
+        "x-0010400",
+        "x-0010401",
+        "x-0010402",
+        "x-0010403"
+      ]
+    },
+    {
+      "id": "u168.7",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0010404",
+        "x-0010405",
+        "x-0010406",
+        "x-0010407",
+        "x-0010408",
+        "x-0010409",
+        "x-0010410",
+        "x-0010411",
+        "x-0010412",
+        "x-0010413"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0010353",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002232",
+        "options": [
+          "arithmetic",
+          "grandmother",
+          "pen"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010354",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حِسَاب",
+        "word": "w-002232",
+        "prompt": "meaning",
+        "extra": [
+          "وُ",
+          "فَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010355",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002233",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002233",
+        "options": [
+          "algebra",
+          "he designed",
+          "gentleness (بِلُطْفٍ: gently)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010356",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002233",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَبْر",
+        "word": "w-002233",
+        "prompt": "meaning",
+        "extra": [
+          "ثَّ",
+          "يٌّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010357",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002234",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002234",
+        "options": [
+          "equation",
+          "he allowed",
+          "he reassured"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010358",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002234",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُعَادَلَة",
+        "word": "w-002234",
+        "prompt": "meaning",
+        "extra": [
+          "يُ",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010359",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002235",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002235",
+        "options": [
+          "algorithm",
+          "map",
+          "chatty"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010360",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002235",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَوَارِزْمِيَّة",
+        "word": "w-002235",
+        "prompt": "meaning",
+        "extra": [
+          "جْ",
+          "ضٍ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010361",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002236",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002236",
+        "options": [
+          "caliph",
+          "brave",
+          "Europe"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010362",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002236",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَلِيفَة",
+        "word": "w-002236",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "زَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010363",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002237",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002237",
+        "options": [
+          "geography",
+          "entry",
+          "shoulder"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010364",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002237",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جُغْرَافِيَا",
+        "word": "w-002237",
+        "prompt": "meaning",
+        "extra": [
+          "ظّ",
+          "يٌّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010365",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002238",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002238",
+        "options": [
+          "problem (in maths)",
+          "difference",
+          "hobby"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010366",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002238",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَسْأَلَة",
+        "word": "w-002238",
+        "prompt": "meaning",
+        "extra": [
+          "ذَ",
+          "شْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010367",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002239",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002239",
+        "options": [
+          "Greek",
+          "broken",
+          "aunt (mother's sister)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010368",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002239",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "يُونَانِيّ",
+        "word": "w-002239",
+        "prompt": "meaning",
+        "extra": [
+          "يَّ",
+          "شَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010369",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002240",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002240",
+        "options": [
+          "civilisation",
+          "address",
+          "joke"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010370",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002240",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَضَارَة",
+        "word": "w-002240",
+        "prompt": "meaning",
+        "extra": [
+          "عْ",
+          "مُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010371",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002241",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002241",
+        "options": [
+          "Indian",
+          "clothes",
+          "he tried"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010372",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002241",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هِنْدِيّ",
+        "word": "w-002241",
+        "prompt": "meaning",
+        "extra": [
+          "لِّ",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010373",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002242",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002242",
+        "options": [
+          "Baghdad",
+          "rug",
+          "vase"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010374",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002242",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَغْدَاد",
+        "word": "w-002242",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "ذٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010375",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002243",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002243",
+        "options": [
+          "al-Khwarizmi",
+          "soup",
+          "he decorated"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010376",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002243",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْخَوَارِزْمِيُّ",
+        "word": "w-002243",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "بَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010377",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002244",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002244",
+        "options": [
+          "al-Ma'mun",
+          "fork",
+          "he milked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010378",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002244",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْمَأْمُون",
+        "word": "w-002244",
+        "prompt": "meaning",
+        "extra": [
+          "دً",
+          "نْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010379",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003293",
+        "options": [
+          "The arithmetic lesson is at nine o'clock.",
+          "There is wisdom in Grandma's words.",
+          "The caliph lived in Baghdad."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010380",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002233",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003294",
+        "options": [
+          "My brother studies algebra at school.",
+          "This is an old Greek book.",
+          "We ate in an Indian restaurant."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010381",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002234",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003295",
+        "options": [
+          "This is a hard equation.",
+          "Every civilisation has scholars.",
+          "In the test is a problem about numbers."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010382",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002235",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003296",
+        "options": [
+          "An algorithm is a method that has steps.",
+          "We study geography on Monday.",
+          "Baghdad is a big city in Iraq."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010383",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002236",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003297",
+        "options": [
+          "The caliph lived in Baghdad.",
+          "We ate in an Indian restaurant.",
+          "The arithmetic lesson is at nine o'clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010384",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002237",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003298",
+        "options": [
+          "We study geography on Monday.",
+          "This is a hard equation.",
+          "The caliph lived in Baghdad."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010385",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002238",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003299",
+        "options": [
+          "In the test is a problem about numbers.",
+          "My brother studies algebra at school.",
+          "The arithmetic lesson is at nine o'clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010386",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002239",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003300",
+        "options": [
+          "This is an old Greek book.",
+          "My brother studies algebra at school.",
+          "There is wisdom in Grandma's words."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010387",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003293"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010388",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002233",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003294"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010389",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002234",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003295"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010390",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002235",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003296"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010391",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002240",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003301",
+        "gap": 1,
+        "options": [
+          "حَضَارَةٍ",
+          "مَطْعَمٍ",
+          "الْهِنْدِيَّةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010392",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001751",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003302",
+        "gap": 3,
+        "options": [
+          "حِكْمَةٌ",
+          "قُرُونٍ",
+          "مِنْهَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010393",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002241",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003303",
+        "gap": 3,
+        "options": [
+          "هِنْدِيٍّ",
+          "مِنَ",
+          "كُلُّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010394",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002242",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003304",
+        "gap": 0,
+        "options": [
+          "بَغْدَادُ",
+          "مِنَ",
+          "لِلْعَالَمِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010395",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002243",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003305",
+        "options": [
+          "Al-Khwarizmi lived in Baghdad. He was born about the year 780 and died about the year 850.",
+          "Al-Khwarizmi wrote a book on calculation that explains how we solve equations. In the book's title is the word \"al-jabr\".",
+          "He worked in the \"House of Wisdom\" in the days of the caliph al-Ma'mun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010396",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002236",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003306",
+        "options": [
+          "He worked in the \"House of Wisdom\" in the days of the caliph al-Ma'mun.",
+          "The word algebra and the word algorithm: the first is from his book, and the second from his name.",
+          "Al-Khwarizmi lived in Baghdad. He was born about the year 780 and died about the year 850."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010397",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002239",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003307",
+        "options": [
+          "In the House of Wisdom books of science were translated from other languages, many of them from Greek.",
+          "He wrote another book about the Indian numerals and calculating with them. From this book Europe learnt these numerals.",
+          "An algorithm is a method for solving a problem step after step. Every computer works by algorithms."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010398",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002243",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003308",
+        "options": [
+          "Al-Khwarizmi wrote a book on calculation that explains how we solve equations. In the book's title is the word \"al-jabr\".",
+          "He did not write only on calculation. He wrote a book on geography called \"The Image of the Earth\", and helped to draw a map of the world for the caliph.",
+          "In Latin his name was written in another form, and from this name came the word \"algorithm\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010399",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003305",
+          "s-003306",
+          "s-003307",
+          "s-003308",
+          "s-003309",
+          "s-003310",
+          "s-003311",
+          "s-003312",
+          "s-003313",
+          "s-003314",
+          "s-003315"
+        ],
+        "question": "Where did al-Khwarizmi work?",
+        "options": [
+          "In the House of Wisdom in Baghdad",
+          "In a school in Cairo",
+          "At the sultan's court in Delhi"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010400",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003305",
+          "s-003306",
+          "s-003307",
+          "s-003308",
+          "s-003309",
+          "s-003310",
+          "s-003311",
+          "s-003312",
+          "s-003313",
+          "s-003314",
+          "s-003315"
+        ],
+        "question": "Where does the word \"algebra\" come from?",
+        "options": [
+          "From a word in the title of his book",
+          "From his name",
+          "From the name of a city"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010401",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003305",
+          "s-003306",
+          "s-003307",
+          "s-003308",
+          "s-003309",
+          "s-003310",
+          "s-003311",
+          "s-003312",
+          "s-003313",
+          "s-003314",
+          "s-003315"
+        ],
+        "question": "Where does the word \"algorithm\" come from?",
+        "options": [
+          "From his name as it was written in Latin",
+          "From the title of his geography book",
+          "From a Greek word for number"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010402",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003305",
+          "s-003306",
+          "s-003307",
+          "s-003308",
+          "s-003309",
+          "s-003310",
+          "s-003311",
+          "s-003312",
+          "s-003313",
+          "s-003314",
+          "s-003315"
+        ],
+        "question": "What did Europe learn from his second book?",
+        "options": [
+          "The Indian numerals",
+          "How to draw maps",
+          "The Greek language"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010403",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002232",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003305",
+          "s-003306",
+          "s-003307",
+          "s-003308",
+          "s-003309",
+          "s-003310",
+          "s-003311",
+          "s-003312",
+          "s-003313",
+          "s-003314",
+          "s-003315"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010404",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002037",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002037",
+        "options": [
+          "if",
+          "west",
+          "Tangier"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010405",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002154",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002154",
+        "options": [
+          "better",
+          "day",
+          "well (for water)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010406",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002183",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002183",
+        "options": [
+          "great traveller",
+          "project",
+          "that (for a she-word)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010407",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002058",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002058",
+        "options": [
+          "he roared with laughter",
+          "fat",
+          "judge"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010408",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002100",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003057",
+        "options": [
+          "The boy grumbled about the homework.",
+          "The Bedouin knows every road in the desert.",
+          "Please do sit down."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010409",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000175",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002988",
+        "options": [
+          "Do not get angry, I am only joking!",
+          "Mali is on the continent of Africa.",
+          "Sami grew up in a small village."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010410",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000206",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-002991",
+        "options": [
+          "We are in a real fix!",
+          "The family welcomed the guest.",
+          "On the glass is the print of a small hand."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010411",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002209",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "آسِيَا",
+        "word": "w-002209",
+        "prompt": "meaning",
+        "extra": [
+          "ثَ",
+          "نِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010412",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002020",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَثِيب",
+        "word": "w-002020",
+        "prompt": "meaning",
+        "extra": [
+          "دِ",
+          "بِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010413",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002114",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَلْحُوظَة",
+        "word": "w-002114",
+        "prompt": "meaning",
+        "extra": [
+          "ثَّ",
+          "شّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

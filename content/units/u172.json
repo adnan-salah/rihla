@@ -1,0 +1,2406 @@
+{
+  "id": "u172",
+  "section": 6,
+  "title": "Three great cities",
+  "goal": "Read a passage that describes three places in turn and compare them.",
+  "guide": "This passage describes three cities one after another. Each part starts with the city's name. When you see a new name, a new part has begun.\n\nFor each city, look for the same four things: when it was founded, who founded it, what it was known for, and what it is today.\n\nFounding has its own words: تأسست, \"it was founded\", and أسسها, \"he founded it\".\n\nCenturies are counted with ordinals: القرن العاشر, \"the tenth century\". The tenth century is the 900s, not the 1000s.\n\nDescribing the past uses كان and كانت, \"was\": كانت بغداد من أكبر مدن العالم, \"Baghdad was one of the biggest cities in the world\". Notice من أكبر, \"one of the biggest\". It is a careful phrase: it does not say \"the biggest\".\n\nOne number in this passage is marked as unsure with يقال, \"it is said\". Find it.\n\nThe facts in this passage were looked up. The sources are in the review notes.",
+  "lamp": "مدن",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002286",
+      "w-002287",
+      "w-002288",
+      "w-002289",
+      "w-002290",
+      "w-002291",
+      "w-002292",
+      "w-002293",
+      "w-002294",
+      "w-002295",
+      "w-002296"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003379",
+      "ar": "تَأَسَّسَتِ الْمَدْرَسَةُ قَبْلَ خَمْسِينَ سَنَةً.",
+      "plain": "تأسست المدرسة قبل خمسين سنة.",
+      "en": [
+        "The school was founded fifty years ago."
+      ],
+      "words": [
+        "w-002286",
+        "w-000148",
+        "w-000217",
+        "w-000674",
+        "w-000683"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003380",
+      "ar": "جَلَسْنَا حَوْلَ طَاوِلَةٍ دَائِرِيَّةٍ.",
+      "plain": "جلسنا حول طاولة دائرية.",
+      "en": [
+        "We sat around a round table."
+      ],
+      "words": [
+        "w-000024",
+        "w-000220",
+        "w-000223",
+        "w-002287"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003381",
+      "ar": "يَعْرِفُ سُكَّانُ الْقَرْيَةِ كُلَّ الطُّرُقِ.",
+      "plain": "يعرف سكان القرية كل الطرق.",
+      "en": [
+        "The inhabitants of the village know all the roads."
+      ],
+      "words": [
+        "w-001747",
+        "w-001203",
+        "w-001156",
+        "w-000358",
+        "w-000187"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003382",
+      "ar": "هٰذَا الْكِتَابُ فِي ثَلَاثَةِ مُجَلَّدَاتٍ.",
+      "plain": "هذا الكتاب في ثلاثة مجلدات.",
+      "en": [
+        "This book is in three volumes."
+      ],
+      "words": [
+        "w-000197",
+        "w-000101",
+        "w-000110",
+        "w-000290",
+        "w-002288"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003383",
+      "ar": "ازْدَهَرَتِ الْمَدِينَةُ بَعْدَ بِنَاءِ الْمِينَاءِ.",
+      "plain": "ازدهرت المدينة بعد بناء الميناء.",
+      "en": [
+        "The city flourished after the building of the port."
+      ],
+      "words": [
+        "w-002289",
+        "w-000152",
+        "w-000216",
+        "w-002251",
+        "w-000853"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003384",
+      "ar": "بَنَى الْفَاطِمِيُّونَ قُصُورًا فِي الْقَاهِرَةِ.",
+      "plain": "بنى الفاطميون قصورا في القاهرة.",
+      "en": [
+        "The Fatimids built palaces in Cairo."
+      ],
+      "words": [
+        "w-000157",
+        "w-002290",
+        "w-000066",
+        "w-000110",
+        "w-000392"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003385",
+      "ar": "دِجْلَةُ نَهْرٌ فِي الْعِرَاقِ.",
+      "plain": "دجلة نهر في العراق.",
+      "en": [
+        "The Tigris is a river in Iraq."
+      ],
+      "words": [
+        "w-002291",
+        "w-000029",
+        "w-000110",
+        "w-000390"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003386",
+      "ar": "قُرْطُبَةُ مَدِينَةٌ فِي جَنُوبِ إِسْبَانِيَا.",
+      "plain": "قرطبة مدينة في جنوب إسبانيا.",
+      "en": [
+        "Cordoba is a city in the south of Spain."
+      ],
+      "words": [
+        "w-002292",
+        "w-000152",
+        "w-000110",
+        "w-000871",
+        "w-002294"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003387",
+      "ar": "بَغْدَادُ. تَأَسَّسَتْ بَغْدَادُ سَنَةَ 762 عَلَى ضِفَّةِ نَهْرِ دِجْلَةَ. أَسَّسَهَا الْخَلِيفَةُ الْمَنْصُورُ، وَكَانَ اسْمُهَا «مَدِينَةَ السَّلَامِ».",
+      "plain": "بغداد. تأسست بغداد سنة 762 على ضفة نهر دجلة. أسسها الخليفة المنصور، وكان اسمها «مدينة السلام».",
+      "en": [
+        "Baghdad. Baghdad was founded in the year 762 on the bank of the River Tigris. The caliph al-Mansur founded it, and its name was \"the City of Peace\"."
+      ],
+      "words": [
+        "w-002242",
+        "w-002286",
+        "w-000683",
+        "w-000155",
+        "w-001975",
+        "w-000029",
+        "w-002291",
+        "w-001987",
+        "w-002236",
+        "w-002296",
+        "w-001329",
+        "w-000193",
+        "w-000152",
+        "w-000176"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003388",
+      "ar": "كَانَ وَسَطُ الْمَدِينَةِ دَائِرِيًّا، لِذٰلِكَ عُرِفَتْ بِاسْمِ «الْمَدِينَةِ الدَّائِرِيَّةِ».",
+      "plain": "كان وسط المدينة دائريا، لذلك عرفت باسم «المدينة الدائرية».",
+      "en": [
+        "The middle of the city was round, so it was known by the name \"the Round City\"."
+      ],
+      "words": [
+        "w-001329",
+        "w-000444",
+        "w-000152",
+        "w-002287",
+        "w-001714",
+        "w-002196",
+        "w-000193"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003389",
+      "ar": "فِي الْقَرْنِ التَّاسِعِ وَالْقَرْنِ الْعَاشِرِ كَانَتْ بَغْدَادُ مِنْ أَكْبَرِ مُدُنِ الْعَالَمِ، وَفِيهَا بَيْتُ الْحِكْمَةِ.",
+      "plain": "في القرن التاسع والقرن العاشر كانت بغداد من أكبر مدن العالم، وفيها بيت الحكمة.",
+      "en": [
+        "In the ninth century and the tenth century Baghdad was one of the biggest cities in the world, and the House of Wisdom was in it."
+      ],
+      "words": [
+        "w-000110",
+        "w-001345",
+        "w-000698",
+        "w-000699",
+        "w-001329",
+        "w-002242",
+        "w-000018",
+        "w-000353",
+        "w-000152",
+        "w-000401",
+        "w-000125",
+        "w-001751"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003390",
+      "ar": "قُرْطُبَةُ. قُرْطُبَةُ مَدِينَةٌ فِي الْأَنْدَلُسِ، فِي إِسْبَانِيَا الْيَوْمَ. فِي الْقَرْنِ الْعَاشِرِ كَانَتْ أَكْبَرَ مَدِينَةٍ فِي غَرْبِ أُورُوبَّا.",
+      "plain": "قرطبة. قرطبة مدينة في الأندلس، في إسبانيا اليوم. في القرن العاشر كانت أكبر مدينة في غرب أوروبا.",
+      "en": [
+        "Cordoba. Cordoba is a city in al-Andalus, in today's Spain. In the tenth century it was the biggest city in western Europe."
+      ],
+      "words": [
+        "w-002292",
+        "w-000152",
+        "w-000110",
+        "w-002293",
+        "w-002294",
+        "w-000040",
+        "w-001345",
+        "w-000699",
+        "w-001329",
+        "w-000353",
+        "w-000079",
+        "w-002228"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003391",
+      "ar": "ازْدَهَرَ فِيهَا الْعِلْمُ وَالْبِنَاءُ. وَفِيهَا جَامِعٌ كَبِيرٌ بَدَأَ بِنَاؤُهُ فِي الْقَرْنِ الثَّامِنِ.",
+      "plain": "ازدهر فيها العلم والبناء. وفيها جامع كبير بدأ بناؤه في القرن الثامن.",
+      "en": [
+        "Learning and building flourished in it. And in it is a great mosque whose building began in the eighth century."
+      ],
+      "words": [
+        "w-002289",
+        "w-000110",
+        "w-001933",
+        "w-002251",
+        "w-002246",
+        "w-000107",
+        "w-000606",
+        "w-001345",
+        "w-000697"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003392",
+      "ar": "وَيُقَالُ إِنَّ مَكْتَبَةَ الْخَلِيفَةِ فِي قُرْطُبَةَ كَانَ فِيهَا نَحْوُ 400,000 مُجَلَّدٍ، لٰكِنَّ هٰذَا الرَّقْمَ لَيْسَ يَقِينًا.",
+      "plain": "ويقال إن مكتبة الخليفة في قرطبة كان فيها نحو 400,000 مجلد، لكن هذا الرقم ليس يقينا.",
+      "en": [
+        "And it is said that the caliph's library in Cordoba had about 400,000 volumes in it, but this number is not certain."
+      ],
+      "words": [
+        "w-001970",
+        "w-001988",
+        "w-000437",
+        "w-002236",
+        "w-000110",
+        "w-002292",
+        "w-001329",
+        "w-002199",
+        "w-002288",
+        "w-000200",
+        "w-000197",
+        "w-000603",
+        "w-000382",
+        "w-002252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003393",
+      "ar": "الْقَاهِرَةُ. تَأَسَّسَتِ الْقَاهِرَةُ سَنَةَ 969. أَسَّسَهَا الْفَاطِمِيُّونَ عَاصِمَةً لَهُمْ.",
+      "plain": "القاهرة. تأسست القاهرة سنة 969. أسسها الفاطميون عاصمة لهم.",
+      "en": [
+        "Cairo. Cairo was founded in the year 969. The Fatimids founded it as a capital for themselves."
+      ],
+      "words": [
+        "w-000392",
+        "w-002286",
+        "w-000683",
+        "w-001987",
+        "w-002290",
+        "w-000398",
+        "w-000201"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003394",
+      "ar": "بَعْدَ سَنَةٍ بَدَأَ بِنَاءُ جَامِعِ الْأَزْهَرِ، وَصَارَ بَعْدَ ذٰلِكَ جَامِعَةً مَشْهُورَةً.",
+      "plain": "بعد سنة بدأ بناء جامع الأزهر، وصار بعد ذلك جامعة مشهورة.",
+      "en": [
+        "A year later the building of the al-Azhar mosque began, and after that it became a famous university."
+      ],
+      "words": [
+        "w-000216",
+        "w-000683",
+        "w-000606",
+        "w-002251",
+        "w-002246",
+        "w-002295",
+        "w-001713",
+        "w-000199",
+        "w-000841",
+        "w-000844"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003395",
+      "ar": "الْيَوْمَ الْقَاهِرَةُ عَاصِمَةُ مِصْرَ، وَبَغْدَادُ عَاصِمَةُ الْعِرَاقِ وَأَكْبَرُ مَدِينَةٍ فِيهِ.",
+      "plain": "اليوم القاهرة عاصمة مصر، وبغداد عاصمة العراق وأكبر مدينة فيه.",
+      "en": [
+        "Today Cairo is the capital of Egypt, and Baghdad is the capital of Iraq and the biggest city in it."
+      ],
+      "words": [
+        "w-000040",
+        "w-000392",
+        "w-000398",
+        "w-000065",
+        "w-002242",
+        "w-000390",
+        "w-000353",
+        "w-000152",
+        "w-000110"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003396",
+      "ar": "لَاحِظْ: كُلُّ مَدِينَةٍ مِنْهَا كَانَتْ عَاصِمَةً، وَكُلُّ مَدِينَةٍ مِنْهَا كَانَتْ مَرْكَزًا لِلْعِلْمِ.",
+      "plain": "لاحظ: كل مدينة منها كانت عاصمة، وكل مدينة منها كانت مركزا للعلم.",
+      "en": [
+        "Notice: each of these cities was a capital, and each of them was a centre of learning."
+      ],
+      "words": [
+        "w-001592",
+        "w-000358",
+        "w-000152",
+        "w-000018",
+        "w-001329",
+        "w-000398",
+        "w-000836",
+        "w-001933"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u172.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010609",
+        "x-0010610",
+        "x-0010611",
+        "x-0010612",
+        "x-0010613",
+        "x-0010614",
+        "x-0010615",
+        "x-0010616"
+      ]
+    },
+    {
+      "id": "u172.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010617",
+        "x-0010618",
+        "x-0010619",
+        "x-0010620",
+        "x-0010621",
+        "x-0010622",
+        "x-0010623"
+      ]
+    },
+    {
+      "id": "u172.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010624",
+        "x-0010625",
+        "x-0010626",
+        "x-0010627",
+        "x-0010628",
+        "x-0010629",
+        "x-0010630"
+      ]
+    },
+    {
+      "id": "u172.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010631",
+        "x-0010632",
+        "x-0010633",
+        "x-0010634",
+        "x-0010635",
+        "x-0010636",
+        "x-0010637",
+        "x-0010638"
+      ]
+    },
+    {
+      "id": "u172.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010639",
+        "x-0010640",
+        "x-0010641",
+        "x-0010642",
+        "x-0010643",
+        "x-0010644",
+        "x-0010645",
+        "x-0010646"
+      ]
+    },
+    {
+      "id": "u172.6",
+      "title": "Story: Baghdad, Cordoba, Cairo",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010647",
+        "x-0010648",
+        "x-0010649",
+        "x-0010650",
+        "x-0010651",
+        "x-0010652",
+        "x-0010653",
+        "x-0010654",
+        "x-0010655"
+      ]
+    },
+    {
+      "id": "u172.7",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0010656",
+        "x-0010657",
+        "x-0010658",
+        "x-0010659",
+        "x-0010660",
+        "x-0010661",
+        "x-0010662",
+        "x-0010663",
+        "x-0010664",
+        "x-0010665"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0010609",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002286",
+        "options": [
+          "it was founded",
+          "attendance",
+          "frog"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010610",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَأَسَّسَ",
+        "word": "w-002286",
+        "prompt": "meaning",
+        "extra": [
+          "بِ",
+          "تِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010611",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002287",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002287",
+        "options": [
+          "round",
+          "he kept going",
+          "he printed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010612",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002287",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَائِرِيّ",
+        "word": "w-002287",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "وً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010613",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002288",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002288",
+        "options": [
+          "volume (one book of a set)",
+          "group",
+          "he failed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010614",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002288",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُجَلَّد",
+        "word": "w-002288",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "فِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010615",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002289",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002289",
+        "options": [
+          "it flourished",
+          "language",
+          "goalkeeper"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010616",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002289",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ازْدَهَرَ",
+        "word": "w-002289",
+        "prompt": "meaning",
+        "extra": [
+          "ظُ",
+          "غْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010617",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002290",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002290",
+        "options": [
+          "Fatimid",
+          "late",
+          "cook"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010618",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002290",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَاطِمِيّ",
+        "word": "w-002290",
+        "prompt": "meaning",
+        "extra": [
+          "دًّ",
+          "ئَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010619",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002291",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002291",
+        "options": [
+          "the Tigris",
+          "warmth",
+          "feather"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010620",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002291",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دِجْلَة",
+        "word": "w-002291",
+        "prompt": "meaning",
+        "extra": [
+          "ن",
+          "رِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010621",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002292",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002292",
+        "options": [
+          "Cordoba",
+          "copper",
+          "snake"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010622",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002292",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قُرْطُبَة",
+        "word": "w-002292",
+        "prompt": "meaning",
+        "extra": [
+          "زَ",
+          "ؤْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010623",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002293",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002293",
+        "options": [
+          "al-Andalus (Muslim Spain)",
+          "in spite of",
+          "free (costing nothing)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010624",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002293",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأَنْدَلُس",
+        "word": "w-002293",
+        "prompt": "meaning",
+        "extra": [
+          "يً",
+          "آ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010625",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002294",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002294",
+        "options": [
+          "Spain",
+          "he went",
+          "class"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010626",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002294",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِسْبَانِيَا",
+        "word": "w-002294",
+        "prompt": "meaning",
+        "extra": [
+          "صِ",
+          "عَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010627",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002295",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002295",
+        "options": [
+          "al-Azhar",
+          "cleverness",
+          "sweet"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010628",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002295",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأَزْهَر",
+        "word": "w-002295",
+        "prompt": "meaning",
+        "extra": [
+          "رَّ",
+          "رْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010629",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002296",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002296",
+        "options": [
+          "al-Mansur",
+          "dearer",
+          "love"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010630",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002296",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْمَنْصُور",
+        "word": "w-002296",
+        "prompt": "meaning",
+        "extra": [
+          "شْ",
+          "وْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010631",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003379",
+        "options": [
+          "The school was founded fifty years ago.",
+          "Cordoba is a city in the south of Spain.",
+          "The Tigris is a river in Iraq."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010632",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002287",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003380",
+        "options": [
+          "We sat around a round table.",
+          "The Tigris is a river in Iraq.",
+          "The Fatimids built palaces in Cairo."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010633",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001747",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003381",
+        "options": [
+          "The inhabitants of the village know all the roads.",
+          "Cordoba is a city in the south of Spain.",
+          "The Tigris is a river in Iraq."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010634",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002288",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003382",
+        "options": [
+          "This book is in three volumes.",
+          "The city flourished after the building of the port.",
+          "We sat around a round table."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010635",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002289",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003383",
+        "options": [
+          "The city flourished after the building of the port.",
+          "The Tigris is a river in Iraq.",
+          "We sat around a round table."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010636",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002290",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003384",
+        "options": [
+          "The Fatimids built palaces in Cairo.",
+          "This book is in three volumes.",
+          "The inhabitants of the village know all the roads."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010637",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002291",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003385",
+        "options": [
+          "The Tigris is a river in Iraq.",
+          "The Fatimids built palaces in Cairo.",
+          "The inhabitants of the village know all the roads."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010638",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002292",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003386",
+        "options": [
+          "Cordoba is a city in the south of Spain.",
+          "The school was founded fifty years ago.",
+          "The city flourished after the building of the port."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010639",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003379"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010640",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002287",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003380"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010641",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001747",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003381"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010642",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002288",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003382"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010643",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002289",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003383",
+        "gap": 0,
+        "options": [
+          "ازْدَهَرَتِ",
+          "الرَّقْمَ",
+          "الْعِرَاقِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010644",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002290",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003384",
+        "gap": 1,
+        "options": [
+          "الْفَاطِمِيُّونَ",
+          "حَوْلَ",
+          "لَيْسَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010645",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002291",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003385",
+        "gap": 0,
+        "options": [
+          "دِجْلَةُ",
+          "سَنَةَ",
+          "بِنَاءِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010646",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002292",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003386",
+        "gap": 0,
+        "options": [
+          "قُرْطُبَةُ",
+          "الْيَوْمَ",
+          "عَلَى"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010647",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003387",
+        "options": [
+          "Baghdad. Baghdad was founded in the year 762 on the bank of the River Tigris. The caliph al-Mansur founded it, and its name was \"the City of Peace\".",
+          "A year later the building of the al-Azhar mosque began, and after that it became a famous university.",
+          "The middle of the city was round, so it was known by the name \"the Round City\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010648",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002287",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003388",
+        "options": [
+          "The middle of the city was round, so it was known by the name \"the Round City\".",
+          "Baghdad. Baghdad was founded in the year 762 on the bank of the River Tigris. The caliph al-Mansur founded it, and its name was \"the City of Peace\".",
+          "Learning and building flourished in it. And in it is a great mosque whose building began in the eighth century."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010649",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003389",
+        "options": [
+          "In the ninth century and the tenth century Baghdad was one of the biggest cities in the world, and the House of Wisdom was in it.",
+          "Cairo. Cairo was founded in the year 969. The Fatimids founded it as a capital for themselves.",
+          "Notice: each of these cities was a capital, and each of them was a centre of learning."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010650",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002292",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003390",
+        "options": [
+          "Cordoba. Cordoba is a city in al-Andalus, in today's Spain. In the tenth century it was the biggest city in western Europe.",
+          "A year later the building of the al-Azhar mosque began, and after that it became a famous university.",
+          "In the ninth century and the tenth century Baghdad was one of the biggest cities in the world, and the House of Wisdom was in it."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010651",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003387",
+          "s-003388",
+          "s-003389",
+          "s-003390",
+          "s-003391",
+          "s-003392",
+          "s-003393",
+          "s-003394",
+          "s-003395",
+          "s-003396"
+        ],
+        "question": "Who founded Baghdad, and when?",
+        "options": [
+          "The caliph al-Mansur, in 762",
+          "The Fatimids, in 969",
+          "The caliph al-Ma'mun, in 859"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010652",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003387",
+          "s-003388",
+          "s-003389",
+          "s-003390",
+          "s-003391",
+          "s-003392",
+          "s-003393",
+          "s-003394",
+          "s-003395",
+          "s-003396"
+        ],
+        "question": "Why was Baghdad known as \"the Round City\"?",
+        "options": [
+          "Because the middle of the city was round",
+          "Because it stood on a round hill",
+          "Because the river ran all around it"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010653",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003387",
+          "s-003388",
+          "s-003389",
+          "s-003390",
+          "s-003391",
+          "s-003392",
+          "s-003393",
+          "s-003394",
+          "s-003395",
+          "s-003396"
+        ],
+        "question": "Which number does the passage say is not certain?",
+        "options": [
+          "The 400,000 volumes in the library at Cordoba",
+          "The year Cairo was founded",
+          "The year Baghdad was founded"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010654",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003387",
+          "s-003388",
+          "s-003389",
+          "s-003390",
+          "s-003391",
+          "s-003392",
+          "s-003393",
+          "s-003394",
+          "s-003395",
+          "s-003396"
+        ],
+        "question": "What did the al-Azhar mosque later become?",
+        "options": [
+          "A famous university",
+          "A palace",
+          "A market"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010655",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002286",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003387",
+          "s-003388",
+          "s-003389",
+          "s-003390",
+          "s-003391",
+          "s-003392",
+          "s-003393",
+          "s-003394",
+          "s-003395",
+          "s-003396"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010656",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002198",
+        "options": [
+          "he made (someone into something)",
+          "painter",
+          "maybe"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010657",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002204",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002204",
+        "options": [
+          "Mecca",
+          "it was postponed",
+          "bee"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010658",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002139",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002139",
+        "options": [
+          "grateful",
+          "only",
+          "last"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010659",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002129",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002129",
+        "options": [
+          "permission",
+          "he decorated",
+          "tent"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010660",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003126",
+        "options": [
+          "In the next holiday we will visit Grandma in your city. I will see you soon!",
+          "The word algebra and the word algorithm: the first is from his book, and the second from his name.",
+          "The child sneezed because of the dust."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010661",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001009",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003259",
+        "options": [
+          "When he returned to Morocco the sultan asked him to tell what he had seen. Ibn Battuta dictated his journeys to a writer called Ibn Juzayy.",
+          "This mosque is the al-Qarawiyyin mosque, and Fatima in the account is the founder.",
+          "Al-Khwarizmi wrote a book on calculation that explains how we solve equations. In the book's title is the word \"al-jabr\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010662",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002159",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003179",
+        "options": [
+          "The weather improved after noon.",
+          "And when the water goes down it leaves mud on the land that makes the soil fertile.",
+          "The Great Pyramid at Giza was built as a tomb for the pharaoh Khufu about 4,500 years ago."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010663",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002254",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْفِهْرِيَّة",
+        "word": "w-002254",
+        "prompt": "meaning",
+        "extra": [
+          "رَ",
+          "وْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010664",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002226",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَاتِينِيّ",
+        "word": "w-002226",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "بَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010665",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002246",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَامِع",
+        "word": "w-002246",
+        "prompt": "meaning",
+        "extra": [
+          "رُّ",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

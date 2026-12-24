@@ -1,0 +1,1496 @@
+{
+  "id": "u028",
+  "section": 2,
+  "title": "Shadda: say it twice",
+  "goal": "Read a letter with shadda as a doubled sound.",
+  "guide": "The small mark ـّ is called shadda. It means the letter is said twice: once to close the sound before it, and once to open the next one. Hold the letter a little, as in the middle of \"unnamed\".\n\nThe vowel mark sits with the shadda: fatha and damma above it, kasra just below it or below the letter.",
+  "lamp": "ـّ",
+  "teaches": {
+    "letters": [],
+    "marks": [
+      "r-shadda"
+    ],
+    "signs": [],
+    "words": [
+      "w-000131",
+      "w-000132",
+      "w-000133",
+      "w-000134",
+      "w-000135",
+      "w-000136"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000034",
+      "ar": "جَدُّ سَامِي مُعَلِّم.",
+      "plain": "جد سامي معلم.",
+      "en": [
+        "Sami's grandfather is a teacher."
+      ],
+      "words": [
+        "w-000132",
+        "w-000112",
+        "w-000134"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000035",
+      "ar": "قِطُّ مَهَا صَغِير.",
+      "plain": "قط مها صغير.",
+      "en": [
+        "Maha's cat is small."
+      ],
+      "words": [
+        "w-000133",
+        "w-000106",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000036",
+      "ar": "خَرَجَتْ أُمُّ سَامِي مِنْ دُكَّان.",
+      "plain": "خرجت أم سامي من دكان.",
+      "en": [
+        "Sami's mother came out of a shop."
+      ],
+      "words": [
+        "w-000058",
+        "w-000131",
+        "w-000112",
+        "w-000018",
+        "w-000135"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000037",
+      "ar": "عَمُّ مَهَا فِي بَيْتِ جَدِّ سَامِي.",
+      "plain": "عم مها في بيت جد سامي.",
+      "en": [
+        "Maha's uncle is in Sami's grandfather's house."
+      ],
+      "words": [
+        "w-000136",
+        "w-000106",
+        "w-000110",
+        "w-000125",
+        "w-000132",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000038",
+      "ar": "دُكَّانُ عَمِّ سَامِي كَبِير.",
+      "plain": "دكان عم سامي كبير.",
+      "en": [
+        "Sami's uncle's shop is big."
+      ],
+      "words": [
+        "w-000135",
+        "w-000136",
+        "w-000112",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u028.1",
+      "title": "New shapes and sounds",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001157",
+        "x-0001158",
+        "x-0001159",
+        "x-0001160",
+        "x-0001161",
+        "x-0001162"
+      ]
+    },
+    {
+      "id": "u028.2",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001163",
+        "x-0001164",
+        "x-0001165",
+        "x-0001166",
+        "x-0001167",
+        "x-0001168"
+      ]
+    },
+    {
+      "id": "u028.3",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001169",
+        "x-0001170",
+        "x-0001171",
+        "x-0001172",
+        "x-0001173",
+        "x-0001174"
+      ]
+    },
+    {
+      "id": "u028.4",
+      "title": "Read 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001175",
+        "x-0001176",
+        "x-0001177",
+        "x-0001178",
+        "x-0001179",
+        "x-0001180",
+        "x-0001181"
+      ]
+    },
+    {
+      "id": "u028.5",
+      "title": "Read 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0001182",
+        "x-0001183",
+        "x-0001184",
+        "x-0001185",
+        "x-0001186",
+        "x-0001187"
+      ]
+    },
+    {
+      "id": "u028.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0001188",
+        "x-0001189",
+        "x-0001190",
+        "x-0001191",
+        "x-0001192",
+        "x-0001193",
+        "x-0001194",
+        "x-0001195",
+        "x-0001196",
+        "x-0001197"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0001157",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "أُ",
+          "مّ"
+        ],
+        "options": [
+          "أُمّ",
+          "قَمَر",
+          "ظَهْر"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001158",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "جَ",
+          "دّ"
+        ],
+        "options": [
+          "جَدّ",
+          "مَرِضَ",
+          "بَيْت"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001159",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000133",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "قِ",
+          "طّ"
+        ],
+        "options": [
+          "قِطّ",
+          "مَطَر",
+          "مِنْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001160",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "مُ",
+          "عَ",
+          "لِّ",
+          "م"
+        ],
+        "options": [
+          "مُعَلِّم",
+          "جَدّ",
+          "يَلْعَبُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001161",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000135",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "دُ",
+          "كَّ",
+          "ا",
+          "ن"
+        ],
+        "options": [
+          "دُكَّان",
+          "غَرْب",
+          "مَهَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001162",
+      "type": "blend",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000136",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "parts": [
+          "عَ",
+          "مّ"
+        ],
+        "options": [
+          "عَمّ",
+          "يَوْم",
+          "صَبْر"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001163",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000131",
+        "options": [
+          "mother",
+          "paper",
+          "he knew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001164",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُمّ",
+        "word": "w-000131",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "بْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001165",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000132",
+        "options": [
+          "grandfather",
+          "substitute",
+          "he studied"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001166",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَدّ",
+        "word": "w-000132",
+        "prompt": "meaning",
+        "extra": [
+          "ي",
+          "ف"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001167",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000133",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000133",
+        "options": [
+          "cat",
+          "cold",
+          "honey"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001168",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000133",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قِطّ",
+        "word": "w-000133",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "طَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001169",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000134",
+        "options": [
+          "teacher",
+          "substitute",
+          "he understood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001170",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُعَلِّم",
+        "word": "w-000134",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "ذَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001171",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000135",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000135",
+        "options": [
+          "shop",
+          "fruit",
+          "he understood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001172",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000135",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دُكَّان",
+        "word": "w-000135",
+        "prompt": "meaning",
+        "extra": [
+          "طّ",
+          "تَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001173",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000136",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000136",
+        "options": [
+          "uncle (father's brother)",
+          "big",
+          "salt"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001174",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000136",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَمّ",
+        "word": "w-000136",
+        "prompt": "meaning",
+        "extra": [
+          "ق",
+          "رُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001175",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000034",
+        "options": [
+          "Sami's grandfather is a teacher.",
+          "Maha's cat is small.",
+          "Sami's mother came out of a shop."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001176",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000133",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000035",
+        "options": [
+          "Maha's cat is small.",
+          "Maha's uncle is in Sami's grandfather's house.",
+          "Sami's mother came out of a shop."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001177",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000036",
+        "options": [
+          "Sami's mother came out of a shop.",
+          "Maha's cat is small.",
+          "Maha's uncle is in Sami's grandfather's house."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001178",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000136",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000037",
+        "options": [
+          "Maha's uncle is in Sami's grandfather's house.",
+          "Sami's grandfather is a teacher.",
+          "Sami's mother came out of a shop."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001179",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000135",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000038",
+        "options": [
+          "Sami's uncle's shop is big.",
+          "Sami's grandfather is a teacher.",
+          "Maha's cat is small."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001180",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000034"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001181",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000133",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000035"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001182",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000036"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001183",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000131",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000036",
+        "gap": 1,
+        "options": [
+          "أُمُّ",
+          "مُعَلِّم",
+          "بَيْتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001184",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000136",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000037",
+        "gap": 0,
+        "options": [
+          "عَمُّ",
+          "دُكَّان",
+          "قِطُّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001185",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000135",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000038",
+        "gap": 0,
+        "options": [
+          "دُكَّانُ",
+          "صَغِير",
+          "أُمُّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001186",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000034",
+          "s-000035",
+          "s-000036",
+          "s-000037",
+          "s-000038"
+        ],
+        "question": "Who is a teacher?",
+        "options": [
+          "Sami's grandfather",
+          "Maha's uncle",
+          "Sami's mother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001187",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000132",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000034",
+          "s-000035",
+          "s-000036",
+          "s-000037",
+          "s-000038"
+        ],
+        "question": "Whose cat is small?",
+        "options": [
+          "Maha's",
+          "Sami's",
+          "The teacher's"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001188",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000080",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000080",
+        "options": [
+          "earth",
+          "roses",
+          "snow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001189",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000126",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000126",
+        "options": [
+          "colour",
+          "patience",
+          "book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001190",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000112",
+        "options": [
+          "Sami (a boy's name)",
+          "he",
+          "trees"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001191",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000130",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000130",
+        "options": [
+          "summer",
+          "colour",
+          "liver"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001192",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000044",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000021",
+        "options": [
+          "Maha ate Sami's berries.",
+          "Maha slept in a house.",
+          "The colour of Sami's house is white."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001193",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000058",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000003",
+        "options": [
+          "Maryam went out of a kitchen.",
+          "Maha ate Sami's berries.",
+          "Maryam weighed a boy's bread."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001194",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000129",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000033",
+        "options": [
+          "An elephant's eye.",
+          "A scholar's book.",
+          "Sami's house is beautiful."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001195",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000123",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَالِم",
+        "word": "w-000123",
+        "prompt": "meaning",
+        "extra": [
+          "ب",
+          "حِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001196",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000084",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَبْيَض",
+        "word": "w-000084",
+        "prompt": "meaning",
+        "extra": [
+          "جَ",
+          "كِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0001197",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000077",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَنَم",
+        "word": "w-000077",
+        "prompt": "meaning",
+        "extra": [
+          "هِ",
+          "زُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

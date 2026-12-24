@@ -1,0 +1,3205 @@
+{
+  "id": "u072",
+  "section": 4,
+  "title": "Meals",
+  "goal": "Say what you eat and drink, with \"I\" and \"you\".",
+  "guide": "So far every doing word has told of something finished: أَكَلَ, \"he ate\". For something you do now, or do often, the word changes at the front.\n\nFor \"I\" it starts with أَ: آكُلُ, \"I eat\"; أَشْرَبُ, \"I drink\"; أَطْبُخُ, \"I cook\"; أَجْلِسُ, \"I sit\". (In آكُلُ two alifs meet and are written as one آ.)\n\nFor \"you\" it starts with تَ: تَأْكُلُ, تَشْرَبُ, تَطْبُخُ, تَجْلِسُ. When you speak to a girl or a woman it also ends in ِينَ: تَأْكُلِينَ, تَشْرَبِينَ.\n\nThe vowel in the middle is different from word to word, so learn each one as you meet it. Three small words say how often: دَائِمًا (always), عَادَةً (usually) and أَحْيَانًا (sometimes).",
+  "lamp": "آكُلُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000523",
+      "w-000524",
+      "w-000525",
+      "w-000526",
+      "w-000527",
+      "w-000528",
+      "w-000529",
+      "w-000530",
+      "w-000531",
+      "w-000532",
+      "w-000533",
+      "w-000534",
+      "w-000535",
+      "w-000536",
+      "w-000537",
+      "w-000538",
+      "w-000539",
+      "w-000540",
+      "w-000541",
+      "w-000542"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000496",
+      "ar": "أَنَا آكُلُ الْفَطُورَ بَاكِرًا.",
+      "plain": "أنا آكل الفطور باكرا.",
+      "en": [
+        "I eat breakfast early."
+      ],
+      "words": [
+        "w-000203",
+        "w-000044",
+        "w-000305",
+        "w-000306"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000497",
+      "ar": "مَاذَا تَأْكُلُ يَا سَامِي؟ آكُلُ خُبْزًا وَجُبْنًا.",
+      "plain": "ماذا تأكل يا سامي؟ آكل خبزا وجبنا.",
+      "en": [
+        "What are you eating, Sami? I am eating bread and cheese."
+      ],
+      "words": [
+        "w-000267",
+        "w-000044",
+        "w-000316",
+        "w-000112",
+        "w-000057",
+        "w-000490"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000498",
+      "ar": "مَاذَا تَأْكُلِينَ يَا لَيْلَى؟ آكُلُ عُجَّةً وَزَيْتُونًا.",
+      "plain": "ماذا تأكلين يا ليلى؟ آكل عجة وزيتونا.",
+      "en": [
+        "What are you eating, Layla? I am eating an omelette and olives."
+      ],
+      "words": [
+        "w-000267",
+        "w-000044",
+        "w-000316",
+        "w-000160",
+        "w-000529",
+        "w-000528"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000499",
+      "ar": "أَشْرَبُ الْحَلِيبَ فِي الصَّبَاحِ.",
+      "plain": "أشرب الحليب في الصباح.",
+      "en": [
+        "I drink milk in the morning."
+      ],
+      "words": [
+        "w-000042",
+        "w-000313",
+        "w-000110",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000500",
+      "ar": "هَلْ تَشْرَبُ الشَّايَ؟ نَعَمْ، أَشْرَبُ الشَّايَ مَعَ السُّكَّرِ.",
+      "plain": "هل تشرب الشاي؟ نعم، أشرب الشاي مع السكر.",
+      "en": [
+        "Do you drink tea? Yes, I drink tea with sugar."
+      ],
+      "words": [
+        "w-000266",
+        "w-000042",
+        "w-000525",
+        "w-000213",
+        "w-000036",
+        "w-000138"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000501",
+      "ar": "هَلْ تَشْرَبِينَ الْقَهْوَةَ يَا أُمِّي؟",
+      "plain": "هل تشربين القهوة يا أمي؟",
+      "en": [
+        "Do you drink coffee, Mum?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000042",
+        "w-000526",
+        "w-000316",
+        "w-000131"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000502",
+      "ar": "أَنَا جَائِعٌ. مَتَى الْغَدَاءُ؟",
+      "plain": "أنا جائع. متى الغداء؟",
+      "en": [
+        "I am hungry. When is lunch?"
+      ],
+      "words": [
+        "w-000203",
+        "w-000534",
+        "w-000268",
+        "w-000314"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000503",
+      "ar": "أَنَا عَطْشَانُ. أَيْنَ الْمَاءُ؟",
+      "plain": "أنا عطشان. أين الماء؟",
+      "en": [
+        "I am thirsty. Where is the water?"
+      ],
+      "words": [
+        "w-000203",
+        "w-000535",
+        "w-000261",
+        "w-000170"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000504",
+      "ar": "أَطْبُخُ الْعَشَاءَ مَعَ الْوَالِدِ.",
+      "plain": "أطبخ العشاء مع الوالد.",
+      "en": [
+        "I cook dinner with the father."
+      ],
+      "words": [
+        "w-000303",
+        "w-000524",
+        "w-000036",
+        "w-000233"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000505",
+      "ar": "مَاذَا تَطْبُخِينَ يَا جَدَّتِي؟ أَطْبُخُ شُورْبَةً.",
+      "plain": "ماذا تطبخين يا جدتي؟ أطبخ شوربة.",
+      "en": [
+        "What are you cooking, Grandmother? I am cooking soup."
+      ],
+      "words": [
+        "w-000267",
+        "w-000303",
+        "w-000316",
+        "w-000154",
+        "w-000492"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000506",
+      "ar": "هَلْ تَطْبُخُ السَّمَكَ يَا أَبِي؟",
+      "plain": "هل تطبخ السمك يا أبي؟",
+      "en": [
+        "Are you cooking the fish, Dad?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000303",
+        "w-000309",
+        "w-000316",
+        "w-000047"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000507",
+      "ar": "عَادَةً آكُلُ شَطِيرَةً فِي الْمَدْرَسَةِ.",
+      "plain": "عادة آكل شطيرة في المدرسة.",
+      "en": [
+        "Usually I eat a sandwich at school."
+      ],
+      "words": [
+        "w-000536",
+        "w-000044",
+        "w-000531",
+        "w-000110",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000508",
+      "ar": "أَحْيَانًا آكُلُ سَلَطَةً مَعَ الْغَدَاءِ.",
+      "plain": "أحيانا آكل سلطة مع الغداء.",
+      "en": [
+        "Sometimes I eat salad with lunch."
+      ],
+      "words": [
+        "w-000538",
+        "w-000044",
+        "w-000530",
+        "w-000036",
+        "w-000314"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000509",
+      "ar": "أَجْلِسُ دَائِمًا بِجَانِبِ أَخِي.",
+      "plain": "أجلس دائما بجانب أخي.",
+      "en": [
+        "I always sit beside my brother."
+      ],
+      "words": [
+        "w-000024",
+        "w-000537",
+        "w-000264",
+        "w-000062"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000510",
+      "ar": "أَيْنَ تَجْلِسِينَ؟ أَجْلِسُ بِجَانِبِ النَّافِذَةِ.",
+      "plain": "أين تجلسين؟ أجلس بجانب النافذة.",
+      "en": [
+        "Where do you sit? I sit beside the window."
+      ],
+      "words": [
+        "w-000261",
+        "w-000024",
+        "w-000264",
+        "w-000224"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000511",
+      "ar": "هَلْ تَجْلِسُ هُنَا؟",
+      "plain": "هل تجلس هنا؟",
+      "en": [
+        "Do you sit here?"
+      ],
+      "words": [
+        "w-000266",
+        "w-000024",
+        "w-000259"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000512",
+      "ar": "الْعَشَاءُ آخِرُ وَجْبَةٍ فِي الْيَوْمِ.",
+      "plain": "العشاء آخر وجبة في اليوم.",
+      "en": [
+        "Dinner is the last meal of the day."
+      ],
+      "words": [
+        "w-000524",
+        "w-000167",
+        "w-000523",
+        "w-000110",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000513",
+      "ar": "أَعَدَّتِ الْأُمُّ فَطِيرَةً وَكَعْكَةً.",
+      "plain": "أعدت الأم فطيرة وكعكة.",
+      "en": [
+        "The mother prepared a pie and a cake."
+      ],
+      "words": [
+        "w-000541",
+        "w-000131",
+        "w-000532",
+        "w-000533"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000514",
+      "ar": "صَبَّ الْوَالِدُ الْعَصِيرَ فِي الْكُوبِ.",
+      "plain": "صب الوالد العصير في الكوب.",
+      "en": [
+        "The father poured the juice into the cup."
+      ],
+      "words": [
+        "w-000542",
+        "w-000233",
+        "w-000312",
+        "w-000110",
+        "w-000478"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000515",
+      "ar": "الْمُرَبَّى عَلَى الْمَائِدَةِ، بِجَانِبِ الزُّبْدَةِ.",
+      "plain": "المربى على المائدة، بجانب الزبدة.",
+      "en": [
+        "The jam is on the table, beside the butter."
+      ],
+      "words": [
+        "w-000527",
+        "w-000155",
+        "w-000540",
+        "w-000264",
+        "w-000489"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000516",
+      "ar": "يَوْمَ السَّبْتِ آكُلُ الْفَطُورَ مَعَ الْعَائِلَةِ.",
+      "plain": "يوم السبت آكل الفطور مع العائلة.",
+      "en": [
+        "On Saturday I eat breakfast with the family."
+      ],
+      "words": [
+        "w-000040",
+        "w-000539",
+        "w-000044",
+        "w-000305",
+        "w-000036",
+        "w-000232"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000517",
+      "ar": "يَوْمَ السَّبْتِ اسْتَيْقَظَتِ الْعَائِلَةُ بَاكِرًا.",
+      "plain": "يوم السبت استيقظت العائلة باكرا.",
+      "en": [
+        "On Saturday the family woke up early."
+      ],
+      "words": [
+        "w-000040",
+        "w-000539",
+        "w-000298",
+        "w-000232",
+        "w-000306"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000518",
+      "ar": "أَعَدَّ الْوَالِدُ عُجَّةً، وَصَبَّتِ الْأُمُّ الشَّايَ.",
+      "plain": "أعد الوالد عجة، وصبت الأم الشاي.",
+      "en": [
+        "The father prepared an omelette, and the mother poured the tea."
+      ],
+      "words": [
+        "w-000541",
+        "w-000233",
+        "w-000529",
+        "w-000542",
+        "w-000131",
+        "w-000525"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000519",
+      "ar": "عَلَى الْمَائِدَةِ خُبْزٌ وَجُبْنٌ وَزَيْتُونٌ وَمُرَبَّى.",
+      "plain": "على المائدة خبز وجبن وزيتون ومربى.",
+      "en": [
+        "On the table are bread, cheese, olives and jam."
+      ],
+      "words": [
+        "w-000155",
+        "w-000540",
+        "w-000057",
+        "w-000490",
+        "w-000528",
+        "w-000527"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000520",
+      "ar": "سَأَلَ الْوَالِدُ: مَاذَا تَأْكُلُ يَا سَامِي؟",
+      "plain": "سأل الوالد: ماذا تأكل يا سامي؟",
+      "en": [
+        "The father asked: what are you eating, Sami?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000233",
+        "w-000267",
+        "w-000044",
+        "w-000316",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000521",
+      "ar": "قَالَ سَامِي: أَنَا جَائِعٌ جِدًّا! آكُلُ عُجَّةً وَخُبْزًا.",
+      "plain": "قال سامي: أنا جائع جدا! آكل عجة وخبزا.",
+      "en": [
+        "Sami said: I am very hungry! I am eating omelette and bread."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000203",
+        "w-000534",
+        "w-000147",
+        "w-000044",
+        "w-000529",
+        "w-000057"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000522",
+      "ar": "سَأَلَتِ الْأُمُّ: وَمَاذَا تَشْرَبِينَ يَا لَيْلَى؟",
+      "plain": "سألت الأم: وماذا تشربين يا ليلى؟",
+      "en": [
+        "The mother asked: and what are you drinking, Layla?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000131",
+        "w-000267",
+        "w-000042",
+        "w-000316",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000523",
+      "ar": "قَالَتْ لَيْلَى: أَشْرَبُ الْحَلِيبَ مَعَ الْعَسَلِ.",
+      "plain": "قالت ليلى: أشرب الحليب مع العسل.",
+      "en": [
+        "Layla said: I am drinking milk with honey."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-000042",
+        "w-000313",
+        "w-000036",
+        "w-000039"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000524",
+      "ar": "قَالَ الْجَدُّ: أَنَا أَشْرَبُ الْقَهْوَةَ دَائِمًا فِي الصَّبَاحِ.",
+      "plain": "قال الجد: أنا أشرب القهوة دائما في الصباح.",
+      "en": [
+        "The grandfather said: I always drink coffee in the morning."
+      ],
+      "words": [
+        "w-000104",
+        "w-000132",
+        "w-000203",
+        "w-000042",
+        "w-000526",
+        "w-000537",
+        "w-000110",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000525",
+      "ar": "قَالَتِ الْأُمُّ: فَطُورُ السَّبْتِ وَجْبَةٌ جَمِيلَةٌ، لِأَنَّ الْعَائِلَةَ كُلَّهَا مَعًا.",
+      "plain": "قالت الأم: فطور السبت وجبة جميلة، لأن العائلة كلها معا.",
+      "en": [
+        "The mother said: Saturday breakfast is a lovely meal, because the whole family is together."
+      ],
+      "words": [
+        "w-000104",
+        "w-000131",
+        "w-000305",
+        "w-000539",
+        "w-000523",
+        "w-000111",
+        "w-000270",
+        "w-000232",
+        "w-000381",
+        "w-000357"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u072.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003468",
+        "x-0003469",
+        "x-0003470",
+        "x-0003471",
+        "x-0003472",
+        "x-0003473",
+        "x-0003474",
+        "x-0003475",
+        "x-0003476",
+        "x-0003477"
+      ]
+    },
+    {
+      "id": "u072.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003478",
+        "x-0003479",
+        "x-0003480",
+        "x-0003481",
+        "x-0003482",
+        "x-0003483",
+        "x-0003484",
+        "x-0003485",
+        "x-0003486",
+        "x-0003487"
+      ]
+    },
+    {
+      "id": "u072.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003488",
+        "x-0003489",
+        "x-0003490",
+        "x-0003491",
+        "x-0003492",
+        "x-0003493",
+        "x-0003494",
+        "x-0003495",
+        "x-0003496",
+        "x-0003497"
+      ]
+    },
+    {
+      "id": "u072.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003498",
+        "x-0003499",
+        "x-0003500",
+        "x-0003501",
+        "x-0003502",
+        "x-0003503",
+        "x-0003504",
+        "x-0003505",
+        "x-0003506",
+        "x-0003507"
+      ]
+    },
+    {
+      "id": "u072.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003508",
+        "x-0003509",
+        "x-0003510",
+        "x-0003511",
+        "x-0003512",
+        "x-0003513",
+        "x-0003514",
+        "x-0003515"
+      ]
+    },
+    {
+      "id": "u072.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003516",
+        "x-0003517",
+        "x-0003518",
+        "x-0003519",
+        "x-0003520",
+        "x-0003521",
+        "x-0003522",
+        "x-0003523"
+      ]
+    },
+    {
+      "id": "u072.7",
+      "title": "Story: Breakfast on Saturday",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003524",
+        "x-0003525",
+        "x-0003526",
+        "x-0003527",
+        "x-0003528",
+        "x-0003529",
+        "x-0003530",
+        "x-0003531"
+      ]
+    },
+    {
+      "id": "u072.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0003532",
+        "x-0003533",
+        "x-0003534",
+        "x-0003535",
+        "x-0003536",
+        "x-0003537",
+        "x-0003538",
+        "x-0003539",
+        "x-0003540",
+        "x-0003541"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0003468",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000523",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000523",
+        "options": [
+          "meal",
+          "he closed",
+          "balcony"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003469",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000523",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "وَجْبَة",
+        "word": "w-000523",
+        "prompt": "meaning",
+        "extra": [
+          "حِ",
+          "رً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003470",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000524",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000524",
+        "options": [
+          "dinner",
+          "come on",
+          "new"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003471",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000524",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَشَاء",
+        "word": "w-000524",
+        "prompt": "meaning",
+        "extra": [
+          "نُّ",
+          "وَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003472",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000525",
+        "options": [
+          "tea",
+          "sugar",
+          "tomatoes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003473",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000525",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَاي",
+        "word": "w-000525",
+        "prompt": "meaning",
+        "extra": [
+          "حُ",
+          "سُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003474",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000526",
+        "options": [
+          "coffee",
+          "three",
+          "corner"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003475",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000526",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَهْوَة",
+        "word": "w-000526",
+        "prompt": "meaning",
+        "extra": [
+          "طُ",
+          "آ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003476",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000527",
+        "options": [
+          "jam",
+          "sheep",
+          "peace"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003477",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000527",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُرَبَّى",
+        "word": "w-000527",
+        "prompt": "meaning",
+        "extra": [
+          "م",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003478",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000528",
+        "options": [
+          "olives",
+          "that",
+          "speech"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003479",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000528",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَيْتُون",
+        "word": "w-000528",
+        "prompt": "meaning",
+        "extra": [
+          "جْ",
+          "غِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003480",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000529",
+        "options": [
+          "omelette",
+          "blossom",
+          "student"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003481",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000529",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُجَّة",
+        "word": "w-000529",
+        "prompt": "meaning",
+        "extra": [
+          "ل",
+          "أَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003482",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000530",
+        "options": [
+          "salad",
+          "class",
+          "then"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003483",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000530",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَلَطَة",
+        "word": "w-000530",
+        "prompt": "meaning",
+        "extra": [
+          "نَّ",
+          "نْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003484",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000531",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000531",
+        "options": [
+          "sandwich",
+          "this (for a he-word)",
+          "smaller"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003485",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000531",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَطِيرَة",
+        "word": "w-000531",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "يّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003486",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000532",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000532",
+        "options": [
+          "pie",
+          "sea",
+          "gift"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003487",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000532",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَطِيرَة",
+        "word": "w-000532",
+        "prompt": "meaning",
+        "extra": [
+          "وً",
+          "ظْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003488",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000533",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000533",
+        "options": [
+          "cake",
+          "he memorised",
+          "oil"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003489",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000533",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَعْكَة",
+        "word": "w-000533",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003490",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000534",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000534",
+        "options": [
+          "hungry",
+          "lemons",
+          "back"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003491",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000534",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَائِع",
+        "word": "w-000534",
+        "prompt": "meaning",
+        "extra": [
+          "يُ",
+          "صّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003492",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000535",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000535",
+        "options": [
+          "thirsty",
+          "to",
+          "Sami (a boy's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003493",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000535",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَطْشَان",
+        "word": "w-000535",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "ق"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003494",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000536",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000536",
+        "options": [
+          "usually",
+          "he got down",
+          "two"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003495",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000536",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَادَةً",
+        "word": "w-000536",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "سْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003496",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000537",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000537",
+        "options": [
+          "always",
+          "he remembered",
+          "we"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003497",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000537",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَائِمًا",
+        "word": "w-000537",
+        "prompt": "meaning",
+        "extra": [
+          "يْ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003498",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000538",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000538",
+        "options": [
+          "sometimes",
+          "is not",
+          "blue"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003499",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000538",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَحْيَانًا",
+        "word": "w-000538",
+        "prompt": "meaning",
+        "extra": [
+          "تَ",
+          "سَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003500",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000539",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000539",
+        "options": [
+          "Saturday",
+          "window",
+          "white"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003501",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000539",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "السَّبْت",
+        "word": "w-000539",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "ض"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003502",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000540",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000540",
+        "options": [
+          "dining table",
+          "beautiful",
+          "who"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003503",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000540",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَائِدَة",
+        "word": "w-000540",
+        "prompt": "meaning",
+        "extra": [
+          "فّ",
+          "خْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003504",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000541",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000541",
+        "options": [
+          "he prepared",
+          "kitchen",
+          "scholar"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003505",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000541",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَعَدَّ",
+        "word": "w-000541",
+        "prompt": "meaning",
+        "extra": [
+          "نَّ",
+          "هْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003506",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000542",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000542",
+        "options": [
+          "he poured",
+          "meal",
+          "Australia"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003507",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000542",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَبَّ",
+        "word": "w-000542",
+        "prompt": "meaning",
+        "extra": [
+          "غُ",
+          "ئِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003508",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000496",
+        "options": [
+          "I eat breakfast early.",
+          "I am thirsty. Where is the water?",
+          "I cook dinner with the father."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003509",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000497",
+        "options": [
+          "What are you eating, Sami? I am eating bread and cheese.",
+          "Usually I eat a sandwich at school.",
+          "What are you cooking, Grandmother? I am cooking soup."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003510",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000498",
+        "options": [
+          "What are you eating, Layla? I am eating an omelette and olives.",
+          "I am hungry. When is lunch?",
+          "What are you eating, Sami? I am eating bread and cheese."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003511",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000499",
+        "options": [
+          "I drink milk in the morning.",
+          "Dinner is the last meal of the day.",
+          "I am thirsty. Where is the water?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003512",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000525",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000500",
+        "options": [
+          "Do you drink tea? Yes, I drink tea with sugar.",
+          "I drink milk in the morning.",
+          "Usually I eat a sandwich at school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003513",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000501",
+        "options": [
+          "Do you drink coffee, Mum?",
+          "I always sit beside my brother.",
+          "Are you cooking the fish, Dad?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003514",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000534",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000502",
+        "options": [
+          "I am hungry. When is lunch?",
+          "The jam is on the table, beside the butter.",
+          "I eat breakfast early."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003515",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000535",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000503",
+        "options": [
+          "I am thirsty. Where is the water?",
+          "I am hungry. When is lunch?",
+          "What are you cooking, Grandmother? I am cooking soup."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003516",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000496"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003517",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000267",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000497"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003518",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000498"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003519",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000042",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000499"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003520",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000541",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000513",
+        "gap": 0,
+        "options": [
+          "أَعَدَّتِ",
+          "تَجْلِسُ",
+          "آكُلُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003521",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000542",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000514",
+        "gap": 0,
+        "options": [
+          "صَبَّ",
+          "يَوْمَ",
+          "الْفَطُورَ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003522",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000527",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000515",
+        "gap": 0,
+        "options": [
+          "الْمُرَبَّى",
+          "الْحَلِيبَ",
+          "أَنَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003523",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000539",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000516",
+        "gap": 1,
+        "options": [
+          "السَّبْتِ",
+          "الْجَدُّ",
+          "نَعَمْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003524",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000539",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000517",
+        "options": [
+          "On Saturday the family woke up early.",
+          "On the table are bread, cheese, olives and jam.",
+          "Layla said: I am drinking milk with honey."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003525",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000541",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000518",
+        "options": [
+          "The father prepared an omelette, and the mother poured the tea.",
+          "Sami said: I am very hungry! I am eating omelette and bread.",
+          "On the table are bread, cheese, olives and jam."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003526",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000540",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000519",
+        "options": [
+          "On the table are bread, cheese, olives and jam.",
+          "The father asked: what are you eating, Sami?",
+          "Sami said: I am very hungry! I am eating omelette and bread."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003527",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000173",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000520",
+        "options": [
+          "The father asked: what are you eating, Sami?",
+          "The mother said: Saturday breakfast is a lovely meal, because the whole family is together.",
+          "Sami said: I am very hungry! I am eating omelette and bread."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003528",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000517",
+          "s-000518",
+          "s-000519",
+          "s-000520",
+          "s-000521",
+          "s-000522",
+          "s-000523",
+          "s-000524",
+          "s-000525"
+        ],
+        "question": "Who prepared the omelette?",
+        "options": [
+          "The father",
+          "The mother",
+          "The grandfather"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003529",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000517",
+          "s-000518",
+          "s-000519",
+          "s-000520",
+          "s-000521",
+          "s-000522",
+          "s-000523",
+          "s-000524",
+          "s-000525"
+        ],
+        "question": "What is Layla drinking?",
+        "options": [
+          "Milk with honey",
+          "Tea",
+          "Juice"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003530",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000517",
+          "s-000518",
+          "s-000519",
+          "s-000520",
+          "s-000521",
+          "s-000522",
+          "s-000523",
+          "s-000524",
+          "s-000525"
+        ],
+        "question": "Why is Saturday breakfast a lovely meal?",
+        "options": [
+          "The whole family is together",
+          "There is cake",
+          "It is very early"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003531",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000203",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000517",
+          "s-000518",
+          "s-000519",
+          "s-000520",
+          "s-000521",
+          "s-000522",
+          "s-000523",
+          "s-000524",
+          "s-000525"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003532",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000380",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000380",
+        "options": [
+          "thing",
+          "night",
+          "smell"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003533",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000334",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000334",
+        "options": [
+          "guest",
+          "please come in",
+          "he tidied"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003534",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000383",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000383",
+        "options": [
+          "he forgot",
+          "he put on",
+          "example"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003535",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000453",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000453",
+        "options": [
+          "he remembered",
+          "corner",
+          "aunt (father's sister)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003536",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000173",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000272",
+        "options": [
+          "Maha asked: are you a pupil too?",
+          "The grandmother is kind-hearted and generous.",
+          "The father said: no, they are not mine. My shoes are black and these are white."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003537",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000025",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000357",
+        "options": [
+          "Maha found glasses on the chair and asked: whose are these glasses?",
+          "In the garden there are a small river and an old bridge.",
+          "My shoes are under the bed."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003538",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000300",
+        "options": [
+          "This is his new bicycle.",
+          "The smell of the bread is lovely.",
+          "This coffee cup is small and that jug is big."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003539",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000410",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَارَ",
+        "word": "w-000410",
+        "prompt": "meaning",
+        "extra": [
+          "نْ",
+          "مً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003540",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000451",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُبَّمَا",
+        "word": "w-000451",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003541",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000360",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَقَطْ",
+        "word": "w-000360",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "قْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

@@ -1,0 +1,2343 @@
+{
+  "id": "u193",
+  "section": 6,
+  "title": "Working out a word from the sentence",
+  "goal": "Guess the meaning of a new word from the words around it, then check the guess.",
+  "guide": "Sometimes the root and the pattern do not help. Then the best tool is the sentence itself. The words around a word are its السياق, its \"context\".\n\nThere are three steps.\n\nGuess. Read the whole sentence, and the one after it. What would make sense in the gap?\n\nCheck. Read on. Does your guess still fit when the word comes again?\n\nConfirm. Only then tap the word, or open the dictionary.\n\nGood writers help you. Watch for these kinds of help:\n\nThe meaning is given straight after the word, often after a colon: خافتا، ليس قويا, \"faint, not strong\".\n\nThe word is explained by what happens: he took one in each hand, put it in the water and pulled.\n\nAn opposite is nearby: the wind blew, then later it هدأت.\n\nAn example or a kind is given: a white bird, one of the birds of the sea.\n\nThis story has nine new words, and one more, فجأة, that you met long ago and may have forgotten. In the app you can tap each one, but try not to. Guess all of them first, then go back and check.",
+  "lamp": "سياق",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002490",
+      "w-002491",
+      "w-002492",
+      "w-002493",
+      "w-002494",
+      "w-002495",
+      "w-002496",
+      "w-002497",
+      "w-002498"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003787",
+      "ar": "فِي الْقَارِبِ مِجْدَافٌ طَوِيلٌ.",
+      "plain": "في القارب مجداف طويل.",
+      "en": [
+        "In the boat there is a long oar."
+      ],
+      "words": [
+        "w-000110",
+        "w-000850",
+        "w-002490",
+        "w-000191"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003788",
+      "ar": "جَدَّفَ الصَّيَّادُ إِلَى الشَّاطِئِ.",
+      "plain": "جدف الصياد إلى الشاطئ.",
+      "en": [
+        "The fisherman rowed to the shore."
+      ],
+      "words": [
+        "w-002491",
+        "w-001223",
+        "w-000161",
+        "w-000964"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003789",
+      "ar": "النَّوْرَسُ طَائِرٌ أَبْيَضُ.",
+      "plain": "النورس طائر أبيض.",
+      "en": [
+        "The seagull is a white bird."
+      ],
+      "words": [
+        "w-002492",
+        "w-000249",
+        "w-000084"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003790",
+      "ar": "فَجْأَةً سَمِعْنَا صَوْتًا.",
+      "plain": "فجأة سمعنا صوتا.",
+      "en": [
+        "Suddenly we heard a sound."
+      ],
+      "words": [
+        "w-000499",
+        "w-000749",
+        "w-000612"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003791",
+      "ar": "جَاءَتْ مَوْجَةٌ كَبِيرَةٌ.",
+      "plain": "جاءت موجة كبيرة.",
+      "en": [
+        "A big wave came."
+      ],
+      "words": [
+        "w-000404",
+        "w-002493",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003792",
+      "ar": "تَمَايَلَ الشَّجَرُ فِي الرِّيحِ.",
+      "plain": "تمايل الشجر في الريح.",
+      "en": [
+        "The trees swayed in the wind."
+      ],
+      "words": [
+        "w-002494",
+        "w-000043",
+        "w-000110",
+        "w-000932"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003793",
+      "ar": "بَلَّلَ الْمَطَرُ مَلَابِسِي.",
+      "plain": "بلل المطر ملابسي.",
+      "en": [
+        "The rain wet my clothes."
+      ],
+      "words": [
+        "w-002495",
+        "w-000071",
+        "w-000285"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003794",
+      "ar": "لَمَحَ الْوَلَدُ أَرْنَبًا بَيْنَ الشَّجَرِ.",
+      "plain": "لمح الولد أرنبا بين الشجر.",
+      "en": [
+        "The boy caught sight of a rabbit among the trees."
+      ],
+      "words": [
+        "w-002496",
+        "w-000021",
+        "w-000046",
+        "w-000218",
+        "w-000043"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003795",
+      "ar": "فِي الْغُرْفَةِ ضَوْءٌ خَافِتٌ.",
+      "plain": "في الغرفة ضوء خافت.",
+      "en": [
+        "In the room there is a dim light."
+      ],
+      "words": [
+        "w-000110",
+        "w-000151",
+        "w-000771",
+        "w-002497"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003796",
+      "ar": "هَدَأَ الطِّفْلُ وَنَامَ.",
+      "plain": "هدأ الطفل ونام.",
+      "en": [
+        "The child grew calm and slept."
+      ],
+      "words": [
+        "w-002498",
+        "w-000070",
+        "w-000103"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003797",
+      "ar": "خَرَجَ سَامِي مَعَ عَمِّهِ الصَّيَّادِ فِي قَارِبٍ صَغِيرٍ قَبْلَ الْفَجْرِ.",
+      "plain": "خرج سامي مع عمه الصياد في قارب صغير قبل الفجر.",
+      "en": [
+        "Sami went out with his uncle the fisherman in a small boat before dawn."
+      ],
+      "words": [
+        "w-000058",
+        "w-000112",
+        "w-000036",
+        "w-000136",
+        "w-001223",
+        "w-000110",
+        "w-000850",
+        "w-000108",
+        "w-000217",
+        "w-000732"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003798",
+      "ar": "لَمْ يَكُنْ فِي الْقَارِبِ مُحَرِّكٌ. أَخَذَ الْعَمُّ مِجْدَافًا فِي كُلِّ يَدٍ وَجَدَّفَ: يَضَعُ الْمِجْدَافَ فِي الْمَاءِ وَيَسْحَبُهُ، فَيَتَحَرَّكُ الْقَارِبُ إِلَى الْأَمَامِ.",
+      "plain": "لم يكن في القارب محرك. أخذ العم مجدافا في كل يد وجدف: يضع المجداف في الماء ويسحبه، فيتحرك القارب إلى الأمام.",
+      "en": [
+        "There was no engine in the boat. The uncle took a مِجْدَاف in each hand and جَدَّفَ: he puts the oar in the water and pulls it, so the boat moves forwards."
+      ],
+      "words": [
+        "w-001056",
+        "w-001329",
+        "w-000110",
+        "w-000850",
+        "w-001138",
+        "w-000301",
+        "w-000136",
+        "w-002490",
+        "w-000358",
+        "w-000034",
+        "w-002491",
+        "w-000286",
+        "w-000170",
+        "w-000995",
+        "w-001667",
+        "w-000161",
+        "w-000166"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003799",
+      "ar": "فَوْقَ الْقَارِبِ طَائِرٌ أَبْيَضُ مِنْ طُيُورِ الْبَحْرِ. قَالَ الْعَمُّ: هٰذَا نَوْرَسٌ. يَتْبَعُنَا لِأَنَّهُ يُرِيدُ سَمَكَةً.",
+      "plain": "فوق القارب طائر أبيض من طيور البحر. قال العم: هذا نورس. يتبعنا لأنه يريد سمكة.",
+      "en": [
+        "Above the boat was a white bird, one of the birds of the sea. The uncle said: this is a نَوْرَس. It is following us because it wants a fish."
+      ],
+      "words": [
+        "w-000263",
+        "w-000850",
+        "w-000249",
+        "w-000084",
+        "w-000018",
+        "w-000048",
+        "w-000104",
+        "w-000136",
+        "w-000197",
+        "w-002492",
+        "w-001395",
+        "w-000270",
+        "w-000544",
+        "w-000309"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003800",
+      "ar": "فَجْأَةً، فِي لَحْظَةٍ وَاحِدَةٍ، جَاءَ ضَبَابٌ أَبْيَضُ وَغَطَّى كُلَّ شَيْءٍ. لَمْ يَرَ سَامِي الشَّاطِئَ.",
+      "plain": "فجأة، في لحظة واحدة، جاء ضباب أبيض وغطى كل شيء. لم ير سامي الشاطئ.",
+      "en": [
+        "فَجْأَةً, in a single moment, a white fog came and covered everything. Sami could not see the shore."
+      ],
+      "words": [
+        "w-000499",
+        "w-000110",
+        "w-001003",
+        "w-000288",
+        "w-000404",
+        "w-000943",
+        "w-000084",
+        "w-001391",
+        "w-000358",
+        "w-000380",
+        "w-001056",
+        "w-000431",
+        "w-000112",
+        "w-000964"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003801",
+      "ar": "ثُمَّ هَبَّتِ الرِّيحُ، وَجَاءَتْ مَوْجَةٌ كَبِيرَةٌ مِنَ الْمَاءِ وَرَفَعَتِ الْقَارِبَ.",
+      "plain": "ثم هبت الريح، وجاءت موجة كبيرة من الماء ورفعت القارب.",
+      "en": [
+        "Then the wind blew, and a big مَوْجَة of water came and lifted the boat."
+      ],
+      "words": [
+        "w-000189",
+        "w-000949",
+        "w-000932",
+        "w-000404",
+        "w-002493",
+        "w-000107",
+        "w-000018",
+        "w-000170",
+        "w-000623",
+        "w-000850"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003802",
+      "ar": "تَمَايَلَ الْقَارِبُ: مَرَّةً إِلَى الْيَمِينِ وَمَرَّةً إِلَى الْيَسَارِ. وَبَلَّلَ الْمَاءُ مَلَابِسَ سَامِي كُلَّهَا، فَارْتَجَفَ.",
+      "plain": "تمايل القارب: مرة إلى اليمين ومرة إلى اليسار. وبلل الماء ملابس سامي كلها، فارتجف.",
+      "en": [
+        "The boat تَمَايَلَ: once to the right and once to the left. And the water بَلَّلَ all of Sami's clothes, so he shivered."
+      ],
+      "words": [
+        "w-002494",
+        "w-000850",
+        "w-000898",
+        "w-000161",
+        "w-000447",
+        "w-000448",
+        "w-002495",
+        "w-000170",
+        "w-000285",
+        "w-000112",
+        "w-000358",
+        "w-001911"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003803",
+      "ar": "قَالَ الْعَمُّ: لَا تَخَفْ. اُنْظُرْ هُنَاكَ. لَمَحَ سَامِي ضَوْءًا فِي الضَّبَابِ: رَآهُ لَحْظَةً قَصِيرَةً ثُمَّ اخْتَفَى.",
+      "plain": "قال العم: لا تخف. انظر هناك. لمح سامي ضوءا في الضباب: رآه لحظة قصيرة ثم اختفى.",
+      "en": [
+        "The uncle said: do not be afraid. Look there. Sami لَمَحَ a light in the fog: he saw it for a short moment and then it disappeared."
+      ],
+      "words": [
+        "w-000104",
+        "w-000136",
+        "w-000175",
+        "w-001440",
+        "w-000088",
+        "w-000260",
+        "w-002496",
+        "w-000112",
+        "w-000771",
+        "w-000110",
+        "w-000943",
+        "w-000431",
+        "w-001003",
+        "w-000236",
+        "w-000189",
+        "w-000991"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003804",
+      "ar": "كَانَ الضَّوْءُ خَافِتًا، لَيْسَ قَوِيًّا، لٰكِنَّهُ عَادَ مَرَّةً بَعْدَ مَرَّةٍ. قَالَ الْعَمُّ: هٰذِهِ الْمَنَارَةُ.",
+      "plain": "كان الضوء خافتا، ليس قويا، لكنه عاد مرة بعد مرة. قال العم: هذه المنارة.",
+      "en": [
+        "The light was خَافِت, not strong, but it came back time after time. The uncle said: this is the lighthouse."
+      ],
+      "words": [
+        "w-001329",
+        "w-000771",
+        "w-002497",
+        "w-000382",
+        "w-000242",
+        "w-000200",
+        "w-000987",
+        "w-000898",
+        "w-000216",
+        "w-000104",
+        "w-000136",
+        "w-000198",
+        "w-001247"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003805",
+      "ar": "جَدَّفَ الْعَمُّ نَحْوَ الضَّوْءِ. وَبَعْدَ سَاعَةٍ هَدَأَتِ الرِّيحُ وَهَدَأَ الْبَحْرُ: لَا مَوْجَةَ وَلَا صَوْتَ.",
+      "plain": "جدف العم نحو الضوء. وبعد ساعة هدأت الريح وهدأ البحر: لا موجة ولا صوت.",
+      "en": [
+        "The uncle rowed towards the light. And after an hour the wind هَدَأَتْ and the sea هَدَأَ: no wave and no sound."
+      ],
+      "words": [
+        "w-002491",
+        "w-000136",
+        "w-002199",
+        "w-000771",
+        "w-000216",
+        "w-000225",
+        "w-002498",
+        "w-000932",
+        "w-000048",
+        "w-000175",
+        "w-002493",
+        "w-000612"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003806",
+      "ar": "عِنْدَ الشَّاطِئِ قَالَ سَامِي: تِسْعُ كَلِمَاتٍ جَدِيدَةٍ فِي رِحْلَةٍ وَاحِدَةٍ! ضَحِكَ الْعَمُّ: وَلَا سَمَكَةٌ وَاحِدَةٌ.",
+      "plain": "عند الشاطئ قال سامي: تسع كلمات جديدة في رحلة واحدة! ضحك العم: ولا سمكة واحدة.",
+      "en": [
+        "At the shore Sami said: nine new words in one trip! The uncle laughed: and not one fish."
+      ],
+      "words": [
+        "w-000037",
+        "w-000964",
+        "w-000104",
+        "w-000112",
+        "w-000296",
+        "w-000600",
+        "w-000141",
+        "w-000110",
+        "w-000190",
+        "w-000288",
+        "w-000081",
+        "w-000136",
+        "w-000175",
+        "w-000309"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u193.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011765",
+        "x-0011766",
+        "x-0011767",
+        "x-0011768",
+        "x-0011769",
+        "x-0011770",
+        "x-0011771",
+        "x-0011772",
+        "x-0011773"
+      ]
+    },
+    {
+      "id": "u193.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011774",
+        "x-0011775",
+        "x-0011776",
+        "x-0011777",
+        "x-0011778",
+        "x-0011779",
+        "x-0011780",
+        "x-0011781",
+        "x-0011782"
+      ]
+    },
+    {
+      "id": "u193.3",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011783",
+        "x-0011784",
+        "x-0011785",
+        "x-0011786",
+        "x-0011787",
+        "x-0011788",
+        "x-0011789",
+        "x-0011790"
+      ]
+    },
+    {
+      "id": "u193.4",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011791",
+        "x-0011792",
+        "x-0011793",
+        "x-0011794",
+        "x-0011795",
+        "x-0011796",
+        "x-0011797",
+        "x-0011798"
+      ]
+    },
+    {
+      "id": "u193.5",
+      "title": "Story: A boat in the fog",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011799",
+        "x-0011800",
+        "x-0011801",
+        "x-0011802",
+        "x-0011803",
+        "x-0011804",
+        "x-0011805",
+        "x-0011806",
+        "x-0011807"
+      ]
+    },
+    {
+      "id": "u193.6",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011808",
+        "x-0011809",
+        "x-0011810",
+        "x-0011811",
+        "x-0011812",
+        "x-0011813",
+        "x-0011814",
+        "x-0011815",
+        "x-0011816",
+        "x-0011817"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011765",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002490",
+        "options": [
+          "oar",
+          "century",
+          "he caught"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011766",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِجْدَاف",
+        "word": "w-002490",
+        "prompt": "meaning",
+        "extra": [
+          "جُ",
+          "كَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011767",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002491",
+        "options": [
+          "he rowed",
+          "it spread",
+          "loaf"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011768",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002491",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَدَّفَ",
+        "word": "w-002491",
+        "prompt": "meaning",
+        "extra": [
+          "صْ",
+          "يً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011769",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002492",
+        "options": [
+          "seagull",
+          "scholar",
+          "east"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011770",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002492",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَوْرَس",
+        "word": "w-002492",
+        "prompt": "meaning",
+        "extra": [
+          "تْ",
+          "دَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011771",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002493",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002493",
+        "options": [
+          "wave",
+          "lost (of a person)",
+          "moment"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011772",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002493",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَوْجَة",
+        "word": "w-002493",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "نْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011773",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002494",
+        "options": [
+          "it rocked from side to side",
+          "middle (الْبَحْرُ الْمُتَوَسِّطُ: the Mediterranean Sea)",
+          "camel"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011774",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002494",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَمَايَلَ",
+        "word": "w-002494",
+        "prompt": "meaning",
+        "extra": [
+          "ضُ",
+          "ةً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011775",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002495",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002495",
+        "options": [
+          "it made (something) wet",
+          "it went up",
+          "scales"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011776",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002495",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَلَّلَ",
+        "word": "w-002495",
+        "prompt": "meaning",
+        "extra": [
+          "كُ",
+          "حِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011777",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002496",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002496",
+        "options": [
+          "he caught sight of",
+          "jam",
+          "it kicked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011778",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002496",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لَمَحَ",
+        "word": "w-002496",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "وِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011779",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002497",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002497",
+        "options": [
+          "faint",
+          "hole",
+          "he praised"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011780",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002497",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَافِت",
+        "word": "w-002497",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "ءَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011781",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002498",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002498",
+        "options": [
+          "it grew calm",
+          "he studied",
+          "he learned"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011782",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002498",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هَدَأَ",
+        "word": "w-002498",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011783",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003787",
+        "options": [
+          "In the boat there is a long oar.",
+          "Suddenly we heard a sound.",
+          "The seagull is a white bird."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011784",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003788",
+        "options": [
+          "The fisherman rowed to the shore.",
+          "The child grew calm and slept.",
+          "A big wave came."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011785",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003789",
+        "options": [
+          "The seagull is a white bird.",
+          "A big wave came.",
+          "In the boat there is a long oar."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011786",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003790",
+        "options": [
+          "Suddenly we heard a sound.",
+          "A big wave came.",
+          "In the boat there is a long oar."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011787",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002493",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003791",
+        "options": [
+          "A big wave came.",
+          "The trees swayed in the wind.",
+          "In the room there is a dim light."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011788",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002494",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003792",
+        "options": [
+          "The trees swayed in the wind.",
+          "The rain wet my clothes.",
+          "The boy caught sight of a rabbit among the trees."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011789",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002495",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003793",
+        "options": [
+          "The rain wet my clothes.",
+          "The boy caught sight of a rabbit among the trees.",
+          "The fisherman rowed to the shore."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011790",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002496",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003794",
+        "options": [
+          "The boy caught sight of a rabbit among the trees.",
+          "The fisherman rowed to the shore.",
+          "Suddenly we heard a sound."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011791",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003787"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011792",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002491",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003788"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011793",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003789"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011794",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003790"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011795",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002495",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003793",
+        "gap": 0,
+        "options": [
+          "بَلَّلَ",
+          "فَيَتَحَرَّكُ",
+          "سَمَكَةً"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011796",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002496",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003794",
+        "gap": 0,
+        "options": [
+          "لَمَحَ",
+          "خَرَجَ",
+          "ضَوْءًا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011797",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002497",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003795",
+        "gap": 3,
+        "options": [
+          "خَافِتٌ",
+          "الْمِجْدَافَ",
+          "لَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011798",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002498",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003796",
+        "gap": 0,
+        "options": [
+          "هَدَأَ",
+          "اخْتَفَى",
+          "سَامِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011799",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000058",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003797",
+        "options": [
+          "Sami went out with his uncle the fisherman in a small boat before dawn.",
+          "فَجْأَةً, in a single moment, a white fog came and covered everything. Sami could not see the shore.",
+          "At the shore Sami said: nine new words in one trip! The uncle laughed: and not one fish."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011800",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003798",
+        "options": [
+          "There was no engine in the boat. The uncle took a مِجْدَاف in each hand and جَدَّفَ: he puts the oar in the water and pulls it, so the boat moves forwards.",
+          "Sami went out with his uncle the fisherman in a small boat before dawn.",
+          "The uncle said: do not be afraid. Look there. Sami لَمَحَ a light in the fog: he saw it for a short moment and then it disappeared."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011801",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003799",
+        "options": [
+          "Above the boat was a white bird, one of the birds of the sea. The uncle said: this is a نَوْرَس. It is following us because it wants a fish.",
+          "Then the wind blew, and a big مَوْجَة of water came and lifted the boat.",
+          "The light was خَافِت, not strong, but it came back time after time. The uncle said: this is the lighthouse."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011802",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000499",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003800",
+        "options": [
+          "فَجْأَةً, in a single moment, a white fog came and covered everything. Sami could not see the shore.",
+          "The boat تَمَايَلَ: once to the right and once to the left. And the water بَلَّلَ all of Sami's clothes, so he shivered.",
+          "Then the wind blew, and a big مَوْجَة of water came and lifted the boat."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011803",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003797",
+          "s-003798",
+          "s-003799",
+          "s-003800",
+          "s-003801",
+          "s-003802",
+          "s-003803",
+          "s-003804",
+          "s-003805",
+          "s-003806"
+        ],
+        "question": "What is a مِجْدَاف, from the story?",
+        "options": [
+          "Something held in the hand and pulled through the water to move the boat",
+          "A kind of fish",
+          "The engine of the boat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011804",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003797",
+          "s-003798",
+          "s-003799",
+          "s-003800",
+          "s-003801",
+          "s-003802",
+          "s-003803",
+          "s-003804",
+          "s-003805",
+          "s-003806"
+        ],
+        "question": "Which words in the story explain خَافِتًا?",
+        "options": [
+          "\"Not strong\"",
+          "\"Time after time\"",
+          "\"In the fog\""
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011805",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003797",
+          "s-003798",
+          "s-003799",
+          "s-003800",
+          "s-003801",
+          "s-003802",
+          "s-003803",
+          "s-003804",
+          "s-003805",
+          "s-003806"
+        ],
+        "question": "What happened when the sea هَدَأَ?",
+        "options": [
+          "There was no wave and no sound",
+          "A big wave lifted the boat",
+          "The fog came"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011806",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003797",
+          "s-003798",
+          "s-003799",
+          "s-003800",
+          "s-003801",
+          "s-003802",
+          "s-003803",
+          "s-003804",
+          "s-003805",
+          "s-003806"
+        ],
+        "question": "What did the uncle and Sami catch?",
+        "options": [
+          "Nothing, not one fish",
+          "Ten fish",
+          "A seagull"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011807",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002490",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003797",
+          "s-003798",
+          "s-003799",
+          "s-003800",
+          "s-003801",
+          "s-003802",
+          "s-003803",
+          "s-003804",
+          "s-003805",
+          "s-003806"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011808",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002450",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002450",
+        "options": [
+          "bulletin (نَشْرَةُ الطَّقْسِ: the weather forecast)",
+          "he put",
+          "he moved (house)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011809",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002443",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002443",
+        "options": [
+          "reporter",
+          "not",
+          "spices"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011810",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002397",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002397",
+        "options": [
+          "bin",
+          "a thousand",
+          "farther"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011811",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002474",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002474",
+        "options": [
+          "dwelling",
+          "proud",
+          "maker"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011812",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002414",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003612",
+        "options": [
+          "Algeria is a big country.",
+          "The newspaper: do you have advice for someone who wants to become a beekeeper? Abu Khalid: patience. The bees teach you patience.",
+          "And finally: a piece of something sweet at Eid is not a problem. What matters is what you eat every day."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011813",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003577",
+        "options": [
+          "Third: on the internet you look up any piece of information in seconds, and on the phone there are apps that help you in studying languages.",
+          "The grandmother said: today a new lesson: the pattern. The root tells you the idea, and the pattern tells you the kind of thing.",
+          "Some of these states are in Africa and some of them in Asia, and between the two continents is the Red Sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011814",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000172",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003651",
+        "options": [
+          "I read an article about the sea.",
+          "Algeria is a big country.",
+          "In every root there are three original letters."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011815",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002433",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَقَال",
+        "word": "w-002433",
+        "prompt": "meaning",
+        "extra": [
+          "رُ",
+          "ظ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011816",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002448",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَصْدَر",
+        "word": "w-002448",
+        "prompt": "meaning",
+        "extra": [
+          "ؤُ",
+          "فَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011817",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002426",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَالَمِيّ",
+        "word": "w-002426",
+        "prompt": "meaning",
+        "extra": [
+          "فَّ",
+          "كَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

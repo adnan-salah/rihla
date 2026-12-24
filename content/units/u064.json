@@ -1,0 +1,3350 @@
+{
+  "id": "u064",
+  "section": 4,
+  "title": "Introducing yourself",
+  "goal": "Say your name and where you are from, and ask someone else.",
+  "guide": "To ask a name, say مَا اسْمُكَ؟ to a boy or man and مَا اسْمُكِ؟ to a girl or woman. The answer starts اسْمِي, \"my name is\".\n\nTo ask where someone is from: مِنْ أَيْنَ أَنْتَ؟ word for word \"from where are you?\" The answer is أَنَا مِنْ and the country. You can also ask مِنْ أَيِّ بَلَدٍ أَنْتَ؟ \"from which country are you?\"\n\nMany country names never take the n ending, and after مِنْ they end in a fatha: مِنْ مِصْرَ, مِنْ لُبْنَانَ. Some always carry ال: الْمَغْرِبُ, الْأُرْدُنُّ, الْعِرَاقُ. Before ال, the word مِنْ is read مِنَ so that it flows: مِنَ الْمَغْرِبِ.\n\nالْعَرَبِيَّةُ is the Arabic language and الْإِنْجِلِيزِيَّةُ is English. When you meet someone you can say فُرْصَةٌ سَعِيدَةٌ, \"pleased to meet you\", word for word \"a happy chance\". When you leave: إِلَى اللِّقَاءِ, \"until we meet\", or مَعَ السَّلَامَةِ, \"go safely\".",
+  "lamp": "اسْمِي",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000386",
+      "w-000387",
+      "w-000388",
+      "w-000389",
+      "w-000390",
+      "w-000391",
+      "w-000392",
+      "w-000393",
+      "w-000394",
+      "w-000395",
+      "w-000396",
+      "w-000397",
+      "w-000398",
+      "w-000399",
+      "w-000400",
+      "w-000401",
+      "w-000402",
+      "w-000403",
+      "w-000404",
+      "w-000405",
+      "w-000406",
+      "w-000407",
+      "w-000408"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000321",
+      "ar": "مَا اسْمُكَ؟ اسْمِي سَامِي.",
+      "plain": "ما اسمك؟ اسمي سامي.",
+      "en": [
+        "What is your name? My name is Sami."
+      ],
+      "words": [
+        "w-000221",
+        "w-000193",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000322",
+      "ar": "مَا اسْمُكِ؟ اسْمِي مَهَا.",
+      "plain": "ما اسمك؟ اسمي مها.",
+      "en": [
+        "What is your name? My name is Maha."
+      ],
+      "words": [
+        "w-000221",
+        "w-000193",
+        "w-000106"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000323",
+      "ar": "مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنْ أُسْتُرَالِيَا.",
+      "plain": "من أين أنت؟ أنا من أستراليا.",
+      "en": [
+        "Where are you from? I am from Australia."
+      ],
+      "words": [
+        "w-000018",
+        "w-000261",
+        "w-000204",
+        "w-000203",
+        "w-000386"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000324",
+      "ar": "مِنْ أَيِّ بَلَدٍ أَنْتِ؟ أَنَا مِنْ لُبْنَانَ.",
+      "plain": "من أي بلد أنت؟ أنا من لبنان.",
+      "en": [
+        "Which country are you from? I am from Lebanon."
+      ],
+      "words": [
+        "w-000018",
+        "w-000408",
+        "w-000001",
+        "w-000205",
+        "w-000203",
+        "w-000387"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000325",
+      "ar": "جَاءَ الزَّمِيلُ الْجَدِيدُ مِنَ الْمَغْرِبِ.",
+      "plain": "جاء الزميل الجديد من المغرب.",
+      "en": [
+        "The new classmate came from Morocco."
+      ],
+      "words": [
+        "w-000404",
+        "w-000403",
+        "w-000141",
+        "w-000018",
+        "w-000388"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000326",
+      "ar": "جَاءَتِ الطَّبِيبَةُ مِنَ الْعِرَاقِ.",
+      "plain": "جاءت الطبيبة من العراق.",
+      "en": [
+        "The doctor came from Iraq."
+      ],
+      "words": [
+        "w-000404",
+        "w-000324",
+        "w-000018",
+        "w-000390"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000327",
+      "ar": "الْخَالُ فِي الْأُرْدُنِّ وَالْخَالَةُ فِي فِلَسْطِينَ.",
+      "plain": "الخال في الأردن والخالة في فلسطين.",
+      "en": [
+        "The uncle is in Jordan and the aunt is in Palestine."
+      ],
+      "words": [
+        "w-000229",
+        "w-000110",
+        "w-000389",
+        "w-000230",
+        "w-000391"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000328",
+      "ar": "الْقَاهِرَةُ عَاصِمَةُ مِصْرَ.",
+      "plain": "القاهرة عاصمة مصر.",
+      "en": [
+        "Cairo is the capital of Egypt."
+      ],
+      "words": [
+        "w-000392",
+        "w-000398",
+        "w-000065"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000329",
+      "ar": "كَانْبِرَا عَاصِمَةُ أُسْتُرَالِيَا.",
+      "plain": "كانبرا عاصمة أستراليا.",
+      "en": [
+        "Canberra is the capital of Australia."
+      ],
+      "words": [
+        "w-000393",
+        "w-000398",
+        "w-000386"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000330",
+      "ar": "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ.",
+      "plain": "العربية لغة جميلة.",
+      "en": [
+        "Arabic is a beautiful language."
+      ],
+      "words": [
+        "w-000396",
+        "w-000395",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000331",
+      "ar": "تَكَلَّمَ الزَّمِيلُ الْجَدِيدُ الْإِنْجِلِيزِيَّةَ.",
+      "plain": "تكلم الزميل الجديد الإنجليزية.",
+      "en": [
+        "The new classmate spoke English."
+      ],
+      "words": [
+        "w-000405",
+        "w-000403",
+        "w-000141",
+        "w-000397"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000332",
+      "ar": "عَلَمُ لُبْنَانَ أَحْمَرُ وَأَبْيَضُ وَأَخْضَرُ.",
+      "plain": "علم لبنان أحمر وأبيض وأخضر.",
+      "en": [
+        "The flag of Lebanon is red, white and green."
+      ],
+      "words": [
+        "w-000399",
+        "w-000387",
+        "w-000252",
+        "w-000084",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000333",
+      "ar": "أَيْنَ أُسْتُرَالِيَا عَلَى خَرِيطَةِ الْعَالَمِ؟",
+      "plain": "أين أستراليا على خريطة العالم؟",
+      "en": [
+        "Where is Australia on the map of the world?"
+      ],
+      "words": [
+        "w-000261",
+        "w-000386",
+        "w-000155",
+        "w-000400",
+        "w-000401"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000334",
+      "ar": "فِي الصَّفِّ طَالِبٌ جَدِيدٌ.",
+      "plain": "في الصف طالب جديد.",
+      "en": [
+        "In the class there is a new student."
+      ],
+      "words": [
+        "w-000110",
+        "w-000402",
+        "w-000207",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000335",
+      "ar": "فُرْصَةٌ سَعِيدَةٌ!",
+      "plain": "فرصة سعيدة!",
+      "en": [
+        "Pleased to meet you!"
+      ],
+      "words": [
+        "w-000406",
+        "w-000239"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000336",
+      "ar": "إِلَى اللِّقَاءِ!",
+      "plain": "إلى اللقاء!",
+      "en": [
+        "See you later!"
+      ],
+      "words": [
+        "w-000161",
+        "w-000407"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000337",
+      "ar": "مَعَ السَّلَامَةِ!",
+      "plain": "مع السلامة!",
+      "en": [
+        "Goodbye!"
+      ],
+      "words": [
+        "w-000036",
+        "w-000176"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000338",
+      "ar": "فِي صَفِّ سَامِي تِلْمِيذٌ جَدِيدٌ.",
+      "plain": "في صف سامي تلميذ جديد.",
+      "en": [
+        "In Sami's class there is a new pupil."
+      ],
+      "words": [
+        "w-000110",
+        "w-000402",
+        "w-000112",
+        "w-000333",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000339",
+      "ar": "قَالَ سَامِي: مَرْحَبًا! مَا اسْمُكَ؟",
+      "plain": "قال سامي: مرحبا! ما اسمك؟",
+      "en": [
+        "Sami said: hello! What is your name?"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000208",
+        "w-000221",
+        "w-000193"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000340",
+      "ar": "قَالَ التِّلْمِيذُ: اسْمِي آدَمُ.",
+      "plain": "قال التلميذ: اسمي آدم.",
+      "en": [
+        "The pupil said: my name is Adam."
+      ],
+      "words": [
+        "w-000104",
+        "w-000333",
+        "w-000193",
+        "w-000394"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000341",
+      "ar": "سَأَلَ سَامِي: مِنْ أَيْنَ أَنْتَ يَا آدَمُ؟",
+      "plain": "سأل سامي: من أين أنت يا آدم؟",
+      "en": [
+        "Sami asked: where are you from, Adam?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000018",
+        "w-000261",
+        "w-000204",
+        "w-000316",
+        "w-000394"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000342",
+      "ar": "قَالَ آدَمُ: أَنَا مِنَ الْمَغْرِبِ، وَوَالِدَتِي مِنْ لُبْنَانَ.",
+      "plain": "قال آدم: أنا من المغرب، ووالدتي من لبنان.",
+      "en": [
+        "Adam said: I am from Morocco, and my mother is from Lebanon."
+      ],
+      "words": [
+        "w-000104",
+        "w-000394",
+        "w-000203",
+        "w-000018",
+        "w-000388",
+        "w-000234",
+        "w-000387"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000343",
+      "ar": "قَالَ سَامِي: أَنَا مِنْ أُسْتُرَالِيَا، وَجَدِّي مِنْ مِصْرَ.",
+      "plain": "قال سامي: أنا من أستراليا، وجدي من مصر.",
+      "en": [
+        "Sami said: I am from Australia, and my grandfather is from Egypt."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000203",
+        "w-000018",
+        "w-000386",
+        "w-000132",
+        "w-000065"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000344",
+      "ar": "نَظَرَ سَامِي وَآدَمُ إِلَى خَرِيطَةِ الْعَالَمِ.",
+      "plain": "نظر سامي وآدم إلى خريطة العالم.",
+      "en": [
+        "Sami and Adam looked at the map of the world."
+      ],
+      "words": [
+        "w-000088",
+        "w-000112",
+        "w-000394",
+        "w-000161",
+        "w-000400",
+        "w-000401"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000345",
+      "ar": "قَالَ آدَمُ: الْمَغْرِبُ بَعِيدٌ عَنْ أُسْتُرَالِيَا!",
+      "plain": "قال آدم: المغرب بعيد عن أستراليا!",
+      "en": [
+        "Adam said: Morocco is far from Australia!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000394",
+        "w-000388",
+        "w-000144",
+        "w-000219",
+        "w-000386"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000346",
+      "ar": "لَعِبَ سَامِي مَعَ آدَمَ فِي الْمَلْعَبِ.",
+      "plain": "لعب سامي مع آدم في الملعب.",
+      "en": [
+        "Sami played with Adam in the playground."
+      ],
+      "words": [
+        "w-000038",
+        "w-000112",
+        "w-000036",
+        "w-000394",
+        "w-000110",
+        "w-000091"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000347",
+      "ar": "قَالَ سَامِي: فُرْصَةٌ سَعِيدَةٌ يَا آدَمُ. إِلَى اللِّقَاءِ!",
+      "plain": "قال سامي: فرصة سعيدة يا آدم. إلى اللقاء!",
+      "en": [
+        "Sami said: pleased to meet you, Adam. See you later!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000406",
+        "w-000239",
+        "w-000316",
+        "w-000394",
+        "w-000161",
+        "w-000407"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u064.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002905",
+        "x-0002906",
+        "x-0002907",
+        "x-0002908",
+        "x-0002909",
+        "x-0002910",
+        "x-0002911",
+        "x-0002912",
+        "x-0002913",
+        "x-0002914"
+      ]
+    },
+    {
+      "id": "u064.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002915",
+        "x-0002916",
+        "x-0002917",
+        "x-0002918",
+        "x-0002919",
+        "x-0002920",
+        "x-0002921",
+        "x-0002922",
+        "x-0002923"
+      ]
+    },
+    {
+      "id": "u064.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002924",
+        "x-0002925",
+        "x-0002926",
+        "x-0002927",
+        "x-0002928",
+        "x-0002929",
+        "x-0002930",
+        "x-0002931",
+        "x-0002932"
+      ]
+    },
+    {
+      "id": "u064.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002933",
+        "x-0002934",
+        "x-0002935",
+        "x-0002936",
+        "x-0002937",
+        "x-0002938",
+        "x-0002939",
+        "x-0002940",
+        "x-0002941"
+      ]
+    },
+    {
+      "id": "u064.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002942",
+        "x-0002943",
+        "x-0002944",
+        "x-0002945",
+        "x-0002946",
+        "x-0002947",
+        "x-0002948",
+        "x-0002949",
+        "x-0002950"
+      ]
+    },
+    {
+      "id": "u064.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002951",
+        "x-0002952",
+        "x-0002953",
+        "x-0002954",
+        "x-0002955",
+        "x-0002956",
+        "x-0002957",
+        "x-0002958"
+      ]
+    },
+    {
+      "id": "u064.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002959",
+        "x-0002960",
+        "x-0002961",
+        "x-0002962",
+        "x-0002963",
+        "x-0002964",
+        "x-0002965",
+        "x-0002966"
+      ]
+    },
+    {
+      "id": "u064.8",
+      "title": "Story: A new friend",
+      "kind": "lesson",
+      "exercises": [
+        "x-0002967",
+        "x-0002968",
+        "x-0002969",
+        "x-0002970",
+        "x-0002971",
+        "x-0002972",
+        "x-0002973",
+        "x-0002974",
+        "x-0002975"
+      ]
+    },
+    {
+      "id": "u064.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0002976",
+        "x-0002977",
+        "x-0002978",
+        "x-0002979",
+        "x-0002980",
+        "x-0002981",
+        "x-0002982",
+        "x-0002983",
+        "x-0002984",
+        "x-0002985"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0002905",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000386",
+        "options": [
+          "Australia",
+          "he understood",
+          "at"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002906",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000386",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُسْتُرَالِيَا",
+        "word": "w-000386",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "ج"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002907",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000387",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000387",
+        "options": [
+          "Lebanon",
+          "he knew",
+          "stairs"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002908",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000387",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لُبْنَان",
+        "word": "w-000387",
+        "prompt": "meaning",
+        "extra": [
+          "طَ",
+          "ذٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002909",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000388",
+        "options": [
+          "Morocco",
+          "shop",
+          "bed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002910",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000388",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْمَغْرِب",
+        "word": "w-000388",
+        "prompt": "meaning",
+        "extra": [
+          "رَّ",
+          "وً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002911",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000389",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000389",
+        "options": [
+          "Jordan",
+          "breakfast",
+          "west"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002912",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000389",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْأُرْدُنُّ",
+        "word": "w-000389",
+        "prompt": "meaning",
+        "extra": [
+          "ه",
+          "ظْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002913",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000390",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000390",
+        "options": [
+          "Iraq",
+          "Canberra",
+          "student"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002914",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000390",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْعِرَاق",
+        "word": "w-000390",
+        "prompt": "meaning",
+        "extra": [
+          "بً",
+          "هٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002915",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000391",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000391",
+        "options": [
+          "Palestine",
+          "red",
+          "playground"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002916",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000391",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فِلَسْطِين",
+        "word": "w-000391",
+        "prompt": "meaning",
+        "extra": [
+          "عْ",
+          "قَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002917",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000392",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000392",
+        "options": [
+          "Cairo",
+          "we",
+          "black"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002918",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000392",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْقَاهِرَة",
+        "word": "w-000392",
+        "prompt": "meaning",
+        "extra": [
+          "فِ",
+          "كْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002919",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000393",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000393",
+        "options": [
+          "Canberra",
+          "trees",
+          "envelope"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002920",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000393",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَانْبِرَا",
+        "word": "w-000393",
+        "prompt": "meaning",
+        "extra": [
+          "لَّ",
+          "دُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002921",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000394",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000394",
+        "options": [
+          "Adam (a boy's name)",
+          "substitute",
+          "also"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002922",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000394",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "آدَم",
+        "word": "w-000394",
+        "prompt": "meaning",
+        "extra": [
+          "س",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002923",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000395",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000395",
+        "options": [
+          "language",
+          "writer",
+          "he searched (with عَنْ: he looked for)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002924",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000395",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لُغَة",
+        "word": "w-000395",
+        "prompt": "meaning",
+        "extra": [
+          "رْ",
+          "حَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002925",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000396",
+        "options": [
+          "Arab",
+          "after",
+          "he visits"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002926",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000396",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَرَبِيّ",
+        "word": "w-000396",
+        "prompt": "meaning",
+        "extra": [
+          "كِ",
+          "تِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002927",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000397",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000397",
+        "options": [
+          "English",
+          "hero",
+          "young man"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002928",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000397",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِنْجِلِيزِيّ",
+        "word": "w-000397",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "يَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002929",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000398",
+        "options": [
+          "capital city",
+          "he laughed",
+          "married"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002930",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000398",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَاصِمَة",
+        "word": "w-000398",
+        "prompt": "meaning",
+        "extra": [
+          "رَّ",
+          "ظَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002931",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000399",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000399",
+        "options": [
+          "flag",
+          "Morocco",
+          "short"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002932",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000399",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَلَم",
+        "word": "w-000399",
+        "prompt": "meaning",
+        "extra": [
+          "رِّ",
+          "س"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002933",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000400",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000400",
+        "options": [
+          "map",
+          "friend",
+          "Lebanon"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002934",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000400",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَرِيطَة",
+        "word": "w-000400",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "طّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002935",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000401",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000401",
+        "options": [
+          "world",
+          "rope",
+          "breakfast"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002936",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000401",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَالَم",
+        "word": "w-000401",
+        "prompt": "meaning",
+        "extra": [
+          "ظِ",
+          "يَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002937",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000402",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000402",
+        "options": [
+          "class",
+          "shop",
+          "milk"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002938",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000402",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَفّ",
+        "word": "w-000402",
+        "prompt": "meaning",
+        "extra": [
+          "بّ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002939",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000403",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000403",
+        "options": [
+          "classmate",
+          "he washed",
+          "Maha (a girl's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002940",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000403",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زَمِيل",
+        "word": "w-000403",
+        "prompt": "meaning",
+        "extra": [
+          "خُ",
+          "مَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002941",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000404",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000404",
+        "options": [
+          "he came",
+          "he lived (somewhere)",
+          "eye"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002942",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000404",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَاءَ",
+        "word": "w-000404",
+        "prompt": "meaning",
+        "extra": [
+          "فَّ",
+          "ر"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002943",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000405",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000405",
+        "options": [
+          "he spoke",
+          "he got sick",
+          "earth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002944",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000405",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَكَلَّمَ",
+        "word": "w-000405",
+        "prompt": "meaning",
+        "extra": [
+          "كْ",
+          "ه"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002945",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000406",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000406",
+        "options": [
+          "chance",
+          "he weighed",
+          "trees"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002946",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000406",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فُرْصَة",
+        "word": "w-000406",
+        "prompt": "meaning",
+        "extra": [
+          "لِ",
+          "د"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002947",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000407",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000407",
+        "options": [
+          "meeting",
+          "here",
+          "state"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002948",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000407",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لِقَاء",
+        "word": "w-000407",
+        "prompt": "meaning",
+        "extra": [
+          "يَّ",
+          "جَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002949",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000408",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000408",
+        "options": [
+          "which",
+          "room",
+          "I was"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002950",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000408",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَيّ",
+        "word": "w-000408",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002951",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000321",
+        "options": [
+          "What is your name? My name is Sami.",
+          "Pleased to meet you!",
+          "Which country are you from? I am from Lebanon."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002952",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000322",
+        "options": [
+          "What is your name? My name is Maha.",
+          "The flag of Lebanon is red, white and green.",
+          "Which country are you from? I am from Lebanon."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002953",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000323",
+        "options": [
+          "Where are you from? I am from Australia.",
+          "The doctor came from Iraq.",
+          "The new classmate came from Morocco."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002954",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000408",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000324",
+        "options": [
+          "Which country are you from? I am from Lebanon.",
+          "Arabic is a beautiful language.",
+          "Cairo is the capital of Egypt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002955",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000404",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000325",
+        "options": [
+          "The new classmate came from Morocco.",
+          "What is your name? My name is Sami.",
+          "Cairo is the capital of Egypt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002956",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000404",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000326",
+        "options": [
+          "The doctor came from Iraq.",
+          "The new classmate spoke English.",
+          "See you later!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002957",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000389",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000327",
+        "options": [
+          "The uncle is in Jordan and the aunt is in Palestine.",
+          "Which country are you from? I am from Lebanon.",
+          "The new classmate came from Morocco."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002958",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000392",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000328",
+        "options": [
+          "Cairo is the capital of Egypt.",
+          "The uncle is in Jordan and the aunt is in Palestine.",
+          "Pleased to meet you!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002959",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000321"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002960",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000322"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002961",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000323"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002962",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000408",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000324"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002963",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000402",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000334",
+        "gap": 1,
+        "options": [
+          "الصَّفِّ",
+          "وَالْخَالَةُ",
+          "إِلَى"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002964",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000406",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000335",
+        "gap": 0,
+        "options": [
+          "فُرْصَةٌ",
+          "خَرِيطَةِ",
+          "مَهَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002965",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000407",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000336",
+        "gap": 1,
+        "options": [
+          "اللِّقَاءِ",
+          "وَآدَمُ",
+          "عَلَى"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002966",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000176",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000337",
+        "gap": 1,
+        "options": [
+          "السَّلَامَةِ",
+          "الْمَغْرِبُ",
+          "فُرْصَةٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002967",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000402",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000338",
+        "options": [
+          "In Sami's class there is a new pupil.",
+          "Adam said: Morocco is far from Australia!",
+          "Sami played with Adam in the playground."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002968",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000104",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000339",
+        "options": [
+          "Sami said: hello! What is your name?",
+          "Adam said: I am from Morocco, and my mother is from Lebanon.",
+          "In Sami's class there is a new pupil."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002969",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000394",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000340",
+        "options": [
+          "The pupil said: my name is Adam.",
+          "Sami and Adam looked at the map of the world.",
+          "Adam said: I am from Morocco, and my mother is from Lebanon."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002970",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000394",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000341",
+        "options": [
+          "Sami asked: where are you from, Adam?",
+          "Adam said: Morocco is far from Australia!",
+          "Sami played with Adam in the playground."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002971",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000338",
+          "s-000339",
+          "s-000340",
+          "s-000341",
+          "s-000342",
+          "s-000343",
+          "s-000344",
+          "s-000345",
+          "s-000346",
+          "s-000347"
+        ],
+        "question": "What is the new pupil's name?",
+        "options": [
+          "Adam",
+          "Khalid",
+          "Sami"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002972",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000338",
+          "s-000339",
+          "s-000340",
+          "s-000341",
+          "s-000342",
+          "s-000343",
+          "s-000344",
+          "s-000345",
+          "s-000346",
+          "s-000347"
+        ],
+        "question": "Where is Adam from?",
+        "options": [
+          "Morocco",
+          "Egypt",
+          "Australia"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002973",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000338",
+          "s-000339",
+          "s-000340",
+          "s-000341",
+          "s-000342",
+          "s-000343",
+          "s-000344",
+          "s-000345",
+          "s-000346",
+          "s-000347"
+        ],
+        "question": "Where is Adam's mother from?",
+        "options": [
+          "Lebanon",
+          "Morocco",
+          "Iraq"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002974",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000338",
+          "s-000339",
+          "s-000340",
+          "s-000341",
+          "s-000342",
+          "s-000343",
+          "s-000344",
+          "s-000345",
+          "s-000346",
+          "s-000347"
+        ],
+        "question": "What did the boys look at?",
+        "options": [
+          "A map of the world",
+          "A flag",
+          "A book"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002975",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000221",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000338",
+          "s-000339",
+          "s-000340",
+          "s-000341",
+          "s-000342",
+          "s-000343",
+          "s-000344",
+          "s-000345",
+          "s-000346",
+          "s-000347"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002976",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000343",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000343",
+        "options": [
+          "busy",
+          "delicious",
+          "good"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002977",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000307",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000307",
+        "options": [
+          "rice",
+          "he came back",
+          "school"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002978",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000315",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000315",
+        "options": [
+          "delicious",
+          "rabbit",
+          "phone"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002979",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000289",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000289",
+        "options": [
+          "two",
+          "night",
+          "eye"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002980",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000213",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000254",
+        "options": [
+          "Yes, I am an engineer.",
+          "Yes, this is Sami's book.",
+          "The parents are at home with the baby."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002981",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000198",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000300",
+        "options": [
+          "This is his new bicycle.",
+          "Is this coat yours?",
+          "Sami is older than Layla, and the baby is the youngest child in the family."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002982",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000245",
+        "options": [
+          "On a beautiful day Layla went with the family to the garden.",
+          "Sami said: the food is very delicious!",
+          "In the box there is a beautiful gift."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002983",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000294",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَبْعَة",
+        "word": "w-000294",
+        "prompt": "meaning",
+        "extra": [
+          "دَ",
+          "بُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002984",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000310",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خُضَار",
+        "word": "w-000310",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "بُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0002985",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000314",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَدَاء",
+        "word": "w-000314",
+        "prompt": "meaning",
+        "extra": [
+          "إِ",
+          "دَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

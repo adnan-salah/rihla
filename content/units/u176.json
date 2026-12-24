@@ -1,0 +1,2903 @@
+{
+  "id": "u176",
+  "section": 6,
+  "title": "Space",
+  "goal": "Read a scientific description: what a thing is, what group it belongs to, and how it compares.",
+  "guide": "Science writing describes things exactly. It does three jobs again and again.\n\nIt says what a thing is: الشمس نجم, \"the Sun is a star\". Arabic needs no word for \"is\" here.\n\nIt puts things in groups: كواكب صخرية, \"rocky planets\"; عملاقان من الغاز, \"two giants of gas\".\n\nIt compares: أكبر, \"bigger\" or \"biggest\"; أقرب, \"nearer\" or \"nearest\"; أصغر, \"smaller\" or \"smallest\". أكبر الكواكب means \"the biggest of the planets\".\n\nIt also puts things in order with ordinals: الكوكب الثالث, \"the third planet\".\n\nWatch for the ending ـان on a describing word. It means there are two: عملاقان, \"two giants\"; وهما, \"and the two of them\".\n\nA percentage is written with في المئة, \"in the hundred\": 99 في المئة.\n\nThe facts in this passage were looked up. The sources are in the review notes.",
+  "lamp": "كوكب",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002328",
+      "w-002329",
+      "w-002330",
+      "w-002331",
+      "w-002332",
+      "w-002333",
+      "w-002334",
+      "w-002335",
+      "w-002336",
+      "w-002337",
+      "w-002338",
+      "w-002339",
+      "w-002340",
+      "w-002341",
+      "w-002342",
+      "w-002343"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003457",
+      "ar": "تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ.",
+      "plain": "تدور الأرض حول الشمس.",
+      "en": [
+        "The Earth goes round the Sun."
+      ],
+      "words": [
+        "w-002328",
+        "w-000080",
+        "w-000220",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003458",
+      "ar": "دَرَسْنَا الْمَجْمُوعَةَ الشَّمْسِيَّةَ فِي الْمَدْرَسَةِ.",
+      "plain": "درسنا المجموعة الشمسية في المدرسة.",
+      "en": [
+        "We studied the Solar System at school."
+      ],
+      "words": [
+        "w-000010",
+        "w-001046",
+        "w-002329",
+        "w-000110",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003459",
+      "ar": "صَعِدْنَا جَبَلًا صَخْرِيًّا.",
+      "plain": "صعدنا جبلا صخريا.",
+      "en": [
+        "We climbed a rocky mountain."
+      ],
+      "words": [
+        "w-000429",
+        "w-000022",
+        "w-002330"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003460",
+      "ar": "الْهَوَاءُ غَازٌ لَا نَرَاهُ.",
+      "plain": "الهواء غاز لا نراه.",
+      "en": [
+        "Air is a gas we do not see."
+      ],
+      "words": [
+        "w-000970",
+        "w-002331",
+        "w-000175",
+        "w-000431"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003461",
+      "ar": "فِي الْقِصَّةِ عِمْلَاقٌ طَيِّبٌ.",
+      "plain": "في القصة عملاق طيب.",
+      "en": [
+        "In the story there is a kind giant."
+      ],
+      "words": [
+        "w-000110",
+        "w-000598",
+        "w-002332",
+        "w-000361"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003462",
+      "ar": "كُتْلَةُ الشَّمْسِ كَبِيرَةٌ جِدًّا.",
+      "plain": "كتلة الشمس كبيرة جدا.",
+      "en": [
+        "The mass of the Sun is very great."
+      ],
+      "words": [
+        "w-002333",
+        "w-000041",
+        "w-000107",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003463",
+      "ar": "مَا حَجْمُ هٰذِهِ الْغُرْفَةِ؟",
+      "plain": "ما حجم هذه الغرفة؟",
+      "en": [
+        "What is the size of this room?"
+      ],
+      "words": [
+        "w-000221",
+        "w-002334",
+        "w-000198",
+        "w-000151"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003464",
+      "ar": "لِكُلِّ كَوْكَبٍ مَدَارٌ حَوْلَ الشَّمْسِ.",
+      "plain": "لكل كوكب مدار حول الشمس.",
+      "en": [
+        "Every planet has an orbit round the Sun."
+      ],
+      "words": [
+        "w-000358",
+        "w-001485",
+        "w-002335",
+        "w-000220",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003465",
+      "ar": "نَظَرَ الْعَالِمُ إِلَى النُّجُومِ بِالتِّلِسْكُوبِ.",
+      "plain": "نظر العالم إلى النجوم بالتلسكوب.",
+      "en": [
+        "The scientist looked at the stars with the telescope."
+      ],
+      "words": [
+        "w-000088",
+        "w-000123",
+        "w-000161",
+        "w-000744",
+        "w-002336"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003466",
+      "ar": "عُطَارِدُ كَوْكَبٌ صَغِيرٌ.",
+      "plain": "عطارد كوكب صغير.",
+      "en": [
+        "Mercury is a small planet."
+      ],
+      "words": [
+        "w-002337",
+        "w-001485",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003467",
+      "ar": "الزُّهَرَةُ كَوْكَبٌ قَرِيبٌ مِنَ الْأَرْضِ.",
+      "plain": "الزهرة كوكب قريب من الأرض.",
+      "en": [
+        "Venus is a planet near the Earth."
+      ],
+      "words": [
+        "w-002338",
+        "w-001485",
+        "w-000145",
+        "w-000018",
+        "w-000080"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003468",
+      "ar": "لَوْنُ الْمِرِّيخِ أَحْمَرُ.",
+      "plain": "لون المريخ أحمر.",
+      "en": [
+        "The colour of Mars is red."
+      ],
+      "words": [
+        "w-000126",
+        "w-002339",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003469",
+      "ar": "الْمُشْتَرِي كَوْكَبٌ كَبِيرٌ جِدًّا.",
+      "plain": "المشتري كوكب كبير جدا.",
+      "en": [
+        "Jupiter is a very big planet."
+      ],
+      "words": [
+        "w-002340",
+        "w-001485",
+        "w-000107",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003470",
+      "ar": "زُحَلُ كَوْكَبٌ بَعِيدٌ.",
+      "plain": "زحل كوكب بعيد.",
+      "en": [
+        "Saturn is a far-off planet."
+      ],
+      "words": [
+        "w-002341",
+        "w-001485",
+        "w-000144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003471",
+      "ar": "أُورَانُوسُ وَنِبْتُونُ بَعِيدَانِ عَنِ الشَّمْسِ.",
+      "plain": "أورانوس ونبتون بعيدان عن الشمس.",
+      "en": [
+        "Uranus and Neptune are far from the Sun."
+      ],
+      "words": [
+        "w-002342",
+        "w-002343",
+        "w-000144",
+        "w-000219",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003472",
+      "ar": "الشَّمْسُ نَجْمٌ. نَرَاهَا أَكْبَرَ مِنَ النُّجُومِ الْأُخْرَى لِأَنَّهَا أَقْرَبُ نَجْمٍ إِلَيْنَا.",
+      "plain": "الشمس نجم. نراها أكبر من النجوم الأخرى لأنها أقرب نجم إلينا.",
+      "en": [
+        "The Sun is a star. We see it as bigger than the other stars because it is the nearest star to us."
+      ],
+      "words": [
+        "w-000041",
+        "w-000744",
+        "w-000431",
+        "w-000353",
+        "w-000018",
+        "w-001080",
+        "w-000270",
+        "w-001315",
+        "w-000161"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003473",
+      "ar": "يَصِلُ ضَوْءُ الشَّمْسِ إِلَى الْأَرْضِ بَعْدَ نَحْوِ ثَمَانِي دَقَائِقَ.",
+      "plain": "يصل ضوء الشمس إلى الأرض بعد نحو ثماني دقائق.",
+      "en": [
+        "The light of the Sun reaches the Earth after about eight minutes."
+      ],
+      "words": [
+        "w-000196",
+        "w-000771",
+        "w-000041",
+        "w-000161",
+        "w-000080",
+        "w-000216",
+        "w-002199",
+        "w-000295",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003474",
+      "ar": "حَوْلَ الشَّمْسِ تَدُورُ ثَمَانِيَةُ كَوَاكِبَ، وَكُلُّ كَوْكَبٍ لَهُ مَدَارٌ. هٰذِهِ هِيَ الْمَجْمُوعَةُ الشَّمْسِيَّةُ.",
+      "plain": "حول الشمس تدور ثمانية كواكب، وكل كوكب له مدار. هذه هي المجموعة الشمسية.",
+      "en": [
+        "Eight planets go round the Sun, and every planet has an orbit. This is the Solar System."
+      ],
+      "words": [
+        "w-000220",
+        "w-000041",
+        "w-002328",
+        "w-000295",
+        "w-001485",
+        "w-000358",
+        "w-000381",
+        "w-002335",
+        "w-000198",
+        "w-000202",
+        "w-001046",
+        "w-002329"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003475",
+      "ar": "الْكَوَاكِبُ الْأَرْبَعَةُ الْأُولَى هِيَ عُطَارِدُ وَالزُّهَرَةُ وَالْأَرْضُ وَالْمِرِّيخُ. وَهِيَ كَوَاكِبُ صَخْرِيَّةٌ.",
+      "plain": "الكواكب الأربعة الأولى هي عطارد والزهرة والأرض والمريخ. وهي كواكب صخرية.",
+      "en": [
+        "The first four planets are Mercury, Venus, Earth and Mars. They are rocky planets."
+      ],
+      "words": [
+        "w-001485",
+        "w-000291",
+        "w-000604",
+        "w-000202",
+        "w-002337",
+        "w-002338",
+        "w-000080",
+        "w-002339",
+        "w-002330"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003476",
+      "ar": "عُطَارِدُ أَقْرَبُ كَوْكَبٍ إِلَى الشَّمْسِ وَأَصْغَرُ الْكَوَاكِبِ. وَالْأَرْضُ هِيَ الْكَوْكَبُ الثَّالِثُ.",
+      "plain": "عطارد أقرب كوكب إلى الشمس وأصغر الكواكب. والأرض هي الكوكب الثالث.",
+      "en": [
+        "Mercury is the nearest planet to the Sun and the smallest of the planets. And the Earth is the third planet."
+      ],
+      "words": [
+        "w-002337",
+        "w-001315",
+        "w-001485",
+        "w-000161",
+        "w-000041",
+        "w-000354",
+        "w-000080",
+        "w-000202",
+        "w-000692"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003477",
+      "ar": "بَعْدَ الْمِرِّيخِ الْمُشْتَرِي وَزُحَلُ، وَهُمَا عِمْلَاقَانِ مِنَ الْغَازِ. الْمُشْتَرِي أَكْبَرُ الْكَوَاكِبِ.",
+      "plain": "بعد المريخ المشتري وزحل، وهما عملاقان من الغاز. المشتري أكبر الكواكب.",
+      "en": [
+        "After Mars are Jupiter and Saturn, and the two of them are giants of gas. Jupiter is the biggest of the planets."
+      ],
+      "words": [
+        "w-000216",
+        "w-002339",
+        "w-002340",
+        "w-002341",
+        "w-000960",
+        "w-002332",
+        "w-000018",
+        "w-002331",
+        "w-000353",
+        "w-001485"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003478",
+      "ar": "ثُمَّ أُورَانُوسُ وَنِبْتُونُ، وَهُمَا عِمْلَاقَانِ مِنَ الْجَلِيدِ، بَعِيدَانِ جِدًّا عَنِ الشَّمْسِ.",
+      "plain": "ثم أورانوس ونبتون، وهما عملاقان من الجليد، بعيدان جدا عن الشمس.",
+      "en": [
+        "Then Uranus and Neptune, and the two of them are giants of ice, very far from the Sun."
+      ],
+      "words": [
+        "w-000189",
+        "w-002342",
+        "w-002343",
+        "w-000960",
+        "w-002332",
+        "w-000018",
+        "w-000947",
+        "w-000144",
+        "w-000147",
+        "w-000219",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003479",
+      "ar": "لٰكِنَّ حَجْمَ الشَّمْسِ أَكْبَرُ مِنْ حَجْمِ كُلِّ الْكَوَاكِبِ: فِيهَا أَكْثَرُ مِنْ 99 فِي الْمِئَةِ مِنْ كُتْلَةِ الْمَجْمُوعَةِ الشَّمْسِيَّةِ.",
+      "plain": "لكن حجم الشمس أكبر من حجم كل الكواكب: فيها أكثر من 99 في المئة من كتلة المجموعة الشمسية.",
+      "en": [
+        "But the size of the Sun is greater than the size of all the planets: more than 99 per cent of the mass of the Solar System is in it."
+      ],
+      "words": [
+        "w-000200",
+        "w-002334",
+        "w-000041",
+        "w-000353",
+        "w-000018",
+        "w-000358",
+        "w-001485",
+        "w-000110",
+        "w-000687",
+        "w-000679",
+        "w-002333",
+        "w-001046",
+        "w-002329"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003480",
+      "ar": "وَالْقَمَرُ؟ الْقَمَرُ لَيْسَ كَوْكَبًا وَلَا نَجْمًا. هُوَ يَدُورُ حَوْلَ الْأَرْضِ، وَالضَّوْءُ الَّذِي نَرَاهُ عَلَيْهِ هُوَ ضَوْءُ الشَّمْسِ.",
+      "plain": "والقمر؟ القمر ليس كوكبا ولا نجما. هو يدور حول الأرض، والضوء الذي نراه عليه هو ضوء الشمس.",
+      "en": [
+        "And the Moon? The Moon is not a planet and not a star. It goes round the Earth, and the light we see on it is the light of the Sun."
+      ],
+      "words": [
+        "w-000053",
+        "w-000382",
+        "w-001485",
+        "w-000175",
+        "w-000744",
+        "w-000032",
+        "w-002328",
+        "w-000220",
+        "w-000080",
+        "w-000771",
+        "w-001669",
+        "w-000431",
+        "w-000155",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003481",
+      "ar": "فِي اللَّيْلِ نَرَى بَعْضَ الْكَوَاكِبِ بِالْعَيْنِ، وَنَحْتَاجُ إِلَى تِلِسْكُوبٍ لِنَرَى الْبَعِيدَ مِنْهَا.",
+      "plain": "في الليل نرى بعض الكواكب بالعين، ونحتاج إلى تلسكوب لنرى البعيد منها.",
+      "en": [
+        "At night we see some of the planets with the eye, and we need a telescope to see the far ones."
+      ],
+      "words": [
+        "w-000110",
+        "w-000127",
+        "w-000431",
+        "w-001724",
+        "w-001485",
+        "w-000129",
+        "w-001746",
+        "w-000161",
+        "w-002336",
+        "w-000144",
+        "w-000018"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u176.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010839",
+        "x-0010840",
+        "x-0010841",
+        "x-0010842",
+        "x-0010843",
+        "x-0010844",
+        "x-0010845",
+        "x-0010846"
+      ]
+    },
+    {
+      "id": "u176.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010847",
+        "x-0010848",
+        "x-0010849",
+        "x-0010850",
+        "x-0010851",
+        "x-0010852",
+        "x-0010853",
+        "x-0010854"
+      ]
+    },
+    {
+      "id": "u176.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010855",
+        "x-0010856",
+        "x-0010857",
+        "x-0010858",
+        "x-0010859",
+        "x-0010860",
+        "x-0010861",
+        "x-0010862"
+      ]
+    },
+    {
+      "id": "u176.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010863",
+        "x-0010864",
+        "x-0010865",
+        "x-0010866",
+        "x-0010867",
+        "x-0010868",
+        "x-0010869",
+        "x-0010870"
+      ]
+    },
+    {
+      "id": "u176.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010871",
+        "x-0010872",
+        "x-0010873",
+        "x-0010874",
+        "x-0010875",
+        "x-0010876",
+        "x-0010877",
+        "x-0010878"
+      ]
+    },
+    {
+      "id": "u176.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010879",
+        "x-0010880",
+        "x-0010881",
+        "x-0010882",
+        "x-0010883",
+        "x-0010884",
+        "x-0010885",
+        "x-0010886"
+      ]
+    },
+    {
+      "id": "u176.7",
+      "title": "Story: Our neighbours in the sky",
+      "kind": "lesson",
+      "exercises": [
+        "x-0010887",
+        "x-0010888",
+        "x-0010889",
+        "x-0010890",
+        "x-0010891",
+        "x-0010892",
+        "x-0010893",
+        "x-0010894",
+        "x-0010895"
+      ]
+    },
+    {
+      "id": "u176.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0010896",
+        "x-0010897",
+        "x-0010898",
+        "x-0010899",
+        "x-0010900",
+        "x-0010901",
+        "x-0010902",
+        "x-0010903",
+        "x-0010904",
+        "x-0010905"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0010839",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002328",
+        "options": [
+          "it went round",
+          "he laughed",
+          "cloth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010840",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَارَ",
+        "word": "w-002328",
+        "prompt": "meaning",
+        "extra": [
+          "ذِ",
+          "ثَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010841",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002329",
+        "options": [
+          "solar (الْمَجْمُوعَةُ الشَّمْسِيَّةُ: the Solar System)",
+          "he asked the advice of",
+          "seedling"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010842",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002329",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَمْسِيّ",
+        "word": "w-002329",
+        "prompt": "meaning",
+        "extra": [
+          "جِ",
+          "يَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010843",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002330",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002330",
+        "options": [
+          "rocky",
+          "he organised",
+          "together"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010844",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002330",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَخْرِيّ",
+        "word": "w-002330",
+        "prompt": "meaning",
+        "extra": [
+          "ن",
+          "أ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010845",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002331",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002331",
+        "options": [
+          "gas",
+          "coriander",
+          "card"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010846",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002331",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَاز",
+        "word": "w-002331",
+        "prompt": "meaning",
+        "extra": [
+          "كْ",
+          "ئِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010847",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002332",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002332",
+        "options": [
+          "giant",
+          "he threw",
+          "he drew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010848",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002332",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عِمْلَاق",
+        "word": "w-002332",
+        "prompt": "meaning",
+        "extra": [
+          "صِ",
+          "كِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010849",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002333",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002333",
+        "options": [
+          "mass",
+          "tractor",
+          "diary"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010850",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002333",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كُتْلَة",
+        "word": "w-002333",
+        "prompt": "meaning",
+        "extra": [
+          "يّ",
+          "شِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010851",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002334",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002334",
+        "options": [
+          "size",
+          "street",
+          "bearing fruit"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010852",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002334",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَجْم",
+        "word": "w-002334",
+        "prompt": "meaning",
+        "extra": [
+          "دْ",
+          "خَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010853",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002335",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002335",
+        "options": [
+          "orbit",
+          "wallet",
+          "he refused"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010854",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002335",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَدَار",
+        "word": "w-002335",
+        "prompt": "meaning",
+        "extra": [
+          "قْ",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010855",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002336",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002336",
+        "options": [
+          "telescope",
+          "he built",
+          "fort"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010856",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002336",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تِلِسْكُوب",
+        "word": "w-002336",
+        "prompt": "meaning",
+        "extra": [
+          "وً",
+          "لٍ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010857",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002337",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002337",
+        "options": [
+          "Mercury",
+          "umbrella",
+          "visit"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010858",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002337",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُطَارِد",
+        "word": "w-002337",
+        "prompt": "meaning",
+        "extra": [
+          "هَّ",
+          "دِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010859",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002338",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002338",
+        "options": [
+          "Venus",
+          "much",
+          "ear"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010860",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002338",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الزُّهَرَة",
+        "word": "w-002338",
+        "prompt": "meaning",
+        "extra": [
+          "ؤْ",
+          "لّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010861",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002339",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002339",
+        "options": [
+          "Mars",
+          "direction",
+          "metro"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010862",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002339",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْمِرِّيخ",
+        "word": "w-002339",
+        "prompt": "meaning",
+        "extra": [
+          "ذِ",
+          "ضٍ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010863",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002340",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002340",
+        "options": [
+          "Jupiter",
+          "hotel",
+          "chocolate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010864",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002340",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْمُشْتَرِي",
+        "word": "w-002340",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "رَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010865",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002341",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002341",
+        "options": [
+          "Saturn",
+          "sleep",
+          "he complained"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010866",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002341",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زُحَل",
+        "word": "w-002341",
+        "prompt": "meaning",
+        "extra": [
+          "خَّ",
+          "لّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010867",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002342",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002342",
+        "options": [
+          "Uranus",
+          "he chased",
+          "older (of things)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010868",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002342",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُورَانُوس",
+        "word": "w-002342",
+        "prompt": "meaning",
+        "extra": [
+          "وُ",
+          "مَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010869",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002343",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002343",
+        "options": [
+          "Neptune",
+          "rest",
+          "he allowed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010870",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002343",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نِبْتُون",
+        "word": "w-002343",
+        "prompt": "meaning",
+        "extra": [
+          "زَّ",
+          "يُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010871",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003457",
+        "options": [
+          "The Earth goes round the Sun.",
+          "We climbed a rocky mountain.",
+          "The mass of the Sun is very great."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010872",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003458",
+        "options": [
+          "We studied the Solar System at school.",
+          "Mercury is a small planet.",
+          "The mass of the Sun is very great."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010873",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002330",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003459",
+        "options": [
+          "We climbed a rocky mountain.",
+          "We studied the Solar System at school.",
+          "Uranus and Neptune are far from the Sun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010874",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002331",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003460",
+        "options": [
+          "Air is a gas we do not see.",
+          "We studied the Solar System at school.",
+          "The colour of Mars is red."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010875",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002332",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003461",
+        "options": [
+          "In the story there is a kind giant.",
+          "We studied the Solar System at school.",
+          "Air is a gas we do not see."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010876",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002333",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003462",
+        "options": [
+          "The mass of the Sun is very great.",
+          "Saturn is a far-off planet.",
+          "In the story there is a kind giant."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010877",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002334",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003463",
+        "options": [
+          "What is the size of this room?",
+          "Saturn is a far-off planet.",
+          "In the story there is a kind giant."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010878",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002335",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003464",
+        "options": [
+          "Every planet has an orbit round the Sun.",
+          "What is the size of this room?",
+          "Saturn is a far-off planet."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010879",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003457"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010880",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003458"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010881",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002330",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003459"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010882",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002331",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003460"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010883",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002339",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003468",
+        "gap": 1,
+        "options": [
+          "الْمِرِّيخِ",
+          "لِأَنَّهَا",
+          "كُتْلَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010884",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002340",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003469",
+        "gap": 0,
+        "options": [
+          "الْمُشْتَرِي",
+          "الْعَالِمُ",
+          "الْقَمَرُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010885",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002341",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003470",
+        "gap": 0,
+        "options": [
+          "زُحَلُ",
+          "لِنَرَى",
+          "الْعَالِمُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010886",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002342",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003471",
+        "gap": 0,
+        "options": [
+          "أُورَانُوسُ",
+          "مِنَ",
+          "بَعِيدٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010887",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000041",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003472",
+        "options": [
+          "The Sun is a star. We see it as bigger than the other stars because it is the nearest star to us.",
+          "But the size of the Sun is greater than the size of all the planets: more than 99 per cent of the mass of the Solar System is in it.",
+          "After Mars are Jupiter and Saturn, and the two of them are giants of gas. Jupiter is the biggest of the planets."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010888",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000196",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003473",
+        "options": [
+          "The light of the Sun reaches the Earth after about eight minutes.",
+          "The Sun is a star. We see it as bigger than the other stars because it is the nearest star to us.",
+          "And the Moon? The Moon is not a planet and not a star. It goes round the Earth, and the light we see on it is the light of the Sun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010889",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003474",
+        "options": [
+          "Eight planets go round the Sun, and every planet has an orbit. This is the Solar System.",
+          "And the Moon? The Moon is not a planet and not a star. It goes round the Earth, and the light we see on it is the light of the Sun.",
+          "Then Uranus and Neptune, and the two of them are giants of ice, very far from the Sun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010890",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002337",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003475",
+        "options": [
+          "The first four planets are Mercury, Venus, Earth and Mars. They are rocky planets.",
+          "Eight planets go round the Sun, and every planet has an orbit. This is the Solar System.",
+          "And the Moon? The Moon is not a planet and not a star. It goes round the Earth, and the light we see on it is the light of the Sun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010891",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003472",
+          "s-003473",
+          "s-003474",
+          "s-003475",
+          "s-003476",
+          "s-003477",
+          "s-003478",
+          "s-003479",
+          "s-003480",
+          "s-003481"
+        ],
+        "question": "What is the Sun?",
+        "options": [
+          "A star, the nearest one to us",
+          "The biggest planet",
+          "A giant of gas"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010892",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003472",
+          "s-003473",
+          "s-003474",
+          "s-003475",
+          "s-003476",
+          "s-003477",
+          "s-003478",
+          "s-003479",
+          "s-003480",
+          "s-003481"
+        ],
+        "question": "Which planets are rocky?",
+        "options": [
+          "Mercury, Venus, Earth and Mars",
+          "Jupiter and Saturn",
+          "Uranus and Neptune"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010893",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003472",
+          "s-003473",
+          "s-003474",
+          "s-003475",
+          "s-003476",
+          "s-003477",
+          "s-003478",
+          "s-003479",
+          "s-003480",
+          "s-003481"
+        ],
+        "question": "Which is the biggest planet?",
+        "options": [
+          "Jupiter",
+          "Saturn",
+          "The Earth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010894",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003472",
+          "s-003473",
+          "s-003474",
+          "s-003475",
+          "s-003476",
+          "s-003477",
+          "s-003478",
+          "s-003479",
+          "s-003480",
+          "s-003481"
+        ],
+        "question": "Where does the light we see on the Moon come from?",
+        "options": [
+          "From the Sun",
+          "From the Moon itself",
+          "From the Earth"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010895",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002328",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003472",
+          "s-003473",
+          "s-003474",
+          "s-003475",
+          "s-003476",
+          "s-003477",
+          "s-003478",
+          "s-003479",
+          "s-003480",
+          "s-003481"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010896",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002221",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002221",
+        "options": [
+          "method",
+          "lazy",
+          "he passed (the ball)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010897",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002324",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002324",
+        "options": [
+          "Samarkand",
+          "he repeated",
+          "photographer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010898",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002162",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002162",
+        "options": [
+          "confirmation",
+          "talent",
+          "cheese"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010899",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002208",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002208",
+        "options": [
+          "Delhi",
+          "he managed",
+          "please (on notices)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010900",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000216",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003254",
+        "options": [
+          "After that he travelled to India. In Delhi the sultan made him a judge.",
+          "An algorithm is a method that has steps.",
+          "From Zayd's diary, Thursday: I opened the present. A blue umbrella! Now I will not get wet."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010901",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003388",
+        "options": [
+          "The middle of the city was round, so it was known by the name \"the Round City\".",
+          "My mother bought blue cloth.",
+          "In Latin his name was written in another form, and from this name came the word \"algorithm\"."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010902",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000005",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003359",
+        "options": [
+          "People long ago wrote on papyrus.",
+          "The first notice: a drawing workshop. On Saturday, at ten in the morning, in the library hall. Places are limited. Please sign up before Thursday.",
+          "Aswan is a city in the south of Egypt."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010903",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002285",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "الْعَالِي",
+        "word": "w-002285",
+        "prompt": "meaning",
+        "extra": [
+          "صَّ",
+          "وً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010904",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002172",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عُضْوِيَّة",
+        "word": "w-002172",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "لَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0010905",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002199",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَحْوَ",
+        "word": "w-002199",
+        "prompt": "meaning",
+        "extra": [
+          "سَّ",
+          "ضً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

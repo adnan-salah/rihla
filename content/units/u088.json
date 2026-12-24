@@ -1,0 +1,3309 @@
+{
+  "id": "u088",
+  "section": 4,
+  "title": "The body",
+  "goal": "Name parts of the body and say what hurts.",
+  "guide": "To say something hurts, Arabic says \"it hurts me\": يُؤْلِمُنِي رَأْسِي, \"my head hurts\". The ending نِي means \"me\". To ask someone, use كَ or كِ: مَاذَا يُؤْلِمُكَ؟ \"What hurts you?\"\n\nMost parts of the body that come in pairs are she-words, even without ة: يَدٌ (hand), عَيْنٌ (eye), أُذُنٌ (ear), رِجْلٌ (leg), قَدَمٌ (foot). With these the word starts with تُ: تُؤْلِمُنِي أُذُنِي, \"my ear hurts\".\n\nAnother way is عِنْدِي أَلَمٌ فِي, \"I have a pain in\": عِنْدِي أَلَمٌ فِي الرُّكْبَةِ.\n\nLook closely at رِجْلٌ, a leg, and رَجُلٌ, a man. Only the vowel marks tell them apart.\n\nTo someone who is unwell, say سَلَامَتُكَ, \"get well soon\".",
+  "lamp": "رَأْسٌ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000781",
+      "w-000782",
+      "w-000783",
+      "w-000784",
+      "w-000785",
+      "w-000786",
+      "w-000787",
+      "w-000788",
+      "w-000789",
+      "w-000790",
+      "w-000791",
+      "w-000792",
+      "w-000793",
+      "w-000794",
+      "w-000795",
+      "w-000796",
+      "w-000797",
+      "w-000798",
+      "w-000799",
+      "w-000800",
+      "w-000801",
+      "w-000802"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000922",
+      "ar": "يُؤْلِمُنِي رَأْسِي.",
+      "plain": "يؤلمني رأسي.",
+      "en": [
+        "My head hurts."
+      ],
+      "words": [
+        "w-000801",
+        "w-000781"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000923",
+      "ar": "يُؤْلِمُنِي بَطْنِي.",
+      "plain": "يؤلمني بطني.",
+      "en": [
+        "My tummy hurts."
+      ],
+      "words": [
+        "w-000801",
+        "w-000784"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000924",
+      "ar": "تُؤْلِمُنِي أُذُنِي.",
+      "plain": "تؤلمني أذني.",
+      "en": [
+        "My ear hurts."
+      ],
+      "words": [
+        "w-000801",
+        "w-000783"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000925",
+      "ar": "تُؤْلِمُنِي رِجْلِي.",
+      "plain": "تؤلمني رجلي.",
+      "en": [
+        "My leg hurts."
+      ],
+      "words": [
+        "w-000801",
+        "w-000785"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000926",
+      "ar": "هَلْ يُؤْلِمُكَ حَلْقُكَ؟ نَعَمْ، وَعِنْدِي سُعَالٌ.",
+      "plain": "هل يؤلمك حلقك؟ نعم، وعندي سعال.",
+      "en": [
+        "Does your throat hurt? Yes, and I have a cough."
+      ],
+      "words": [
+        "w-000266",
+        "w-000801",
+        "w-000791",
+        "w-000213",
+        "w-000037",
+        "w-000797"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000927",
+      "ar": "عِنْدِي أَلَمٌ فِي الرُّكْبَةِ.",
+      "plain": "عندي ألم في الركبة.",
+      "en": [
+        "I have a pain in the knee."
+      ],
+      "words": [
+        "w-000037",
+        "w-000792",
+        "w-000110",
+        "w-000788"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000928",
+      "ar": "عِنْدَ الطِّفْلِ زُكَامٌ. أَنْفُهُ أَحْمَرُ.",
+      "plain": "عند الطفل زكام. أنفه أحمر.",
+      "en": [
+        "The child has a cold. His nose is red."
+      ],
+      "words": [
+        "w-000037",
+        "w-000070",
+        "w-000798",
+        "w-000782",
+        "w-000252"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000929",
+      "ar": "أَنَا مَرِيضٌ الْيَوْمَ. عِنْدِي حَرَارَةٌ.",
+      "plain": "أنا مريض اليوم. عندي حرارة.",
+      "en": [
+        "I am sick today. I have a temperature."
+      ],
+      "words": [
+        "w-000203",
+        "w-000793",
+        "w-000040",
+        "w-000037",
+        "w-000796"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000930",
+      "ar": "ذَهَبَتْ مَهَا إِلَى الْعِيَادَةِ.",
+      "plain": "ذهبت مها إلى العيادة.",
+      "en": [
+        "Maha went to the clinic."
+      ],
+      "words": [
+        "w-000064",
+        "w-000106",
+        "w-000161",
+        "w-000799"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000931",
+      "ar": "فَحَصَ الطَّبِيبُ صَدْرَ الطِّفْلِ وَظَهْرَهُ.",
+      "plain": "فحص الطبيب صدر الطفل وظهره.",
+      "en": [
+        "The doctor examined the child's chest and his back."
+      ],
+      "words": [
+        "w-000802",
+        "w-000324",
+        "w-000069",
+        "w-000070",
+        "w-000085"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000932",
+      "ar": "أَعْطَى الطَّبِيبُ الْأُمَّ الدَّوَاءَ.",
+      "plain": "أعطى الطبيب الأم الدواء.",
+      "en": [
+        "The doctor gave the mother the medicine."
+      ],
+      "words": [
+        "w-000583",
+        "w-000324",
+        "w-000131",
+        "w-000795"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000933",
+      "ar": "الرَّاحَةُ دَوَاءٌ جَيِّدٌ.",
+      "plain": "الراحة دواء جيد.",
+      "en": [
+        "Rest is a good medicine."
+      ],
+      "words": [
+        "w-000800",
+        "w-000795",
+        "w-000621"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000934",
+      "ar": "هٰذَا رَجُلٌ طَوِيلٌ وَهٰذِهِ رِجْلُ الطَّاوِلَةِ.",
+      "plain": "هذا رجل طويل وهذه رجل الطاولة.",
+      "en": [
+        "This is a tall man and this is the leg of the table."
+      ],
+      "words": [
+        "w-000197",
+        "w-000023",
+        "w-000191",
+        "w-000198",
+        "w-000785",
+        "w-000223"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000935",
+      "ar": "رَفَعَ سَامِي ذِرَاعَهُ فَوْقَ رَأْسِهِ.",
+      "plain": "رفع سامي ذراعه فوق رأسه.",
+      "en": [
+        "Sami raised his arm above his head."
+      ],
+      "words": [
+        "w-000623",
+        "w-000112",
+        "w-000786",
+        "w-000263",
+        "w-000781"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000936",
+      "ar": "الْخَاتَمُ فِي إِصْبَعِ الْجَدَّةِ.",
+      "plain": "الخاتم في إصبع الجدة.",
+      "en": [
+        "The ring is on the grandmother's finger."
+      ],
+      "words": [
+        "w-000373",
+        "w-000110",
+        "w-000787",
+        "w-000154"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000937",
+      "ar": "رَقَبَةُ الزَّرَافَةِ طَوِيلَةٌ جِدًّا.",
+      "plain": "رقبة الزرافة طويلة جدا.",
+      "en": [
+        "The giraffe's neck is very long."
+      ],
+      "words": [
+        "w-000790",
+        "w-000671",
+        "w-000191",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000938",
+      "ar": "حَمَلَ الْوَالِدُ الطِّفْلَ عَلَى كَتِفِهِ.",
+      "plain": "حمل الوالد الطفل على كتفه.",
+      "en": [
+        "The father carried the child on his shoulder."
+      ],
+      "words": [
+        "w-000468",
+        "w-000233",
+        "w-000070",
+        "w-000155",
+        "w-000789"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000939",
+      "ar": "الصِّحَّةُ هَدِيَّةٌ جَمِيلَةٌ.",
+      "plain": "الصحة هدية جميلة.",
+      "en": [
+        "Health is a lovely gift."
+      ],
+      "words": [
+        "w-000794",
+        "w-000379",
+        "w-000111"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000940",
+      "ar": "سَلَامَتُكَ يَا سَامِي!",
+      "plain": "سلامتك يا سامي!",
+      "en": [
+        "Get well soon, Sami!"
+      ],
+      "words": [
+        "w-000760",
+        "w-000316",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000941",
+      "ar": "سَامِي مَرِيضٌ الْيَوْمَ. عِنْدَهُ حَرَارَةٌ وَسُعَالٌ.",
+      "plain": "سامي مريض اليوم. عنده حرارة وسعال.",
+      "en": [
+        "Sami is sick today. He has a temperature and a cough."
+      ],
+      "words": [
+        "w-000112",
+        "w-000793",
+        "w-000040",
+        "w-000037",
+        "w-000796",
+        "w-000797"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000942",
+      "ar": "ذَهَبَتِ الْأُمُّ مَعَ سَامِي إِلَى عِيَادَةِ الطَّبِيبِ خَالِدٍ.",
+      "plain": "ذهبت الأم مع سامي إلى عيادة الطبيب خالد.",
+      "en": [
+        "The mother went with Sami to Doctor Khalid's clinic."
+      ],
+      "words": [
+        "w-000064",
+        "w-000131",
+        "w-000036",
+        "w-000112",
+        "w-000161",
+        "w-000799",
+        "w-000324",
+        "w-000345"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000943",
+      "ar": "سَأَلَ الطَّبِيبُ: مَاذَا يُؤْلِمُكَ يَا سَامِي؟",
+      "plain": "سأل الطبيب: ماذا يؤلمك يا سامي؟",
+      "en": [
+        "The doctor asked: what hurts, Sami?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000324",
+        "w-000267",
+        "w-000801",
+        "w-000316",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000944",
+      "ar": "قَالَ سَامِي: يُؤْلِمُنِي رَأْسِي وَيُؤْلِمُنِي حَلْقِي.",
+      "plain": "قال سامي: يؤلمني رأسي ويؤلمني حلقي.",
+      "en": [
+        "Sami said: my head hurts and my throat hurts."
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000801",
+        "w-000781",
+        "w-000791"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000945",
+      "ar": "فَحَصَ الطَّبِيبُ حَلْقَ سَامِي وَأُذُنَهُ وَصَدْرَهُ.",
+      "plain": "فحص الطبيب حلق سامي وأذنه وصدره.",
+      "en": [
+        "The doctor examined Sami's throat, his ear and his chest."
+      ],
+      "words": [
+        "w-000802",
+        "w-000324",
+        "w-000791",
+        "w-000112",
+        "w-000783",
+        "w-000069"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000946",
+      "ar": "قَالَ الطَّبِيبُ: عِنْدَكَ زُكَامٌ. هٰذَا الدَّوَاءُ لَكَ: مِلْعَقَةٌ فِي الصَّبَاحِ وَمِلْعَقَةٌ فِي الْمَسَاءِ.",
+      "plain": "قال الطبيب: عندك زكام. هذا الدواء لك: ملعقة في الصباح وملعقة في المساء.",
+      "en": [
+        "The doctor said: you have a cold. This medicine is for you: a spoonful in the morning and a spoonful in the evening."
+      ],
+      "words": [
+        "w-000104",
+        "w-000324",
+        "w-000037",
+        "w-000798",
+        "w-000197",
+        "w-000795",
+        "w-000381",
+        "w-000480",
+        "w-000110",
+        "w-000209",
+        "w-000174"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000947",
+      "ar": "سَأَلَ سَامِي: وَهَلْ أَذْهَبُ إِلَى الْمَدْرَسَةِ غَدًا؟",
+      "plain": "سأل سامي: وهل أذهب إلى المدرسة غدا؟",
+      "en": [
+        "Sami asked: and do I go to school tomorrow?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000266",
+        "w-000064",
+        "w-000161",
+        "w-000148",
+        "w-000725"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000948",
+      "ar": "قَالَ الطَّبِيبُ: لَا. الرَّاحَةُ فِي السَّرِيرِ ثَلَاثَةَ أَيَّامٍ، وَشُورْبَةٌ سَاخِنَةٌ.",
+      "plain": "قال الطبيب: لا. الراحة في السرير ثلاثة أيام، وشوربة ساخنة.",
+      "en": [
+        "The doctor said: no. Rest in bed for three days, and hot soup."
+      ],
+      "words": [
+        "w-000104",
+        "w-000324",
+        "w-000175",
+        "w-000800",
+        "w-000110",
+        "w-000265",
+        "w-000290",
+        "w-000040",
+        "w-000492",
+        "w-000493"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000949",
+      "ar": "قَالَ سَامِي: ثَلَاثَةُ أَيَّامٍ فِي السَّرِيرِ؟ هٰذَا دَوَاءٌ صَعْبٌ!",
+      "plain": "قال سامي: ثلاثة أيام في السرير؟ هذا دواء صعب!",
+      "en": [
+        "Sami said: three days in bed? That is a hard medicine!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000112",
+        "w-000290",
+        "w-000040",
+        "w-000110",
+        "w-000265",
+        "w-000197",
+        "w-000795",
+        "w-000647"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000950",
+      "ar": "ضَحِكَ الطَّبِيبُ وَقَالَ: سَلَامَتُكَ يَا سَامِي!",
+      "plain": "ضحك الطبيب وقال: سلامتك يا سامي!",
+      "en": [
+        "The doctor laughed and said: get well soon, Sami!"
+      ],
+      "words": [
+        "w-000081",
+        "w-000324",
+        "w-000104",
+        "w-000760",
+        "w-000316",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u088.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004556",
+        "x-0004557",
+        "x-0004558",
+        "x-0004559",
+        "x-0004560",
+        "x-0004561",
+        "x-0004562",
+        "x-0004563",
+        "x-0004564"
+      ]
+    },
+    {
+      "id": "u088.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004565",
+        "x-0004566",
+        "x-0004567",
+        "x-0004568",
+        "x-0004569",
+        "x-0004570",
+        "x-0004571",
+        "x-0004572",
+        "x-0004573"
+      ]
+    },
+    {
+      "id": "u088.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004574",
+        "x-0004575",
+        "x-0004576",
+        "x-0004577",
+        "x-0004578",
+        "x-0004579",
+        "x-0004580",
+        "x-0004581",
+        "x-0004582"
+      ]
+    },
+    {
+      "id": "u088.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004583",
+        "x-0004584",
+        "x-0004585",
+        "x-0004586",
+        "x-0004587",
+        "x-0004588",
+        "x-0004589",
+        "x-0004590",
+        "x-0004591"
+      ]
+    },
+    {
+      "id": "u088.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004592",
+        "x-0004593",
+        "x-0004594",
+        "x-0004595",
+        "x-0004596",
+        "x-0004597",
+        "x-0004598",
+        "x-0004599"
+      ]
+    },
+    {
+      "id": "u088.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004600",
+        "x-0004601",
+        "x-0004602",
+        "x-0004603",
+        "x-0004604",
+        "x-0004605",
+        "x-0004606",
+        "x-0004607"
+      ]
+    },
+    {
+      "id": "u088.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004608",
+        "x-0004609",
+        "x-0004610",
+        "x-0004611",
+        "x-0004612",
+        "x-0004613",
+        "x-0004614",
+        "x-0004615"
+      ]
+    },
+    {
+      "id": "u088.8",
+      "title": "Story: At the doctor",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004616",
+        "x-0004617",
+        "x-0004618",
+        "x-0004619",
+        "x-0004620",
+        "x-0004621",
+        "x-0004622",
+        "x-0004623"
+      ]
+    },
+    {
+      "id": "u088.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004624",
+        "x-0004625",
+        "x-0004626",
+        "x-0004627",
+        "x-0004628",
+        "x-0004629",
+        "x-0004630",
+        "x-0004631",
+        "x-0004632",
+        "x-0004633"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004556",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000781",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000781",
+        "options": [
+          "head",
+          "drawer",
+          "Palestine"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004557",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000781",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَأْس",
+        "word": "w-000781",
+        "prompt": "meaning",
+        "extra": [
+          "ت",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004558",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000782",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000782",
+        "options": [
+          "nose",
+          "salty",
+          "break"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004559",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000782",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَنْف",
+        "word": "w-000782",
+        "prompt": "meaning",
+        "extra": [
+          "رِّ",
+          "هُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004560",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000783",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000783",
+        "options": [
+          "ear",
+          "always",
+          "plan"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004561",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000783",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُذُن",
+        "word": "w-000783",
+        "prompt": "meaning",
+        "extra": [
+          "جَّ",
+          "حِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004562",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000784",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000784",
+        "options": [
+          "tummy",
+          "dinar (money)",
+          "young man"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004563",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000784",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطْن",
+        "word": "w-000784",
+        "prompt": "meaning",
+        "extra": [
+          "ع",
+          "شْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004564",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000785",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000785",
+        "options": [
+          "leg",
+          "number",
+          "drawer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004565",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000785",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رِجْل",
+        "word": "w-000785",
+        "prompt": "meaning",
+        "extra": [
+          "شِ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004566",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000786",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000786",
+        "options": [
+          "arm",
+          "it ended",
+          "busy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004567",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000786",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ذِرَاع",
+        "word": "w-000786",
+        "prompt": "meaning",
+        "extra": [
+          "مً",
+          "دًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004568",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000787",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000787",
+        "options": [
+          "finger",
+          "he mixed",
+          "generous"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004569",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000787",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِصْبَع",
+        "word": "w-000787",
+        "prompt": "meaning",
+        "extra": [
+          "حُ",
+          "كَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004570",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000788",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000788",
+        "options": [
+          "knee",
+          "salad",
+          "flat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004571",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000788",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُكْبَة",
+        "word": "w-000788",
+        "prompt": "meaning",
+        "extra": [
+          "مِ",
+          "رً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004572",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000789",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000789",
+        "options": [
+          "shoulder",
+          "he welcomed (with بِ)",
+          "garment"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004573",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000789",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَتِف",
+        "word": "w-000789",
+        "prompt": "meaning",
+        "extra": [
+          "نِ",
+          "يُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004574",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000790",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000790",
+        "options": [
+          "neck",
+          "calendar",
+          "from"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004575",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000790",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَقَبَة",
+        "word": "w-000790",
+        "prompt": "meaning",
+        "extra": [
+          "دُ",
+          "جُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004576",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000791",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000791",
+        "options": [
+          "throat",
+          "he went up",
+          "he searched (with عَنْ: he looked for)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004577",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000791",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَلْق",
+        "word": "w-000791",
+        "prompt": "meaning",
+        "extra": [
+          "ذٰ",
+          "وِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004578",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000792",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000792",
+        "options": [
+          "pain",
+          "hot",
+          "corner"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004579",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000792",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَلَم",
+        "word": "w-000792",
+        "prompt": "meaning",
+        "extra": [
+          "غَ",
+          "ذٰ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004580",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000793",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000793",
+        "options": [
+          "sick",
+          "Canberra",
+          "liver"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004581",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000793",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرِيض",
+        "word": "w-000793",
+        "prompt": "meaning",
+        "extra": [
+          "تِ",
+          "يِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004582",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000794",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000794",
+        "options": [
+          "health",
+          "tea",
+          "head"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004583",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000794",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صِحَّة",
+        "word": "w-000794",
+        "prompt": "meaning",
+        "extra": [
+          "طِ",
+          "غِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004584",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000795",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000795",
+        "options": [
+          "medicine",
+          "who",
+          "call to prayer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004585",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000795",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "دَوَاء",
+        "word": "w-000795",
+        "prompt": "meaning",
+        "extra": [
+          "يَ",
+          "مَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004586",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000796",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000796",
+        "options": [
+          "temperature",
+          "exactly",
+          "tour"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004587",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000796",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَرَارَة",
+        "word": "w-000796",
+        "prompt": "meaning",
+        "extra": [
+          "صِ",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004588",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000797",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000797",
+        "options": [
+          "cough",
+          "Sunday",
+          "spinach"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004589",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000797",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سُعَال",
+        "word": "w-000797",
+        "prompt": "meaning",
+        "extra": [
+          "هْ",
+          "صُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004590",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000798",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000798",
+        "options": [
+          "a cold",
+          "he closed",
+          "iron (for clothes)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004591",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000798",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "زُكَام",
+        "word": "w-000798",
+        "prompt": "meaning",
+        "extra": [
+          "أُ",
+          "كِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004592",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000799",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000799",
+        "options": [
+          "clinic",
+          "aunt (father's sister)",
+          "bicycle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004593",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000799",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عِيَادَة",
+        "word": "w-000799",
+        "prompt": "meaning",
+        "extra": [
+          "أْ",
+          "ضَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004594",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000800",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000800",
+        "options": [
+          "rest",
+          "Arab",
+          "scales"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004595",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000800",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَاحَة",
+        "word": "w-000800",
+        "prompt": "meaning",
+        "extra": [
+          "حَّ",
+          "ث"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004596",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000801",
+        "options": [
+          "it hurts",
+          "goal",
+          "straight away"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004597",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "يُؤْلِمُ",
+        "word": "w-000801",
+        "prompt": "meaning",
+        "extra": [
+          "شَّ",
+          "لَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004598",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000802",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000802",
+        "options": [
+          "he examined",
+          "box",
+          "on"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004599",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000802",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَحَصَ",
+        "word": "w-000802",
+        "prompt": "meaning",
+        "extra": [
+          "عَ",
+          "بُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004600",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000922",
+        "options": [
+          "My head hurts.",
+          "Maha went to the clinic.",
+          "Rest is a good medicine."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004601",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000923",
+        "options": [
+          "My tummy hurts.",
+          "Sami raised his arm above his head.",
+          "Maha went to the clinic."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004602",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000924",
+        "options": [
+          "My ear hurts.",
+          "I have a pain in the knee.",
+          "My head hurts."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004603",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000925",
+        "options": [
+          "My leg hurts.",
+          "The doctor gave the mother the medicine.",
+          "My ear hurts."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004604",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000926",
+        "options": [
+          "Does your throat hurt? Yes, and I have a cough.",
+          "Get well soon, Sami!",
+          "The child has a cold. His nose is red."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004605",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000792",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000927",
+        "options": [
+          "I have a pain in the knee.",
+          "Sami raised his arm above his head.",
+          "The child has a cold. His nose is red."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004606",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000798",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000928",
+        "options": [
+          "The child has a cold. His nose is red.",
+          "The doctor gave the mother the medicine.",
+          "Maha went to the clinic."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004607",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000793",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000929",
+        "options": [
+          "I am sick today. I have a temperature.",
+          "My ear hurts.",
+          "This is a tall man and this is the leg of the table."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004608",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000926"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004609",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000792",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000927"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004610",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000798",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000928"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004611",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000793",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000929"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004612",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000790",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000937",
+        "gap": 0,
+        "options": [
+          "رَقَبَةُ",
+          "الْمَدْرَسَةِ",
+          "رَجُلٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004613",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000789",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000938",
+        "gap": 4,
+        "options": [
+          "كَتِفِهِ",
+          "رَأْسِهِ",
+          "وَهٰذِهِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004614",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000794",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000939",
+        "gap": 0,
+        "options": [
+          "الصِّحَّةُ",
+          "رِجْلُ",
+          "تُؤْلِمُنِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004615",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000940",
+        "gap": 2,
+        "options": [
+          "سَامِي",
+          "أُذُنِي",
+          "هٰذَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004616",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000793",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000941",
+        "options": [
+          "Sami is sick today. He has a temperature and a cough.",
+          "Sami asked: and do I go to school tomorrow?",
+          "The mother went with Sami to Doctor Khalid's clinic."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004617",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000799",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000942",
+        "options": [
+          "The mother went with Sami to Doctor Khalid's clinic.",
+          "The doctor examined Sami's throat, his ear and his chest.",
+          "Sami asked: and do I go to school tomorrow?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004618",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000943",
+        "options": [
+          "The doctor asked: what hurts, Sami?",
+          "Sami said: three days in bed? That is a hard medicine!",
+          "Sami said: my head hurts and my throat hurts."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004619",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000944",
+        "options": [
+          "Sami said: my head hurts and my throat hurts.",
+          "The doctor said: no. Rest in bed for three days, and hot soup.",
+          "Sami said: three days in bed? That is a hard medicine!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004620",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000941",
+          "s-000942",
+          "s-000943",
+          "s-000944",
+          "s-000945",
+          "s-000946",
+          "s-000947",
+          "s-000948",
+          "s-000949",
+          "s-000950"
+        ],
+        "question": "What hurts Sami?",
+        "options": [
+          "His head and his throat",
+          "His tummy",
+          "His leg"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004621",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000941",
+          "s-000942",
+          "s-000943",
+          "s-000944",
+          "s-000945",
+          "s-000946",
+          "s-000947",
+          "s-000948",
+          "s-000949",
+          "s-000950"
+        ],
+        "question": "What does Sami have?",
+        "options": [
+          "A cold",
+          "A broken arm",
+          "Nothing at all"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004622",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000941",
+          "s-000942",
+          "s-000943",
+          "s-000944",
+          "s-000945",
+          "s-000946",
+          "s-000947",
+          "s-000948",
+          "s-000949",
+          "s-000950"
+        ],
+        "question": "How long must Sami rest in bed?",
+        "options": [
+          "Three days",
+          "One day",
+          "A week"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004623",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000801",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000941",
+          "s-000942",
+          "s-000943",
+          "s-000944",
+          "s-000945",
+          "s-000946",
+          "s-000947",
+          "s-000948",
+          "s-000949",
+          "s-000950"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004624",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000689",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000689",
+        "options": [
+          "about",
+          "king",
+          "he woke up"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004625",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000721",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000721",
+        "options": [
+          "November",
+          "now",
+          "polite"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004626",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000733",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000733",
+        "options": [
+          "noon (and the noon prayer)",
+          "Layla (a girl's name)",
+          "eraser"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004627",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000728",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000728",
+        "options": [
+          "Eid",
+          "first",
+          "exactly"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004628",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000671",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000717",
+        "options": [
+          "The giraffe is a tall animal.",
+          "After March is April, and after April is May.",
+          "The grandmother tells a story before sleep."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004629",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000766",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000889",
+        "options": [
+          "Sami says goodbye to the mother and says: goodbye, Mum!",
+          "The alarm clock rang at seven o'clock, but Sami is asleep.",
+          "The word is long and the sentence is short."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004630",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000216",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000895",
+        "options": [
+          "After dinner we watch a programme about the sea.",
+          "The day after tomorrow we have a test.",
+          "The monkey is jumping and eating a banana. The students laughed."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004631",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000708",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "انْتَهَى",
+        "word": "w-000708",
+        "prompt": "meaning",
+        "extra": [
+          "صُ",
+          "ظُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004632",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000606",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَدَأَ",
+        "word": "w-000606",
+        "prompt": "meaning",
+        "extra": [
+          "جْ",
+          "ل"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004633",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000680",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صِفْر",
+        "word": "w-000680",
+        "prompt": "meaning",
+        "extra": [
+          "ا",
+          "زُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

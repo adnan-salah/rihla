@@ -1,0 +1,1859 @@
+{
+  "id": "u201",
+  "section": 7,
+  "title": "These two, and those people",
+  "goal": "Read the pointing words for two things and for groups of people.",
+  "guide": "This is the first of five extra units. Each one teaches a point of grammar that the main course stepped around.\n\nYou know هذا and هذه for \"this\", and ذلك and تلك for \"that\". Each points at one thing.\n\nArabic has a separate word for pointing at two things.\n\nهذان is \"these two\" for he-words: هذان ولدان, \"these are two boys\".\n\nهاتان is \"these two\" for she-words: هاتان بنتان, \"these are two girls\".\n\nFor a group of three or more people there is one word, whether they are men or women: هؤلاء, \"these\".\n\nFor a group of people further away: أولئك, \"those\".\n\nA spelling surprise: هذان and هؤلاء are written without the long alif you hear after the ه, just like هذا. And أولئك has a و that is written but not said. The marks show you: هٰذَانِ، هٰؤُلَاءِ، أُولٰئِكَ.\n\nOne more thing: هؤلاء and أولئك are only for people. For a group of things, Arabic uses هذه and تلك.",
+  "lamp": "هٰؤ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002527",
+      "w-002528",
+      "w-002529",
+      "w-002530"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003927",
+      "ar": "هٰذَانِ وَلَدَانِ.",
+      "plain": "هذان ولدان.",
+      "en": [
+        "These are two boys."
+      ],
+      "words": [
+        "w-002527",
+        "w-000021"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003928",
+      "ar": "هَاتَانِ بِنْتَانِ.",
+      "plain": "هاتان بنتان.",
+      "en": [
+        "These are two girls."
+      ],
+      "words": [
+        "w-002528",
+        "w-000015"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003929",
+      "ar": "هٰذَانِ الْكِتَابَانِ جَدِيدَانِ.",
+      "plain": "هذان الكتابان جديدان.",
+      "en": [
+        "These two books are new."
+      ],
+      "words": [
+        "w-002527",
+        "w-000101",
+        "w-000141"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003930",
+      "ar": "هَاتَانِ السَّيَّارَتَانِ سَرِيعَتَانِ.",
+      "plain": "هاتان السيارتان سريعتان.",
+      "en": [
+        "These two cars are fast."
+      ],
+      "words": [
+        "w-002528",
+        "w-000149",
+        "w-000237"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003931",
+      "ar": "هٰؤُلَاءِ طُلَّابٌ.",
+      "plain": "هؤلاء طلاب.",
+      "en": [
+        "These are students."
+      ],
+      "words": [
+        "w-002529",
+        "w-000179"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003932",
+      "ar": "هٰؤُلَاءِ الْأَوْلَادُ يَلْعَبُونَ فِي الْحَدِيقَةِ.",
+      "plain": "هؤلاء الأولاد يلعبون في الحديقة.",
+      "en": [
+        "These boys are playing in the garden."
+      ],
+      "words": [
+        "w-002529",
+        "w-000021",
+        "w-000038",
+        "w-000110",
+        "w-000153"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003933",
+      "ar": "أُولٰئِكَ مُعَلِّمُونَ.",
+      "plain": "أولئك معلمون.",
+      "en": [
+        "Those are teachers."
+      ],
+      "words": [
+        "w-002530",
+        "w-000134"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003934",
+      "ar": "أُولٰئِكَ الرِّجَالُ يَعْمَلُونَ فِي السُّوقِ.",
+      "plain": "أولئك الرجال يعملون في السوق.",
+      "en": [
+        "Those men work in the market."
+      ],
+      "words": [
+        "w-002530",
+        "w-000023",
+        "w-000341",
+        "w-000110",
+        "w-000114"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003935",
+      "ar": "هٰؤُلَاءِ الْبَنَاتُ صَدِيقَاتِي.",
+      "plain": "هؤلاء البنات صديقاتي.",
+      "en": [
+        "These girls are my friends."
+      ],
+      "words": [
+        "w-002529",
+        "w-000015",
+        "w-000186"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003936",
+      "ar": "فَتَحَتْ لَيْلَى كِتَابَ الصُّوَرِ وَقَالَتْ لِصَدِيقَتِهَا هُدَى: هٰذِهِ صُوَرُ أُسْرَتِي.",
+      "plain": "فتحت ليلى كتاب الصور وقالت لصديقتها هدى: هذه صور أسرتي.",
+      "en": [
+        "Layla opened the photo book and said to her friend Huda: these are my family's photos."
+      ],
+      "words": [
+        "w-000056",
+        "w-000160",
+        "w-000101",
+        "w-000227",
+        "w-000104",
+        "w-000186",
+        "w-001871",
+        "w-000198",
+        "w-000164"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003937",
+      "ar": "هٰذَانِ جَدِّي وَجَدَّتِي أَمَامَ الْبَيْتِ الْقَدِيمِ.",
+      "plain": "هذان جدي وجدتي أمام البيت القديم.",
+      "en": [
+        "These two are my grandfather and my grandmother in front of the old house."
+      ],
+      "words": [
+        "w-002527",
+        "w-000132",
+        "w-000154",
+        "w-000166",
+        "w-000125",
+        "w-000142"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003938",
+      "ar": "وَهَاتَانِ الْبِنْتَانِ أُخْتِي وَبِنْتُ عَمِّي.",
+      "plain": "وهاتان البنتان أختي وبنت عمي.",
+      "en": [
+        "And these two girls are my sister and my uncle's daughter."
+      ],
+      "words": [
+        "w-002528",
+        "w-000015",
+        "w-000228",
+        "w-000136"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003939",
+      "ar": "سَأَلَتْ هُدَى: وَمَنْ هٰؤُلَاءِ الْأَوْلَادُ؟",
+      "plain": "سألت هدى: ومن هؤلاء الأولاد؟",
+      "en": [
+        "Huda asked: and who are these boys?"
+      ],
+      "words": [
+        "w-000173",
+        "w-001871",
+        "w-000235",
+        "w-002529",
+        "w-000021"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003940",
+      "ar": "قَالَتْ لَيْلَى: هٰؤُلَاءِ أَوْلَادُ عَمِّي. يَسْكُنُونَ فِي مَدِينَةٍ بَعِيدَةٍ.",
+      "plain": "قالت ليلى: هؤلاء أولاد عمي. يسكنون في مدينة بعيدة.",
+      "en": [
+        "Layla said: these are my uncle's children. They live in a faraway city."
+      ],
+      "words": [
+        "w-000104",
+        "w-000160",
+        "w-002529",
+        "w-000021",
+        "w-000136",
+        "w-000020",
+        "w-000110",
+        "w-000152",
+        "w-000144"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003941",
+      "ar": "وَمَنْ أُولٰئِكَ الرِّجَالُ خَلْفَ الشَّجَرَةِ؟",
+      "plain": "ومن أولئك الرجال خلف الشجرة؟",
+      "en": [
+        "And who are those men behind the tree?"
+      ],
+      "words": [
+        "w-000235",
+        "w-002530",
+        "w-000023",
+        "w-000185",
+        "w-000043"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003942",
+      "ar": "ضَحِكَتْ لَيْلَى وَقَالَتْ: أُولٰئِكَ جِيرَانُنَا. كَانُوا مَعَنَا فِي ذٰلِكَ الْيَوْمِ.",
+      "plain": "ضحكت ليلى وقالت: أولئك جيراننا. كانوا معنا في ذلك اليوم.",
+      "en": [
+        "Layla laughed and said: those are our neighbours. They were with us on that day."
+      ],
+      "words": [
+        "w-000081",
+        "w-000160",
+        "w-000104",
+        "w-002530",
+        "w-000323",
+        "w-001329",
+        "w-000036",
+        "w-000110",
+        "w-000199",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003943",
+      "ar": "قَالَتْ هُدَى: أُسْرَتُكِ كَبِيرَةٌ!",
+      "plain": "قالت هدى: أسرتك كبيرة!",
+      "en": [
+        "Huda said: your family is big!"
+      ],
+      "words": [
+        "w-000104",
+        "w-001871",
+        "w-000164",
+        "w-000107"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u201.1",
+      "title": "New words",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012136",
+        "x-0012137",
+        "x-0012138",
+        "x-0012139",
+        "x-0012140",
+        "x-0012141",
+        "x-0012142",
+        "x-0012143"
+      ]
+    },
+    {
+      "id": "u201.2",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012144",
+        "x-0012145",
+        "x-0012146",
+        "x-0012147",
+        "x-0012148",
+        "x-0012149",
+        "x-0012150",
+        "x-0012151"
+      ]
+    },
+    {
+      "id": "u201.3",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012152",
+        "x-0012153",
+        "x-0012154",
+        "x-0012155",
+        "x-0012156",
+        "x-0012157",
+        "x-0012158",
+        "x-0012159"
+      ]
+    },
+    {
+      "id": "u201.4",
+      "title": "Story: The family photos",
+      "kind": "lesson",
+      "exercises": [
+        "x-0012160",
+        "x-0012161",
+        "x-0012162",
+        "x-0012163",
+        "x-0012164",
+        "x-0012165",
+        "x-0012166",
+        "x-0012167",
+        "x-0012168"
+      ]
+    },
+    {
+      "id": "u201.5",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0012169",
+        "x-0012170",
+        "x-0012171",
+        "x-0012172",
+        "x-0012173",
+        "x-0012174",
+        "x-0012175",
+        "x-0012176",
+        "x-0012177",
+        "x-0012178"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0012136",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002527",
+        "options": [
+          "these two (for he-words)",
+          "battery",
+          "August"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012137",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هٰذَانِ",
+        "word": "w-002527",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "مّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012138",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002528",
+        "options": [
+          "these two (for she-words)",
+          "beauty",
+          "sauce"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012139",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هَاتَانِ",
+        "word": "w-002528",
+        "prompt": "meaning",
+        "extra": [
+          "لً",
+          "ثُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012140",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002529",
+        "options": [
+          "these (people)",
+          "five",
+          "third"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012141",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "هٰؤُلَاءِ",
+        "word": "w-002529",
+        "prompt": "meaning",
+        "extra": [
+          "ةً",
+          "تُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012142",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002530",
+        "options": [
+          "those (people)",
+          "way out",
+          "he organised"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012143",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أُولٰئِكَ",
+        "word": "w-002530",
+        "prompt": "meaning",
+        "extra": [
+          "ضِّ",
+          "ه"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012144",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003927",
+        "options": [
+          "These are two boys.",
+          "Those men work in the market.",
+          "These are two girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012145",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003928",
+        "options": [
+          "These are two girls.",
+          "These two cars are fast.",
+          "These boys are playing in the garden."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012146",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003929",
+        "options": [
+          "These two books are new.",
+          "These are two girls.",
+          "These are two boys."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012147",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003930",
+        "options": [
+          "These two cars are fast.",
+          "Those men work in the market.",
+          "These are students."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012148",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003931",
+        "options": [
+          "These are students.",
+          "These boys are playing in the garden.",
+          "These are two boys."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012149",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003932",
+        "options": [
+          "These boys are playing in the garden.",
+          "These girls are my friends.",
+          "These are two girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012150",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003933",
+        "options": [
+          "Those are teachers.",
+          "These are two boys.",
+          "These are two girls."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012151",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003934",
+        "options": [
+          "Those men work in the market.",
+          "These are two boys.",
+          "These two cars are fast."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012152",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003929"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012153",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003930"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012154",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003932"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012155",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003934"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012156",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003932",
+        "gap": 0,
+        "options": [
+          "هٰؤُلَاءِ",
+          "الصُّوَرِ",
+          "الْبَيْتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012157",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003933",
+        "gap": 0,
+        "options": [
+          "أُولٰئِكَ",
+          "الْقَدِيمِ",
+          "جِيرَانُنَا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012158",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002530",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003934",
+        "gap": 0,
+        "options": [
+          "أُولٰئِكَ",
+          "كَبِيرَةٌ",
+          "أُسْرَتِي"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012159",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003935",
+        "gap": 0,
+        "options": [
+          "هٰؤُلَاءِ",
+          "مَدِينَةٍ",
+          "كَانُوا"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012160",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000056",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003936",
+        "options": [
+          "Layla opened the photo book and said to her friend Huda: these are my family's photos.",
+          "These two are my grandfather and my grandmother in front of the old house.",
+          "Layla said: these are my uncle's children. They live in a faraway city."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012161",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003937",
+        "options": [
+          "These two are my grandfather and my grandmother in front of the old house.",
+          "Layla opened the photo book and said to her friend Huda: these are my family's photos.",
+          "Huda asked: and who are these boys?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012162",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003938",
+        "options": [
+          "And these two girls are my sister and my uncle's daughter.",
+          "Layla said: these are my uncle's children. They live in a faraway city.",
+          "Layla laughed and said: those are our neighbours. They were with us on that day."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012163",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002529",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003939",
+        "options": [
+          "Huda asked: and who are these boys?",
+          "Layla opened the photo book and said to her friend Huda: these are my family's photos.",
+          "And who are those men behind the tree?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012164",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003936",
+          "s-003937",
+          "s-003938",
+          "s-003939",
+          "s-003940",
+          "s-003941",
+          "s-003942",
+          "s-003943"
+        ],
+        "question": "Who are the two people in front of the old house?",
+        "options": [
+          "Layla's grandfather and grandmother",
+          "Layla's neighbours",
+          "Layla's uncle and his sons"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012165",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003936",
+          "s-003937",
+          "s-003938",
+          "s-003939",
+          "s-003940",
+          "s-003941",
+          "s-003942",
+          "s-003943"
+        ],
+        "question": "Where do the boys in the photo live?",
+        "options": [
+          "In a faraway city",
+          "Behind the tree",
+          "In the old house"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012166",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003936",
+          "s-003937",
+          "s-003938",
+          "s-003939",
+          "s-003940",
+          "s-003941",
+          "s-003942",
+          "s-003943"
+        ],
+        "question": "Who are the men behind the tree?",
+        "options": [
+          "The neighbours",
+          "Layla's uncles",
+          "Teachers"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012167",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003936",
+          "s-003937",
+          "s-003938",
+          "s-003939",
+          "s-003940",
+          "s-003941",
+          "s-003942",
+          "s-003943"
+        ],
+        "question": "Which word does Layla use for the two girls?",
+        "options": [
+          "هَاتَانِ",
+          "هٰذَانِ",
+          "هٰؤُلَاءِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012168",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002527",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003936",
+          "s-003937",
+          "s-003938",
+          "s-003939",
+          "s-003940",
+          "s-003941",
+          "s-003942",
+          "s-003943"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012169",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002470",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002470",
+        "options": [
+          "not",
+          "he cut",
+          "pomegranates"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012170",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002498",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002498",
+        "options": [
+          "it grew calm",
+          "he smiled",
+          "roses"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012171",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002526",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002526",
+        "options": [
+          "foreign",
+          "he followed (a trail)",
+          "he made (someone into something)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012172",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002482",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002482",
+        "options": [
+          "saw",
+          "watching",
+          "value"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012173",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000011",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003808",
+        "options": [
+          "The books are arranged on the shelf.",
+          "The door is closed. So there is nobody at home.",
+          "He said: these are my first lanterns. I broke ten before I made one good one. Whoever makes no mistakes does not learn."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012174",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003771",
+        "options": [
+          "My mother bought meat from the butcher.",
+          "In this word there is an added letter.",
+          "This work needs a great effort."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012175",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000301",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003868",
+        "options": [
+          "He took the copper and the blue glass and began to work. But the work was not easy.",
+          "Uncle Yasir said: in the first month you sweep the floor, and clean the glass, and watch.",
+          "Chapter two: in the night."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012176",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002519",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَئِيسِيّ",
+        "word": "w-002519",
+        "prompt": "meaning",
+        "extra": [
+          "وّ",
+          "دَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012177",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002475",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَنَسَ",
+        "word": "w-002475",
+        "prompt": "meaning",
+        "extra": [
+          "زّ",
+          "غَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0012178",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002505",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُبْتَدِئ",
+        "word": "w-002505",
+        "prompt": "meaning",
+        "extra": [
+          "م",
+          "ئْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

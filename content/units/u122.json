@@ -1,0 +1,3543 @@
+{
+  "id": "u122",
+  "section": 5,
+  "title": "A recipe",
+  "goal": "Follow a recipe: commands with amounts and times.",
+  "guide": "A recipe is a list of commands with amounts.\n\nAn amount can be joined to its food in two ways. With مِنْ: كُوبٌ مِنَ الْعَدَسِ, \"a cup of lentils\". Or as a two-noun chain: كُوبُ عَدَسٍ. Both are common.\n\nSmall amounts: نِصْفُ مِلْعَقَةٍ (half a spoon), رُبْعُ كُوبٍ (a quarter of a cup), رَشَّةُ مِلْحٍ (a pinch of salt).\n\nFor two, use the \"two\" ending: كُوبَيْنِ, مِلْعَقَتَيْنِ.\n\nSome foods are named as a mass: بَصَلٌ is onions in general. Add ة for one of them: بَصَلَةٌ, one onion; جَزَرَةٌ, one carrot.\n\nTimes use لِمُدَّةِ: لِمُدَّةِ عَشْرِ دَقَائِقَ, \"for ten minutes\".\n\nRead a recipe twice: once all the way through, then step by step as you cook.",
+  "lamp": "كُوبٌ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-001396",
+      "w-001397",
+      "w-001398",
+      "w-001399",
+      "w-001400",
+      "w-001401",
+      "w-001402",
+      "w-001403",
+      "w-001404",
+      "w-001405",
+      "w-001406",
+      "w-001407",
+      "w-001408",
+      "w-001409",
+      "w-001410",
+      "w-001411",
+      "w-001412",
+      "w-001413",
+      "w-001414",
+      "w-001415",
+      "w-001416",
+      "w-001417"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-001883",
+      "ar": "الْمُكَوِّنَاتُ: كُوبٌ مِنَ الْعَدَسِ، وَبَصَلَةٌ، وَجَزَرَةٌ.",
+      "plain": "المكونات: كوب من العدس، وبصلة، وجزرة.",
+      "en": [
+        "The ingredients: a cup of lentils, an onion and a carrot."
+      ],
+      "words": [
+        "w-001398",
+        "w-000478",
+        "w-000018",
+        "w-001396",
+        "w-000491",
+        "w-000509"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001884",
+      "ar": "اِغْسِلِ الْعَدَسَ جَيِّدًا.",
+      "plain": "اغسل العدس جيدا.",
+      "en": [
+        "Wash the lentils well."
+      ],
+      "words": [
+        "w-000299",
+        "w-001396",
+        "w-000621"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001885",
+      "ar": "اِنْقَعِ الْعَدَسَ فِي الْمَاءِ لِمُدَّةِ سَاعَةٍ.",
+      "plain": "انقع العدس في الماء لمدة ساعة.",
+      "en": [
+        "Soak the lentils in water for an hour."
+      ],
+      "words": [
+        "w-001416",
+        "w-001396",
+        "w-000110",
+        "w-000170",
+        "w-001153",
+        "w-000225"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001886",
+      "ar": "قَشِّرِ الْبَصَلَةَ وَافْرُمِ الثُّومَ.",
+      "plain": "قشر البصلة وافرم الثوم.",
+      "en": [
+        "Peel the onion and chop the garlic."
+      ],
+      "words": [
+        "w-001412",
+        "w-000491",
+        "w-001415",
+        "w-000512"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001887",
+      "ar": "سَخِّنْ مِلْعَقَتَيْنِ مِنَ الزَّيْتِ فِي الْقِدْرِ.",
+      "plain": "سخن ملعقتين من الزيت في القدر.",
+      "en": [
+        "Heat two spoons of oil in the pot."
+      ],
+      "words": [
+        "w-001411",
+        "w-000480",
+        "w-000018",
+        "w-000128",
+        "w-000110",
+        "w-000483"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001888",
+      "ar": "اِقْلِ الْبَصَلَ الْمَفْرُومَ لِمُدَّةِ خَمْسِ دَقَائِقَ.",
+      "plain": "اقل البصل المفروم لمدة خمس دقائق.",
+      "en": [
+        "Fry the chopped onion for five minutes."
+      ],
+      "words": [
+        "w-001414",
+        "w-000491",
+        "w-001409",
+        "w-001153",
+        "w-000292",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001889",
+      "ar": "أَضِفْ لِتْرًا مِنَ الْمَاءِ السَّاخِنِ.",
+      "plain": "أضف لترا من الماء الساخن.",
+      "en": [
+        "Add a litre of hot water."
+      ],
+      "words": [
+        "w-000586",
+        "w-001402",
+        "w-000018",
+        "w-000170",
+        "w-000493"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001890",
+      "ar": "أَضِفْ رَشَّةَ مِلْحٍ وَنِصْفَ مِلْعَقَةٍ مِنَ الْكَمُّونِ.",
+      "plain": "أضف رشة ملح ونصف ملعقة من الكمون.",
+      "en": [
+        "Add a pinch of salt and half a spoon of cumin."
+      ],
+      "words": [
+        "w-000586",
+        "w-001401",
+        "w-000051",
+        "w-000570",
+        "w-000480",
+        "w-000018",
+        "w-001397"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001891",
+      "ar": "حَرِّكِ الشُّورْبَةَ بِالْمِلْعَقَةِ.",
+      "plain": "حرك الشوربة بالملعقة.",
+      "en": [
+        "Stir the soup with the spoon."
+      ],
+      "words": [
+        "w-001413",
+        "w-000492",
+        "w-000480"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001892",
+      "ar": "اِغْلِ الْمَاءَ ثُمَّ أَضِفِ الْعَدَسَ.",
+      "plain": "اغل الماء ثم أضف العدس.",
+      "en": [
+        "Boil the water, then add the lentils."
+      ],
+      "words": [
+        "w-001410",
+        "w-000170",
+        "w-000189",
+        "w-000586",
+        "w-001396"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001893",
+      "ar": "أَشْعِلِ النَّارَ تَحْتَ الْقِدْرِ.",
+      "plain": "أشعل النار تحت القدر.",
+      "en": [
+        "Light the fire under the pot."
+      ],
+      "words": [
+        "w-001417",
+        "w-000102",
+        "w-000262",
+        "w-000483"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001894",
+      "ar": "أَطْفِئِ النَّارَ بَعْدَ عِشْرِينَ دَقِيقَةً.",
+      "plain": "أطفئ النار بعد عشرين دقيقة.",
+      "en": [
+        "Turn off the heat after twenty minutes."
+      ],
+      "words": [
+        "w-000780",
+        "w-000102",
+        "w-000216",
+        "w-000565",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001895",
+      "ar": "ثَلَاثَةُ فُصُوصٍ مِنَ الثُّومِ وَحَبَّةُ لَيْمُونٍ.",
+      "plain": "ثلاثة فصوص من الثوم وحبة ليمون.",
+      "en": [
+        "Three cloves of garlic and one lemon."
+      ],
+      "words": [
+        "w-000290",
+        "w-001400",
+        "w-000018",
+        "w-000512",
+        "w-001399",
+        "w-000505"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001896",
+      "ar": "فِي الْعُلْبَةِ عِشْرُونَ غِرَامًا مِنَ الْكَمُّونِ.",
+      "plain": "في العلبة عشرون غراما من الكمون.",
+      "en": [
+        "In the tin are twenty grams of cumin."
+      ],
+      "words": [
+        "w-000110",
+        "w-000464",
+        "w-000565",
+        "w-001403",
+        "w-000018",
+        "w-001397"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001897",
+      "ar": "الْمَرَقُ سَاخِنٌ وَلَذِيذٌ.",
+      "plain": "المرق ساخن ولذيذ.",
+      "en": [
+        "The broth is hot and delicious."
+      ],
+      "words": [
+        "w-001404",
+        "w-000493",
+        "w-000315"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001898",
+      "ar": "فِي الشُّورْبَةِ كُزْبَرَةٌ خَضْرَاءُ.",
+      "plain": "في الشوربة كزبرة خضراء.",
+      "en": [
+        "There is green coriander in the soup."
+      ],
+      "words": [
+        "w-000110",
+        "w-000492",
+        "w-001405",
+        "w-000254"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001899",
+      "ar": "صُبَّ الشُّورْبَةَ بِالْمِغْرَفَةِ فِي الصَّحْنِ.",
+      "plain": "صب الشوربة بالمغرفة في الصحن.",
+      "en": [
+        "Pour the soup into the plate with the ladle."
+      ],
+      "words": [
+        "w-000542",
+        "w-000492",
+        "w-001406",
+        "w-000110",
+        "w-000477"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001900",
+      "ar": "ضَعِ الْعَدَسَ فِي الْمِصْفَاةِ.",
+      "plain": "ضع العدس في المصفاة.",
+      "en": [
+        "Put the lentils in the strainer."
+      ],
+      "words": [
+        "w-000286",
+        "w-001396",
+        "w-000110",
+        "w-001407"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001901",
+      "ar": "اِخْلِطِ الشُّورْبَةَ فِي الْخَلَّاطِ.",
+      "plain": "اخلط الشوربة في الخلاط.",
+      "en": [
+        "Mix the soup in the blender."
+      ],
+      "words": [
+        "w-000496",
+        "w-000492",
+        "w-000110",
+        "w-001408"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001902",
+      "ar": "هَلِ الْعَدَسُ نَاضِجٌ؟ ذُقْ أَوَّلًا.",
+      "plain": "هل العدس ناضج؟ ذق أولا.",
+      "en": [
+        "Are the lentils cooked through? Taste first."
+      ],
+      "words": [
+        "w-000266",
+        "w-001396",
+        "w-000519",
+        "w-000497",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001903",
+      "ar": "غَلَى الْمَاءُ فِي الْقِدْرِ.",
+      "plain": "غلى الماء في القدر.",
+      "en": [
+        "The water boiled in the pot."
+      ],
+      "words": [
+        "w-001410",
+        "w-000170",
+        "w-000110",
+        "w-000483"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001904",
+      "ar": "فَرَمَ الطَّبَّاخُ الْبَصَلَ وَقَلَتِ الْأُمُّ السَّمَكَ.",
+      "plain": "فرم الطباخ البصل وقلت الأم السمك.",
+      "en": [
+        "The cook chopped the onions and the mother fried the fish."
+      ],
+      "words": [
+        "w-001415",
+        "w-000331",
+        "w-000491",
+        "w-001414",
+        "w-000131",
+        "w-000309"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001905",
+      "ar": "نَقَعَتِ الْجَدَّةُ الْعَدَسَ وَسَخَّنَتْ لَيْلَى الْحَلِيبَ.",
+      "plain": "نقعت الجدة العدس وسخنت ليلى الحليب.",
+      "en": [
+        "The grandmother soaked the lentils and Layla heated the milk."
+      ],
+      "words": [
+        "w-001416",
+        "w-000154",
+        "w-001396",
+        "w-001411",
+        "w-000160",
+        "w-000313"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001906",
+      "ar": "أَطْفَأَ الْوَالِدُ الْمِصْبَاحَ وَأَشْعَلَ الْجَدُّ شَمْعَةً.",
+      "plain": "أطفأ الوالد المصباح وأشعل الجد شمعة.",
+      "en": [
+        "The father turned off the lamp and the grandfather lit a candle."
+      ],
+      "words": [
+        "w-000780",
+        "w-000233",
+        "w-000281",
+        "w-001417",
+        "w-000132",
+        "w-001368"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001907",
+      "ar": "قَشَّرَ سَامِي بُرْتُقَالَةً وَحَرَّكَ آدَمُ الشَّايَ.",
+      "plain": "قشر سامي برتقالة وحرك آدم الشاي.",
+      "en": [
+        "Sami peeled an orange and Adam stirred the tea."
+      ],
+      "words": [
+        "w-001412",
+        "w-000112",
+        "w-000502",
+        "w-001413",
+        "w-000394",
+        "w-000525"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001908",
+      "ar": "الْيَوْمَ بَارِدٌ. قَالَتِ الْجَدَّةُ: تَعَالَ يَا سَامِي، سَنَطْبُخُ شُورْبَةَ الْعَدَسِ.",
+      "plain": "اليوم بارد. قالت الجدة: تعال يا سامي، سنطبخ شوربة العدس.",
+      "en": [
+        "Today is cold. The grandmother said: come here, Sami, we will cook lentil soup."
+      ],
+      "words": [
+        "w-000040",
+        "w-000105",
+        "w-000104",
+        "w-000154",
+        "w-000662",
+        "w-000316",
+        "w-000112",
+        "w-000303",
+        "w-000492",
+        "w-001396"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001909",
+      "ar": "قَالَتْ: أَوَّلًا اغْسِلْ كُوبَيْنِ مِنَ الْعَدَسِ فِي الْمِصْفَاةِ.",
+      "plain": "قالت: أولا اغسل كوبين من العدس في المصفاة.",
+      "en": [
+        "She said: first wash two cups of lentils in the strainer."
+      ],
+      "words": [
+        "w-000104",
+        "w-000604",
+        "w-000299",
+        "w-000478",
+        "w-000018",
+        "w-001396",
+        "w-000110",
+        "w-001407"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001910",
+      "ar": "ثُمَّ قَشِّرْ بَصَلَةً وَجَزَرَةً. أَنَا سَأَفْرُمُ الْبَصَلَةَ.",
+      "plain": "ثم قشر بصلة وجزرة. أنا سأفرم البصلة.",
+      "en": [
+        "Then peel an onion and a carrot. I will chop the onion."
+      ],
+      "words": [
+        "w-000189",
+        "w-001412",
+        "w-000491",
+        "w-000509",
+        "w-000203",
+        "w-001415"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001911",
+      "ar": "سَخَّنَتِ الْجَدَّةُ مِلْعَقَتَيْنِ مِنَ الزَّيْتِ فِي الْقِدْرِ وَقَلَتِ الْبَصَلَ.",
+      "plain": "سخنت الجدة ملعقتين من الزيت في القدر وقلت البصل.",
+      "en": [
+        "The grandmother heated two spoons of oil in the pot and fried the onion."
+      ],
+      "words": [
+        "w-001411",
+        "w-000154",
+        "w-000480",
+        "w-000018",
+        "w-000128",
+        "w-000110",
+        "w-000483",
+        "w-001414",
+        "w-000491"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001912",
+      "ar": "قَالَتْ: الْآنَ أَضِفِ الْعَدَسَ وَالْجَزَرَ، وَصُبَّ لِتْرًا مِنَ الْمَاءِ السَّاخِنِ.",
+      "plain": "قالت: الآن أضف العدس والجزر، وصب لترا من الماء الساخن.",
+      "en": [
+        "She said: now add the lentils and the carrots, and pour in a litre of hot water."
+      ],
+      "words": [
+        "w-000104",
+        "w-000183",
+        "w-000586",
+        "w-001396",
+        "w-000509",
+        "w-000542",
+        "w-001402",
+        "w-000018",
+        "w-000170",
+        "w-000493"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001913",
+      "ar": "أَضِفْ نِصْفَ مِلْعَقَةٍ مِنَ الْكَمُّونِ وَرَشَّةَ مِلْحٍ. حَرِّكْ جَيِّدًا!",
+      "plain": "أضف نصف ملعقة من الكمون ورشة ملح. حرك جيدا!",
+      "en": [
+        "Add half a spoon of cumin and a pinch of salt. Stir well!"
+      ],
+      "words": [
+        "w-000586",
+        "w-000570",
+        "w-000480",
+        "w-000018",
+        "w-001397",
+        "w-001401",
+        "w-000051",
+        "w-001413",
+        "w-000621"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001914",
+      "ar": "غَلَتِ الشُّورْبَةُ لِمُدَّةِ نِصْفِ سَاعَةٍ. الْمَطْبَخُ دَافِئٌ الْآنَ.",
+      "plain": "غلت الشوربة لمدة نصف ساعة. المطبخ دافئ الآن.",
+      "en": [
+        "The soup boiled for half an hour. The kitchen is warm now."
+      ],
+      "words": [
+        "w-001410",
+        "w-000492",
+        "w-001153",
+        "w-000570",
+        "w-000225",
+        "w-000092",
+        "w-000759",
+        "w-000183"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001915",
+      "ar": "سَأَلَ سَامِي: هَلِ الْعَدَسُ نَاضِجٌ؟ قَالَتِ الْجَدَّةُ: ذُقْ!",
+      "plain": "سأل سامي: هل العدس ناضج؟ قالت الجدة: ذق!",
+      "en": [
+        "Sami asked: are the lentils cooked through? The grandmother said: taste!"
+      ],
+      "words": [
+        "w-000173",
+        "w-000112",
+        "w-000266",
+        "w-001396",
+        "w-000519",
+        "w-000104",
+        "w-000154",
+        "w-000497"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001916",
+      "ar": "ذَاقَ سَامِي: لَذِيذَةٌ! لٰكِنْ أُرِيدُ قَلِيلًا مِنَ اللَّيْمُونِ.",
+      "plain": "ذاق سامي: لذيذة! لكن أريد قليلا من الليمون.",
+      "en": [
+        "Sami tasted: delicious! But I want a little lemon."
+      ],
+      "words": [
+        "w-000497",
+        "w-000112",
+        "w-000315",
+        "w-000200",
+        "w-000544",
+        "w-000474",
+        "w-000018",
+        "w-000505"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-001917",
+      "ar": "قَالَتِ الْجَدَّةُ: أَنْتَ طَبَّاخٌ مَاهِرٌ! أَطْفِئِ النَّارَ. الْعَشَاءُ عَلَى الطَّاوِلَةِ بَعْدَ دَقِيقَةٍ!",
+      "plain": "قالت الجدة: أنت طباخ ماهر! أطفئ النار. العشاء على الطاولة بعد دقيقة!",
+      "en": [
+        "The grandmother said: you are a skilful cook! Turn off the heat. Dinner is on the table in a minute!"
+      ],
+      "words": [
+        "w-000104",
+        "w-000154",
+        "w-000204",
+        "w-000331",
+        "w-000344",
+        "w-000780",
+        "w-000102",
+        "w-000524",
+        "w-000155",
+        "w-000223",
+        "w-000216",
+        "w-000685"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u122.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007017",
+        "x-0007018",
+        "x-0007019",
+        "x-0007020",
+        "x-0007021",
+        "x-0007022",
+        "x-0007023",
+        "x-0007024",
+        "x-0007025"
+      ]
+    },
+    {
+      "id": "u122.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007026",
+        "x-0007027",
+        "x-0007028",
+        "x-0007029",
+        "x-0007030",
+        "x-0007031",
+        "x-0007032",
+        "x-0007033",
+        "x-0007034"
+      ]
+    },
+    {
+      "id": "u122.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007035",
+        "x-0007036",
+        "x-0007037",
+        "x-0007038",
+        "x-0007039",
+        "x-0007040",
+        "x-0007041",
+        "x-0007042",
+        "x-0007043"
+      ]
+    },
+    {
+      "id": "u122.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007044",
+        "x-0007045",
+        "x-0007046",
+        "x-0007047",
+        "x-0007048",
+        "x-0007049",
+        "x-0007050",
+        "x-0007051",
+        "x-0007052"
+      ]
+    },
+    {
+      "id": "u122.5",
+      "title": "New words 5",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007053",
+        "x-0007054",
+        "x-0007055",
+        "x-0007056",
+        "x-0007057",
+        "x-0007058",
+        "x-0007059",
+        "x-0007060"
+      ]
+    },
+    {
+      "id": "u122.6",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007061",
+        "x-0007062",
+        "x-0007063",
+        "x-0007064",
+        "x-0007065",
+        "x-0007066",
+        "x-0007067",
+        "x-0007068"
+      ]
+    },
+    {
+      "id": "u122.7",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007069",
+        "x-0007070",
+        "x-0007071",
+        "x-0007072",
+        "x-0007073",
+        "x-0007074",
+        "x-0007075",
+        "x-0007076"
+      ]
+    },
+    {
+      "id": "u122.8",
+      "title": "Story: Lentil soup",
+      "kind": "lesson",
+      "exercises": [
+        "x-0007077",
+        "x-0007078",
+        "x-0007079",
+        "x-0007080",
+        "x-0007081",
+        "x-0007082",
+        "x-0007083",
+        "x-0007084",
+        "x-0007085"
+      ]
+    },
+    {
+      "id": "u122.9",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0007086",
+        "x-0007087",
+        "x-0007088",
+        "x-0007089",
+        "x-0007090",
+        "x-0007091",
+        "x-0007092",
+        "x-0007093",
+        "x-0007094",
+        "x-0007095"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0007017",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001396",
+        "options": [
+          "lentils",
+          "spacious",
+          "he combed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007018",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَدَس",
+        "word": "w-001396",
+        "prompt": "meaning",
+        "extra": [
+          "ثُّ",
+          "عْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007019",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001397",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001397",
+        "options": [
+          "cumin",
+          "did not",
+          "narrow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007020",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001397",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَمُّون",
+        "word": "w-001397",
+        "prompt": "meaning",
+        "extra": [
+          "ج",
+          "بَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007021",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001398",
+        "options": [
+          "ingredients",
+          "it boiled",
+          "wrinkles"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007022",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُكَوِّنَات",
+        "word": "w-001398",
+        "prompt": "meaning",
+        "extra": [
+          "خَّ",
+          "ثِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007023",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001399",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001399",
+        "options": [
+          "one (of a fruit or vegetable)",
+          "reading",
+          "picnic"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007024",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001399",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَبَّة",
+        "word": "w-001399",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "ثُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007025",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001400",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001400",
+        "options": [
+          "clove (of garlic)",
+          "he examined",
+          "cotton"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007026",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001400",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَصّ",
+        "word": "w-001400",
+        "prompt": "meaning",
+        "extra": [
+          "قِّ",
+          "إِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007027",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001401",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001401",
+        "options": [
+          "pinch",
+          "competition",
+          "fisherman"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007028",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001401",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَشَّة",
+        "word": "w-001401",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "سْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007029",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001402",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001402",
+        "options": [
+          "litre",
+          "he did",
+          "computer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007030",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001402",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "لِتْر",
+        "word": "w-001402",
+        "prompt": "meaning",
+        "extra": [
+          "ي",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007031",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001403",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001403",
+        "options": [
+          "gram",
+          "thing",
+          "oranges"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007032",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001403",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غِرَام",
+        "word": "w-001403",
+        "prompt": "meaning",
+        "extra": [
+          "زْ",
+          "تَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007033",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001404",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001404",
+        "options": [
+          "broth",
+          "sport",
+          "he sang"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007034",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001404",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَرَق",
+        "word": "w-001404",
+        "prompt": "meaning",
+        "extra": [
+          "هْ",
+          "ضً"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007035",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001405",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001405",
+        "options": [
+          "coriander",
+          "he sang",
+          "he hung (something) up"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007036",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001405",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كُزْبَرَة",
+        "word": "w-001405",
+        "prompt": "meaning",
+        "extra": [
+          "عْ",
+          "لّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007037",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001406",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001406",
+        "options": [
+          "ladle",
+          "tower",
+          "excited"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007038",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001406",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِغْرَفَة",
+        "word": "w-001406",
+        "prompt": "meaning",
+        "extra": [
+          "ع",
+          "دّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007039",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001407",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001407",
+        "options": [
+          "strainer",
+          "he forgave",
+          "lightning"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007040",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001407",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِصْفَاة",
+        "word": "w-001407",
+        "prompt": "meaning",
+        "extra": [
+          "دْ",
+          "ظُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007041",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001408",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001408",
+        "options": [
+          "blender",
+          "eraser",
+          "he drew"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007042",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001408",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَلَّاط",
+        "word": "w-001408",
+        "prompt": "meaning",
+        "extra": [
+          "أَ",
+          "وِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007043",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001409",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001409",
+        "options": [
+          "chopped",
+          "author",
+          "Khalid (a man's name)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007044",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001409",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَفْرُوم",
+        "word": "w-001409",
+        "prompt": "meaning",
+        "extra": [
+          "عً",
+          "ئِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007045",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001410",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001410",
+        "options": [
+          "it boiled",
+          "he swam",
+          "he took"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007046",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001410",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "غَلَى",
+        "word": "w-001410",
+        "prompt": "meaning",
+        "extra": [
+          "إِ",
+          "ثِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007047",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001411",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001411",
+        "options": [
+          "he heated",
+          "next",
+          "cook"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007048",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001411",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَخَّنَ",
+        "word": "w-001411",
+        "prompt": "meaning",
+        "extra": [
+          "مَ",
+          "ثِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007049",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001412",
+        "options": [
+          "he peeled",
+          "nearer",
+          "blue"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007050",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَشَّرَ",
+        "word": "w-001412",
+        "prompt": "meaning",
+        "extra": [
+          "حِ",
+          "وِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007051",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001413",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001413",
+        "options": [
+          "he stirred",
+          "onions",
+          "notebook"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007052",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001413",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَرَّكَ",
+        "word": "w-001413",
+        "prompt": "meaning",
+        "extra": [
+          "رّ",
+          "جُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007053",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001414",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001414",
+        "options": [
+          "he fried",
+          "with",
+          "seedling"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007054",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001414",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَلَى",
+        "word": "w-001414",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "جُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007055",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001415",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001415",
+        "options": [
+          "he chopped",
+          "river",
+          "next"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007056",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001415",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَرَمَ",
+        "word": "w-001415",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "خِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007057",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001416",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001416",
+        "options": [
+          "he soaked",
+          "kindness (مِنْ فَضْلِكَ: please)",
+          "he milked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007058",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001416",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَقَعَ",
+        "word": "w-001416",
+        "prompt": "meaning",
+        "extra": [
+          "هِ",
+          "مَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007059",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001417",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001417",
+        "options": [
+          "he lit",
+          "eggs",
+          "he had a shower"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007060",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001417",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَشْعَلَ",
+        "word": "w-001417",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "سْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007061",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001883",
+        "options": [
+          "The ingredients: a cup of lentils, an onion and a carrot.",
+          "Add a pinch of salt and half a spoon of cumin.",
+          "The father turned off the lamp and the grandfather lit a candle."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007062",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001884",
+        "options": [
+          "Wash the lentils well.",
+          "Mix the soup in the blender.",
+          "Add a litre of hot water."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007063",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001416",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001885",
+        "options": [
+          "Soak the lentils in water for an hour.",
+          "Fry the chopped onion for five minutes.",
+          "Pour the soup into the plate with the ladle."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007064",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001886",
+        "options": [
+          "Peel the onion and chop the garlic.",
+          "Pour the soup into the plate with the ladle.",
+          "Turn off the heat after twenty minutes."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007065",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001411",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001887",
+        "options": [
+          "Heat two spoons of oil in the pot.",
+          "Add a litre of hot water.",
+          "Mix the soup in the blender."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007066",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001414",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001888",
+        "options": [
+          "Fry the chopped onion for five minutes.",
+          "Three cloves of garlic and one lemon.",
+          "Put the lentils in the strainer."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007067",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001402",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001889",
+        "options": [
+          "Add a litre of hot water.",
+          "The father turned off the lamp and the grandfather lit a candle.",
+          "Pour the soup into the plate with the ladle."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007068",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001401",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001890",
+        "options": [
+          "Add a pinch of salt and half a spoon of cumin.",
+          "The broth is hot and delicious.",
+          "The ingredients: a cup of lentils, an onion and a carrot."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007069",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001883"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007070",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001884"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007071",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001416",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001885"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007072",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001886"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007073",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001415",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001904",
+        "gap": 0,
+        "options": [
+          "فَرَمَ",
+          "نَقَعَتِ",
+          "أُرِيدُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007074",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001416",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001905",
+        "gap": 0,
+        "options": [
+          "نَقَعَتِ",
+          "الْمَاءِ",
+          "وَبَصَلَةٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007075",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001417",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001906",
+        "gap": 3,
+        "options": [
+          "وَأَشْعَلَ",
+          "اغْسِلْ",
+          "حَرِّكْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007076",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001907",
+        "gap": 0,
+        "options": [
+          "قَشَّرَ",
+          "فُصُوصٍ",
+          "بِالْمِلْعَقَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007077",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001908",
+        "options": [
+          "Today is cold. The grandmother said: come here, Sami, we will cook lentil soup.",
+          "She said: first wash two cups of lentils in the strainer.",
+          "Sami asked: are the lentils cooked through? The grandmother said: taste!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007078",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001396",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001909",
+        "options": [
+          "She said: first wash two cups of lentils in the strainer.",
+          "Today is cold. The grandmother said: come here, Sami, we will cook lentil soup.",
+          "The grandmother heated two spoons of oil in the pot and fried the onion."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007079",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001412",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001910",
+        "options": [
+          "Then peel an onion and a carrot. I will chop the onion.",
+          "The grandmother said: you are a skilful cook! Turn off the heat. Dinner is on the table in a minute!",
+          "Sami asked: are the lentils cooked through? The grandmother said: taste!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007080",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001411",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001911",
+        "options": [
+          "The grandmother heated two spoons of oil in the pot and fried the onion.",
+          "Sami tasted: delicious! But I want a little lemon.",
+          "She said: now add the lentils and the carrots, and pour in a litre of hot water."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007081",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001908",
+          "s-001909",
+          "s-001910",
+          "s-001911",
+          "s-001912",
+          "s-001913",
+          "s-001914",
+          "s-001915",
+          "s-001916",
+          "s-001917"
+        ],
+        "question": "How many cups of lentils go in?",
+        "options": [
+          "Two",
+          "One",
+          "Half a cup"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007082",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001908",
+          "s-001909",
+          "s-001910",
+          "s-001911",
+          "s-001912",
+          "s-001913",
+          "s-001914",
+          "s-001915",
+          "s-001916",
+          "s-001917"
+        ],
+        "question": "Who chops the onion?",
+        "options": [
+          "The grandmother",
+          "Sami",
+          "The mother"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007083",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001908",
+          "s-001909",
+          "s-001910",
+          "s-001911",
+          "s-001912",
+          "s-001913",
+          "s-001914",
+          "s-001915",
+          "s-001916",
+          "s-001917"
+        ],
+        "question": "How long does the soup boil?",
+        "options": [
+          "Half an hour",
+          "Five minutes",
+          "Two hours"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007084",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001908",
+          "s-001909",
+          "s-001910",
+          "s-001911",
+          "s-001912",
+          "s-001913",
+          "s-001914",
+          "s-001915",
+          "s-001916",
+          "s-001917"
+        ],
+        "question": "What does Sami want to add?",
+        "options": [
+          "A little lemon",
+          "More salt",
+          "More cumin"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007085",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-001398",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-001908",
+          "s-001909",
+          "s-001910",
+          "s-001911",
+          "s-001912",
+          "s-001913",
+          "s-001914",
+          "s-001915",
+          "s-001916",
+          "s-001917"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007086",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001361",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001361",
+        "options": [
+          "chimney",
+          "seat",
+          "understood"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007087",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001325",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001325",
+        "options": [
+          "eagle",
+          "standing",
+          "sour"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007088",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001378",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001378",
+        "options": [
+          "shoot",
+          "he",
+          "rainy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007089",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001231",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-001231",
+        "options": [
+          "art studio",
+          "fish",
+          "blue"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007090",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001614",
+        "options": [
+          "In the laundry we wash the clothes.",
+          "Sami loves puzzles. He says: I am the word detective!",
+          "The colour of the kitchen ceiling is white."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007091",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-001013",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001855",
+        "options": [
+          "Water the seedling every day.",
+          "First: take a small pot and fill the pot with soil.",
+          "The tortoise beat the rabbit!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007092",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000155",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-001701",
+        "options": [
+          "On the grandmother's face are many wrinkles.",
+          "Layla tried on the new shoes.",
+          "He said: a student found it in the playground and gave it back to the office."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007093",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001329",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَانَ",
+        "word": "w-001329",
+        "prompt": "meaning",
+        "extra": [
+          "لّ",
+          "تِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007094",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001327",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَارَنَ",
+        "word": "w-001327",
+        "prompt": "meaning",
+        "extra": [
+          "كَّ",
+          "أ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0007095",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-001240",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَنْجَرَة",
+        "word": "w-001240",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "زَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

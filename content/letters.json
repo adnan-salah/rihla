@@ -1,0 +1,760 @@
+{
+  "letters": [
+    {
+      "id": "l-ba",
+      "char": "ب",
+      "name": "ba",
+      "unit": "u001",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-mim",
+      "char": "م",
+      "name": "mim",
+      "unit": "u001",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-lam",
+      "char": "ل",
+      "name": "lam",
+      "unit": "u002",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-dal",
+      "char": "د",
+      "name": "dal",
+      "unit": "u002",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-kaf",
+      "char": "ك",
+      "name": "kaf",
+      "unit": "u003",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ta",
+      "char": "ت",
+      "name": "ta",
+      "unit": "u004",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ra",
+      "char": "ر",
+      "name": "ra",
+      "unit": "u004",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-sin",
+      "char": "س",
+      "name": "sin",
+      "unit": "u005",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-nun",
+      "char": "ن",
+      "name": "nun",
+      "unit": "u006",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-waw",
+      "char": "و",
+      "name": "waw",
+      "unit": "u008",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-jim",
+      "char": "ج",
+      "name": "jim",
+      "unit": "u008",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-fa",
+      "char": "ف",
+      "name": "fa",
+      "unit": "u009",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ha",
+      "char": "ه",
+      "name": "ha",
+      "unit": "u009",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ya",
+      "char": "ي",
+      "name": "ya",
+      "unit": "u010",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ayn",
+      "char": "ع",
+      "name": "ayn",
+      "unit": "u010",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-shin",
+      "char": "ش",
+      "name": "shin",
+      "unit": "u011",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-alif",
+      "char": "أ",
+      "name": "alif",
+      "unit": "u011",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-hha",
+      "char": "ح",
+      "name": "hha",
+      "unit": "u013",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-qaf",
+      "char": "ق",
+      "name": "qaf",
+      "unit": "u013",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-zay",
+      "char": "ز",
+      "name": "zay",
+      "unit": "u014",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-kha",
+      "char": "خ",
+      "name": "kha",
+      "unit": "u014",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-sad",
+      "char": "ص",
+      "name": "sad",
+      "unit": "u015",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-dhal",
+      "char": "ذ",
+      "name": "dhal",
+      "unit": "u015",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-tta",
+      "char": "ط",
+      "name": "tta",
+      "unit": "u016",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-tha",
+      "char": "ث",
+      "name": "tha",
+      "unit": "u016",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-ghayn",
+      "char": "غ",
+      "name": "ghayn",
+      "unit": "u017",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-dad",
+      "char": "ض",
+      "name": "dad",
+      "unit": "u017",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "l-dha",
+      "char": "ظ",
+      "name": "dha",
+      "unit": "u018",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "human",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "marks": [
+    {
+      "id": "r-fatha",
+      "char": "َ",
+      "name": "fatha",
+      "unit": "u001",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-kasra",
+      "char": "ِ",
+      "name": "kasra",
+      "unit": "u003",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-damma",
+      "char": "ُ",
+      "name": "damma",
+      "unit": "u005",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-sukun",
+      "char": "ْ",
+      "name": "sukun",
+      "unit": "u006",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-shadda",
+      "char": "ّ",
+      "name": "shadda",
+      "unit": "u028",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-dammatan",
+      "char": "ٌ",
+      "name": "double damma",
+      "unit": "u030",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-fathatan",
+      "char": "ً",
+      "name": "double fatha",
+      "unit": "u030",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-kasratan",
+      "char": "ٍ",
+      "name": "double kasra",
+      "unit": "u030",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "r-small-alif",
+      "char": "ٰ",
+      "name": "small alif",
+      "unit": "u039",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "signs": [
+    {
+      "id": "g-alif",
+      "char": "ا",
+      "name": "alif as a long vowel",
+      "unit": "u023",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-ta-marbuta",
+      "char": "ة",
+      "name": "ta marbuta",
+      "unit": "u031",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-alif-maqsura",
+      "char": "ى",
+      "name": "alif maqsura",
+      "unit": "u032",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-hamza-below",
+      "char": "إ",
+      "name": "hamza under alif",
+      "unit": "u033",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-madda",
+      "char": "آ",
+      "name": "alif madda",
+      "unit": "u033",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-hamza-waw",
+      "char": "ؤ",
+      "name": "hamza on waw",
+      "unit": "u034",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-hamza-ya",
+      "char": "ئ",
+      "name": "hamza on ya",
+      "unit": "u034",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-hamza",
+      "char": "ء",
+      "name": "hamza on the line",
+      "unit": "u034",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-long-ee",
+      "pattern": "ِي(?![ً-ْٰ])",
+      "name": "long ee",
+      "unit": "u024",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-long-oo",
+      "pattern": "ُو(?![ً-ْٰ])",
+      "name": "long oo",
+      "unit": "u025",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-lam-alif",
+      "pattern": "ل[ً-ْٰ]*ا",
+      "name": "lam-alif",
+      "unit": "u035",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-al",
+      "pattern": "^ال|الْ",
+      "name": "the word \"the\"",
+      "unit": "u036",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-sun",
+      "pattern": "ال.[ً-ِ]?ّ",
+      "name": "\"the\" before a sun letter",
+      "unit": "u037",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "g-wasl",
+      "pattern": "^ا(?!ل).",
+      "name": "the joining alif",
+      "unit": "u038",
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,2464 @@
+{
+  "id": "u181",
+  "section": 6,
+  "title": "Technology",
+  "goal": "Read a passage that weighs the good points of something against the bad.",
+  "guide": "Some writing does not just describe a thing. It weighs it: what is good about it, and what is bad.\n\nThe good points are ميزات, \"advantages\". The bad points are عيوب, \"drawbacks\".\n\nThis passage lists three of each. They are counted: أولا, ثانيا, ثالثا.\n\nThe turn from good to bad is one small word: لكن, \"but\". Find it. Everything before it is for the phone. Everything after it is against.\n\nThen comes a pair that holds both sides at once: من جهة, \"on the one hand\", and من جهة أخرى, \"on the other hand\".\n\nThe word قد before a doing word means \"may\" or \"might\": قد يراه, \"may see it\". The writer uses it to be careful.\n\nThis passage is an opinion, and its last line says so. There are no looked-up facts in it. As you read, decide whether you agree.",
+  "lamp": "هاتف",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-002385",
+      "w-002386",
+      "w-002387",
+      "w-002388",
+      "w-002389",
+      "w-002390",
+      "w-002391",
+      "w-002392",
+      "w-002393",
+      "w-002394",
+      "w-002395"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-003564",
+      "ar": "الْحَاسُوبُ جِهَازٌ مُفِيدٌ.",
+      "plain": "الحاسوب جهاز مفيد.",
+      "en": [
+        "The computer is a useful device."
+      ],
+      "words": [
+        "w-000376",
+        "w-002385",
+        "w-001529"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003565",
+      "ar": "بَحَثْتُ عَنِ الْكِتَابِ فِي الْإِنْتَرْنِتِ.",
+      "plain": "بحثت عن الكتاب في الإنترنت.",
+      "en": [
+        "I looked for the book on the internet."
+      ],
+      "words": [
+        "w-000384",
+        "w-000219",
+        "w-000101",
+        "w-000110",
+        "w-002386"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003566",
+      "ar": "فِي هَاتِفِ أَبِي تَطْبِيقٌ لِلْخَرَائِطِ.",
+      "plain": "في هاتف أبي تطبيق للخرائط.",
+      "en": [
+        "On my father's phone there is an app for maps."
+      ],
+      "words": [
+        "w-000110",
+        "w-000226",
+        "w-000047",
+        "w-002387",
+        "w-000400"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003567",
+      "ar": "لِهٰذَا الْبَيْتِ مِيزَةٌ: هُوَ قَرِيبٌ مِنَ الْمَدْرَسَةِ.",
+      "plain": "لهذا البيت ميزة: هو قريب من المدرسة.",
+      "en": [
+        "This house has an advantage: it is near the school."
+      ],
+      "words": [
+        "w-000197",
+        "w-000125",
+        "w-002388",
+        "w-000032",
+        "w-000145",
+        "w-000018",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003568",
+      "ar": "لِكُلِّ شَيْءٍ عَيْبٌ.",
+      "plain": "لكل شيء عيب.",
+      "en": [
+        "Everything has a drawback."
+      ],
+      "words": [
+        "w-000358",
+        "w-000380",
+        "w-002389"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003569",
+      "ar": "بَطَّارِيَّةُ الْهَاتِفِ فَارِغَةٌ.",
+      "plain": "بطارية الهاتف فارغة.",
+      "en": [
+        "The phone's battery is empty."
+      ],
+      "words": [
+        "w-002390",
+        "w-000226",
+        "w-000471"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003570",
+      "ar": "الْقِرَاءَةُ تَحْتَاجُ إِلَى تَرْكِيزٍ.",
+      "plain": "القراءة تحتاج إلى تركيز.",
+      "en": [
+        "Reading needs concentration."
+      ],
+      "words": [
+        "w-000645",
+        "w-001746",
+        "w-000161",
+        "w-002391"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003571",
+      "ar": "كُلُّ إِنْسَانٍ يُحِبُّ الْخُصُوصِيَّةَ.",
+      "plain": "كل إنسان يحب الخصوصية.",
+      "en": [
+        "Every person likes privacy."
+      ],
+      "words": [
+        "w-000358",
+        "w-000165",
+        "w-000543",
+        "w-002392"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003572",
+      "ar": "الْقَلَمُ أَدَاةٌ لِلْكِتَابَةِ.",
+      "plain": "القلم أداة للكتابة.",
+      "en": [
+        "The pen is a tool for writing."
+      ],
+      "words": [
+        "w-000052",
+        "w-002393",
+        "w-000646"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003573",
+      "ar": "جَاءَ الصَّوْتُ مِنْ جِهَةِ الْبَحْرِ.",
+      "plain": "جاء الصوت من جهة البحر.",
+      "en": [
+        "The sound came from the direction of the sea."
+      ],
+      "words": [
+        "w-000404",
+        "w-000612",
+        "w-000018",
+        "w-002394",
+        "w-000048"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003574",
+      "ar": "الْهَاتِفُ الذَّكِيُّ جِهَازٌ صَغِيرٌ فِي الْجَيْبِ، لٰكِنَّهُ يَعْمَلُ عَمَلَ أَجْهِزَةٍ كَثِيرَةٍ.",
+      "plain": "الهاتف الذكي جهاز صغير في الجيب، لكنه يعمل عمل أجهزة كثيرة.",
+      "en": [
+        "The smartphone is a small device in the pocket, but it does the work of many devices."
+      ],
+      "words": [
+        "w-000226",
+        "w-000241",
+        "w-002385",
+        "w-000108",
+        "w-000110",
+        "w-000449",
+        "w-000200",
+        "w-000341",
+        "w-000035",
+        "w-000473"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003575",
+      "ar": "مَا مِيزَاتُهُ؟ أَوَّلًا: تَتَّصِلُ بِأَهْلِكَ وَأَصْدِقَائِكَ فِي أَيِّ وَقْتٍ وَمِنْ أَيِّ مَكَانٍ.",
+      "plain": "ما ميزاته؟ أولا: تتصل بأهلك وأصدقائك في أي وقت ومن أي مكان.",
+      "en": [
+        "What are its advantages? First: you call your family and your friends at any time and from any place."
+      ],
+      "words": [
+        "w-000221",
+        "w-002388",
+        "w-000604",
+        "w-000990",
+        "w-000351",
+        "w-000186",
+        "w-000110",
+        "w-000408",
+        "w-000660",
+        "w-000018",
+        "w-000184"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003576",
+      "ar": "ثَانِيًا: فِيهِ خَرِيطَةٌ وَسَاعَةٌ وَمَكْتَبَةٌ، وَيَأْخُذُ الصُّوَرَ.",
+      "plain": "ثانيا: فيه خريطة وساعة ومكتبة، ويأخذ الصور.",
+      "en": [
+        "Second: there is a map, a clock and a library in it, and it takes pictures."
+      ],
+      "words": [
+        "w-000686",
+        "w-000110",
+        "w-000400",
+        "w-000225",
+        "w-000437",
+        "w-000301",
+        "w-000227"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003577",
+      "ar": "ثَالِثًا: فِي الْإِنْتَرْنِتِ تَبْحَثُ عَنْ أَيِّ مَعْلُومَةٍ فِي ثَوَانٍ، وَفِي الْهَاتِفِ تَطْبِيقَاتٌ تُسَاعِدُكَ فِي دَرْسِ اللُّغَاتِ.",
+      "plain": "ثالثا: في الإنترنت تبحث عن أي معلومة في ثوان، وفي الهاتف تطبيقات تساعدك في درس اللغات.",
+      "en": [
+        "Third: on the internet you look up any piece of information in seconds, and on the phone there are apps that help you in studying languages."
+      ],
+      "words": [
+        "w-000692",
+        "w-000110",
+        "w-002386",
+        "w-000384",
+        "w-000219",
+        "w-000408",
+        "w-001194",
+        "w-000686",
+        "w-000226",
+        "w-002387",
+        "w-000304",
+        "w-000017",
+        "w-000395"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003578",
+      "ar": "لٰكِنَّ لَهُ عُيُوبًا أَيْضًا. أَوَّلًا: يَأْخُذُ وَقْتًا كَثِيرًا. تَفْتَحُهُ دَقِيقَةً وَاحِدَةً، ثُمَّ تَنْظُرُ إِلَى السَّاعَةِ وَقَدْ مَرَّتْ سَاعَةٌ.",
+      "plain": "لكن له عيوبا أيضا. أولا: يأخذ وقتا كثيرا. تفتحه دقيقة واحدة، ثم تنظر إلى الساعة وقد مرت ساعة.",
+      "en": [
+        "But it has drawbacks too. First: it takes a lot of time. You open it for one minute, then you look at the clock and an hour has gone by."
+      ],
+      "words": [
+        "w-000200",
+        "w-000381",
+        "w-002389",
+        "w-000342",
+        "w-000604",
+        "w-000301",
+        "w-000660",
+        "w-000473",
+        "w-000056",
+        "w-000685",
+        "w-000288",
+        "w-000189",
+        "w-000088",
+        "w-000161",
+        "w-000225",
+        "w-002395",
+        "w-000846"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003579",
+      "ar": "ثَانِيًا: يَقْطَعُ التَّرْكِيزَ. كُلُّ رِسَالَةٍ جَدِيدَةٍ تَأْخُذُكَ مِنَ الدَّرْسِ أَوِ الْكِتَابِ.",
+      "plain": "ثانيا: يقطع التركيز. كل رسالة جديدة تأخذك من الدرس أو الكتاب.",
+      "en": [
+        "Second: it breaks concentration. Every new message takes you away from the lesson or the book."
+      ],
+      "words": [
+        "w-000686",
+        "w-000495",
+        "w-002391",
+        "w-000358",
+        "w-001188",
+        "w-000141",
+        "w-000301",
+        "w-000018",
+        "w-000017",
+        "w-000215",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003580",
+      "ar": "ثَالِثًا: الْخُصُوصِيَّةُ. مَا تَكْتُبُهُ وَتَنْشُرُهُ قَدْ يَرَاهُ نَاسٌ لَا تَعْرِفُهُمْ.",
+      "plain": "ثالثا: الخصوصية. ما تكتبه وتنشره قد يراه ناس لا تعرفهم.",
+      "en": [
+        "Third: privacy. What you write and post may be seen by people you do not know."
+      ],
+      "words": [
+        "w-000692",
+        "w-002392",
+        "w-000221",
+        "w-000005",
+        "w-001198",
+        "w-002395",
+        "w-000431",
+        "w-000338",
+        "w-000175",
+        "w-001747"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003581",
+      "ar": "مِنْ جِهَةٍ، تَتَكَلَّمُ بِالْهَاتِفِ مَعَ صَدِيقٍ فِي بَلَدٍ بَعِيدٍ. وَمِنْ جِهَةٍ أُخْرَى، قَدْ تَجْلِسُ الْأُسْرَةُ مَعًا وَكُلُّ وَاحِدٍ يَنْظُرُ إِلَى شَاشَتِهِ.",
+      "plain": "من جهة، تتكلم بالهاتف مع صديق في بلد بعيد. ومن جهة أخرى، قد تجلس الأسرة معا وكل واحد ينظر إلى شاشته.",
+      "en": [
+        "On the one hand, you talk on the phone with a friend in a far-off country. On the other hand, the family may sit together with each one looking at their own screen."
+      ],
+      "words": [
+        "w-000018",
+        "w-002394",
+        "w-000405",
+        "w-000226",
+        "w-000036",
+        "w-000186",
+        "w-000110",
+        "w-000001",
+        "w-000144",
+        "w-001080",
+        "w-002395",
+        "w-000024",
+        "w-000164",
+        "w-000357",
+        "w-000358",
+        "w-000288",
+        "w-000088",
+        "w-000161",
+        "w-000620"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003582",
+      "ar": "فَمَاذَا نَفْعَلُ؟ الْهَاتِفُ أَدَاةٌ، وَالْأَدَاةُ لَيْسَتْ جَيِّدَةً وَلَا سَيِّئَةً. الْمُهِمُّ كَيْفَ نَسْتَعْمِلُهَا.",
+      "plain": "فماذا نفعل؟ الهاتف أداة، والأداة ليست جيدة ولا سيئة. المهم كيف نستعملها.",
+      "en": [
+        "So what do we do? The phone is a tool, and a tool is neither good nor bad. What matters is how we use it."
+      ],
+      "words": [
+        "w-000267",
+        "w-001010",
+        "w-000226",
+        "w-002393",
+        "w-000382",
+        "w-000621",
+        "w-000175",
+        "w-000918",
+        "w-001105",
+        "w-000211",
+        "w-001995"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-003583",
+      "ar": "هٰذَا رَأْيُ الْكَاتِبِ. وَأَنْتَ، مَا رَأْيُكَ؟",
+      "plain": "هذا رأي الكاتب. وأنت، ما رأيك؟",
+      "en": [
+        "This is the writer's opinion. And you, what is your opinion?"
+      ],
+      "words": [
+        "w-000197",
+        "w-002007",
+        "w-000122",
+        "w-000204",
+        "w-000221"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u181.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011134",
+        "x-0011135",
+        "x-0011136",
+        "x-0011137",
+        "x-0011138",
+        "x-0011139",
+        "x-0011140",
+        "x-0011141"
+      ]
+    },
+    {
+      "id": "u181.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011142",
+        "x-0011143",
+        "x-0011144",
+        "x-0011145",
+        "x-0011146",
+        "x-0011147",
+        "x-0011148"
+      ]
+    },
+    {
+      "id": "u181.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011149",
+        "x-0011150",
+        "x-0011151",
+        "x-0011152",
+        "x-0011153",
+        "x-0011154",
+        "x-0011155"
+      ]
+    },
+    {
+      "id": "u181.4",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011156",
+        "x-0011157",
+        "x-0011158",
+        "x-0011159",
+        "x-0011160",
+        "x-0011161",
+        "x-0011162",
+        "x-0011163"
+      ]
+    },
+    {
+      "id": "u181.5",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011164",
+        "x-0011165",
+        "x-0011166",
+        "x-0011167",
+        "x-0011168",
+        "x-0011169",
+        "x-0011170",
+        "x-0011171"
+      ]
+    },
+    {
+      "id": "u181.6",
+      "title": "Story: The phone in your pocket",
+      "kind": "lesson",
+      "exercises": [
+        "x-0011172",
+        "x-0011173",
+        "x-0011174",
+        "x-0011175",
+        "x-0011176",
+        "x-0011177",
+        "x-0011178",
+        "x-0011179",
+        "x-0011180"
+      ]
+    },
+    {
+      "id": "u181.7",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0011181",
+        "x-0011182",
+        "x-0011183",
+        "x-0011184",
+        "x-0011185",
+        "x-0011186",
+        "x-0011187",
+        "x-0011188",
+        "x-0011189",
+        "x-0011190"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0011134",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002385",
+        "options": [
+          "device",
+          "size",
+          "polite"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011135",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جِهَاز",
+        "word": "w-002385",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "نُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011136",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002386",
+        "options": [
+          "internet",
+          "he mixed",
+          "classmate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011137",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002386",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "إِنْتَرْنِت",
+        "word": "w-002386",
+        "prompt": "meaning",
+        "extra": [
+          "وَ",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011138",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002387",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002387",
+        "options": [
+          "app",
+          "he was invited",
+          "ceiling"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011139",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002387",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَطْبِيق",
+        "word": "w-002387",
+        "prompt": "meaning",
+        "extra": [
+          "ا",
+          "قْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011140",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002388",
+        "options": [
+          "advantage",
+          "story",
+          "trick"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011141",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مِيزَة",
+        "word": "w-002388",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "ن"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011142",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002389",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002389",
+        "options": [
+          "drawback",
+          "bridge",
+          "mild"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011143",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002389",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَيْب",
+        "word": "w-002389",
+        "prompt": "meaning",
+        "extra": [
+          "زَ",
+          "ج"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011144",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002390",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002390",
+        "options": [
+          "battery",
+          "cleverness",
+          "it flew high"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011145",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002390",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَطَّارِيَّة",
+        "word": "w-002390",
+        "prompt": "meaning",
+        "extra": [
+          "يُّ",
+          "مَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011146",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002391",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002391",
+        "options": [
+          "concentration",
+          "pain",
+          "donkey"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011147",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002391",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَرْكِيز",
+        "word": "w-002391",
+        "prompt": "meaning",
+        "extra": [
+          "ص",
+          "غَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011148",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002392",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002392",
+        "options": [
+          "privacy",
+          "he looked after",
+          "straight"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011149",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002392",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خُصُوصِيَّة",
+        "word": "w-002392",
+        "prompt": "meaning",
+        "extra": [
+          "غْ",
+          "بَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011150",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002393",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002393",
+        "options": [
+          "tool",
+          "pharmacy",
+          "foolish"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011151",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002393",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَدَاة",
+        "word": "w-002393",
+        "prompt": "meaning",
+        "extra": [
+          "ض",
+          "يٌّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011152",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002394",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002394",
+        "options": [
+          "side",
+          "empty",
+          "barber"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011153",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002394",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جِهَة",
+        "word": "w-002394",
+        "prompt": "meaning",
+        "extra": [
+          "بَّ",
+          "سِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011154",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002395",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002395",
+        "options": [
+          "may",
+          "acceptable",
+          "Fatima"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011155",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002395",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَدْ",
+        "word": "w-002395",
+        "prompt": "meaning",
+        "extra": [
+          "وَّ",
+          "خَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011156",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003564",
+        "options": [
+          "The computer is a useful device.",
+          "On my father's phone there is an app for maps.",
+          "The pen is a tool for writing."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011157",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003565",
+        "options": [
+          "I looked for the book on the internet.",
+          "Everything has a drawback.",
+          "Every person likes privacy."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011158",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002387",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003566",
+        "options": [
+          "On my father's phone there is an app for maps.",
+          "This house has an advantage: it is near the school.",
+          "Every person likes privacy."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011159",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003567",
+        "options": [
+          "This house has an advantage: it is near the school.",
+          "Every person likes privacy.",
+          "Everything has a drawback."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011160",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002389",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003568",
+        "options": [
+          "Everything has a drawback.",
+          "I looked for the book on the internet.",
+          "The phone's battery is empty."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011161",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002390",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003569",
+        "options": [
+          "The phone's battery is empty.",
+          "This house has an advantage: it is near the school.",
+          "The pen is a tool for writing."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011162",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002391",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003570",
+        "options": [
+          "Reading needs concentration.",
+          "The computer is a useful device.",
+          "The sound came from the direction of the sea."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011163",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002392",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003571",
+        "options": [
+          "Every person likes privacy.",
+          "Everything has a drawback.",
+          "The pen is a tool for writing."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011164",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003564"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011165",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003565"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011166",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002387",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003566"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011167",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003567"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011168",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002391",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003570",
+        "gap": 3,
+        "options": [
+          "تَرْكِيزٍ",
+          "مِنَ",
+          "كَثِيرَةٍ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011169",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002392",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003571",
+        "gap": 3,
+        "options": [
+          "الْخُصُوصِيَّةَ",
+          "تُسَاعِدُكَ",
+          "يَأْخُذُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011170",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002393",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003572",
+        "gap": 1,
+        "options": [
+          "أَدَاةٌ",
+          "لٰكِنَّهُ",
+          "الْكَاتِبِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011171",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002394",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003573",
+        "gap": 3,
+        "options": [
+          "جِهَةِ",
+          "كَيْفَ",
+          "قَدْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011172",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003574",
+        "options": [
+          "The smartphone is a small device in the pocket, but it does the work of many devices.",
+          "Third: on the internet you look up any piece of information in seconds, and on the phone there are apps that help you in studying languages.",
+          "Second: it breaks concentration. Every new message takes you away from the lesson or the book."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011173",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002388",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003575",
+        "options": [
+          "What are its advantages? First: you call your family and your friends at any time and from any place.",
+          "This is the writer's opinion. And you, what is your opinion?",
+          "Third: privacy. What you write and post may be seen by people you do not know."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011174",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000686",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003576",
+        "options": [
+          "Second: there is a map, a clock and a library in it, and it takes pictures.",
+          "Third: privacy. What you write and post may be seen by people you do not know.",
+          "This is the writer's opinion. And you, what is your opinion?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011175",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002386",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003577",
+        "options": [
+          "Third: on the internet you look up any piece of information in seconds, and on the phone there are apps that help you in studying languages.",
+          "On the one hand, you talk on the phone with a friend in a far-off country. On the other hand, the family may sit together with each one looking at their own screen.",
+          "Third: privacy. What you write and post may be seen by people you do not know."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011176",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003574",
+          "s-003575",
+          "s-003576",
+          "s-003577",
+          "s-003578",
+          "s-003579",
+          "s-003580",
+          "s-003581",
+          "s-003582",
+          "s-003583"
+        ],
+        "question": "Which of these is one of the phone's advantages in the passage?",
+        "options": [
+          "You can call family and friends from anywhere",
+          "It makes the family sit together",
+          "It helps you concentrate"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011177",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003574",
+          "s-003575",
+          "s-003576",
+          "s-003577",
+          "s-003578",
+          "s-003579",
+          "s-003580",
+          "s-003581",
+          "s-003582",
+          "s-003583"
+        ],
+        "question": "Which word marks the turn from good points to bad points?",
+        "options": [
+          "لٰكِنَّ (\"but\")",
+          "ثَانِيًا (\"second\")",
+          "أَيْضًا (\"too\")"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011178",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003574",
+          "s-003575",
+          "s-003576",
+          "s-003577",
+          "s-003578",
+          "s-003579",
+          "s-003580",
+          "s-003581",
+          "s-003582",
+          "s-003583"
+        ],
+        "question": "What does the writer say about privacy?",
+        "options": [
+          "People you do not know may see what you write and post",
+          "Nobody can see what you write",
+          "Only your friends see your pictures"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011179",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003574",
+          "s-003575",
+          "s-003576",
+          "s-003577",
+          "s-003578",
+          "s-003579",
+          "s-003580",
+          "s-003581",
+          "s-003582",
+          "s-003583"
+        ],
+        "question": "What is the writer's conclusion?",
+        "options": [
+          "The phone is a tool; what matters is how we use it",
+          "Children should never use phones",
+          "Phones have no drawbacks"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011180",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-002385",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-003574",
+          "s-003575",
+          "s-003576",
+          "s-003577",
+          "s-003578",
+          "s-003579",
+          "s-003580",
+          "s-003581",
+          "s-003582",
+          "s-003583"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011181",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002311",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002311",
+        "options": [
+          "Indonesia",
+          "truck",
+          "he settled"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011182",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002349",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002349",
+        "options": [
+          "chamber",
+          "Mr",
+          "he panted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011183",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002327",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002327",
+        "options": [
+          "oil lamp",
+          "parking",
+          "she"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011184",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002355",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-002355",
+        "options": [
+          "beat (of the heart)",
+          "fun",
+          "time"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011185",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-002353",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003491",
+        "options": [
+          "The vein carries blood to the heart.",
+          "Today we find pepper in every kitchen, and forget that it was a rare good that came from the end of the world.",
+          "A caravan arrived from the port, and with it sacks of pepper and ginger."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011186",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003382",
+        "options": [
+          "This book is in three volumes.",
+          "This is a story from the imagination about a day in an old city. It is not history.",
+          "My mother bought blue cloth."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011187",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-003405",
+        "options": [
+          "This is a rare bird.",
+          "Its height was about 147 metres.",
+          "The Great Pyramid at Giza was built as a tomb for the pharaoh Khufu about 4,500 years ago."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011188",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002380",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَوْفِيّ",
+        "word": "w-002380",
+        "prompt": "meaning",
+        "extra": [
+          "جّ",
+          "سْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011189",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002271",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فِرْعَوْن",
+        "word": "w-002271",
+        "prompt": "meaning",
+        "extra": [
+          "رَّ",
+          "زْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0011190",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-002373",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "قَطْرَة",
+        "word": "w-002373",
+        "prompt": "meaning",
+        "extra": [
+          "سُ",
+          "يَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

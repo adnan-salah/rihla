@@ -1,0 +1,3273 @@
+{
+  "id": "u077",
+  "section": 4,
+  "title": "What people are doing",
+  "goal": "Say what he or she is doing.",
+  "guide": "You know أَكْتُبُ, \"I write\", and تَكْتُبُ, \"you write\". For \"he\" the word starts with يَ: يَكْتُبُ, \"he writes\" or \"he is writing\". For \"she\" it starts with تَ: تَكْتُبُ.\n\nSo تَكْتُبُ has two jobs: \"you write\", to a boy or a man, and \"she writes\". The rest of the sentence tells you which: لَيْلَى تَقْرَأُ قِصَّةً can only be \"Layla is reading a story\".\n\nSome words begin with يُ and تُ instead: يُفَكِّرُ, \"he thinks\"; يُجِيبُ, \"he answers\".\n\nلَا before one of these words means \"not\": آدَمُ لَا يَسْتَمِعُ, \"Adam is not listening\".",
+  "lamp": "يَكْتُبُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000608",
+      "w-000609",
+      "w-000610",
+      "w-000611",
+      "w-000612",
+      "w-000613",
+      "w-000614",
+      "w-000615",
+      "w-000616",
+      "w-000617",
+      "w-000618",
+      "w-000619",
+      "w-000620",
+      "w-000621",
+      "w-000622",
+      "w-000623",
+      "w-000624",
+      "w-000625",
+      "w-000626",
+      "w-000627"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000628",
+      "ar": "الْمُعَلِّمُ يَكْتُبُ عَلَى السَّبُّورَةِ.",
+      "plain": "المعلم يكتب على السبورة.",
+      "en": [
+        "The teacher is writing on the board."
+      ],
+      "words": [
+        "w-000134",
+        "w-000005",
+        "w-000155",
+        "w-000592"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000629",
+      "ar": "لَيْلَى تَقْرَأُ قِصَّةً.",
+      "plain": "ليلى تقرأ قصة.",
+      "en": [
+        "Layla is reading a story."
+      ],
+      "words": [
+        "w-000160",
+        "w-000172",
+        "w-000598"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000630",
+      "ar": "سَامِي يَرْسُمُ خَرِيطَةً.",
+      "plain": "سامي يرسم خريطة.",
+      "en": [
+        "Sami is drawing a map."
+      ],
+      "words": [
+        "w-000112",
+        "w-000364",
+        "w-000400"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000631",
+      "ar": "الْمُعَلِّمَةُ تَشْرَحُ الدَّرْسَ وَالطَّالِبُ يَسْتَمِعُ.",
+      "plain": "المعلمة تشرح الدرس والطالب يستمع.",
+      "en": [
+        "The teacher is explaining the lesson and the student is listening."
+      ],
+      "words": [
+        "w-000134",
+        "w-000624",
+        "w-000017",
+        "w-000207",
+        "w-000626"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000632",
+      "ar": "مَهَا تَرْفَعُ يَدَهَا وَتَسْأَلُ سُؤَالًا.",
+      "plain": "مها ترفع يدها وتسأل سؤالا.",
+      "en": [
+        "Maha raises her hand and asks a question."
+      ],
+      "words": [
+        "w-000106",
+        "w-000623",
+        "w-000034",
+        "w-000173",
+        "w-000168"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000633",
+      "ar": "آدَمُ يُفَكِّرُ ثُمَّ يُجِيبُ.",
+      "plain": "آدم يفكر ثم يجيب.",
+      "en": [
+        "Adam thinks, then he answers."
+      ],
+      "words": [
+        "w-000394",
+        "w-000627",
+        "w-000189",
+        "w-000625"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000634",
+      "ar": "الْجَوَابُ صَحِيحٌ. مُمْتَازٌ!",
+      "plain": "الجواب صحيح. ممتاز!",
+      "en": [
+        "The answer is correct. Excellent!"
+      ],
+      "words": [
+        "w-000613",
+        "w-000614",
+        "w-000622"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000635",
+      "ar": "هٰذَا خَطَأٌ صَغِيرٌ.",
+      "plain": "هذا خطأ صغير.",
+      "en": [
+        "This is a small mistake."
+      ],
+      "words": [
+        "w-000197",
+        "w-000615",
+        "w-000108"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000636",
+      "ar": "آدَمُ طَالِبٌ مُجْتَهِدٌ وَمُؤَدَّبٌ.",
+      "plain": "آدم طالب مجتهد ومؤدب.",
+      "en": [
+        "Adam is a hard-working and polite student."
+      ],
+      "words": [
+        "w-000394",
+        "w-000207",
+        "w-000608",
+        "w-000610"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000637",
+      "ar": "الْقِطُّ كَسْلَانُ. يَجْلِسُ فِي الشَّمْسِ.",
+      "plain": "القط كسلان. يجلس في الشمس.",
+      "en": [
+        "The cat is lazy. He sits in the sun."
+      ],
+      "words": [
+        "w-000133",
+        "w-000609",
+        "w-000024",
+        "w-000110",
+        "w-000041"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000638",
+      "ar": "صَوْتُ الْمُعَلِّمَةِ هَادِئٌ.",
+      "plain": "صوت المعلمة هادئ.",
+      "en": [
+        "The teacher's voice is quiet."
+      ],
+      "words": [
+        "w-000612",
+        "w-000134",
+        "w-000426"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000639",
+      "ar": "التَّمْرِينُ الْأَوَّلُ سَهْلٌ.",
+      "plain": "التمرين الأول سهل.",
+      "en": [
+        "The first exercise is easy."
+      ],
+      "words": [
+        "w-000616",
+        "w-000604",
+        "w-000033"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000640",
+      "ar": "عِنْدَنَا امْتِحَانٌ الْيَوْمَ.",
+      "plain": "عندنا امتحان اليوم.",
+      "en": [
+        "We have a test today."
+      ],
+      "words": [
+        "w-000037",
+        "w-000617",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000641",
+      "ar": "عَلَامَةُ سَامِي جَيِّدَةٌ جِدًّا.",
+      "plain": "علامة سامي جيدة جدا.",
+      "en": [
+        "Sami's mark is very good."
+      ],
+      "words": [
+        "w-000618",
+        "w-000112",
+        "w-000621",
+        "w-000147"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000642",
+      "ar": "مَهَا تَجْلِسُ فِي الْمَقْعَدِ الْأَوَّلِ.",
+      "plain": "مها تجلس في المقعد الأول.",
+      "en": [
+        "Maha sits in the first seat."
+      ],
+      "words": [
+        "w-000106",
+        "w-000024",
+        "w-000110",
+        "w-000619",
+        "w-000604"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000643",
+      "ar": "الطِّفْلُ النَّشِيطُ يَلْعَبُ فِي السَّاحَةِ.",
+      "plain": "الطفل النشيط يلعب في الساحة.",
+      "en": [
+        "The lively child is playing in the yard."
+      ],
+      "words": [
+        "w-000070",
+        "w-000611",
+        "w-000038",
+        "w-000110",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000644",
+      "ar": "مَاذَا يَكْتُبُ سَامِي؟ يَكْتُبُ جُمْلَةً.",
+      "plain": "ماذا يكتب سامي؟ يكتب جملة.",
+      "en": [
+        "What is Sami writing? He is writing a sentence."
+      ],
+      "words": [
+        "w-000267",
+        "w-000005",
+        "w-000112",
+        "w-000601"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000645",
+      "ar": "لَيْلَى تَنْظُرُ إِلَى الشَّاشَةِ.",
+      "plain": "ليلى تنظر إلى الشاشة.",
+      "en": [
+        "Layla is looking at the screen."
+      ],
+      "words": [
+        "w-000160",
+        "w-000088",
+        "w-000161",
+        "w-000620"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000646",
+      "ar": "هِيَ تَضْحَكُ وَهُوَ يَأْكُلُ تُفَّاحَةً.",
+      "plain": "هي تضحك وهو يأكل تفاحة.",
+      "en": [
+        "She is laughing and he is eating an apple."
+      ],
+      "words": [
+        "w-000202",
+        "w-000081",
+        "w-000032",
+        "w-000044",
+        "w-000311"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000647",
+      "ar": "هَلْ يَشْرَبُ الْجَدُّ الْقَهْوَةَ؟ نَعَمْ، يَشْرَبُ الْقَهْوَةَ دَائِمًا.",
+      "plain": "هل يشرب الجد القهوة؟ نعم، يشرب القهوة دائما.",
+      "en": [
+        "Does the grandfather drink coffee? Yes, he always drinks coffee."
+      ],
+      "words": [
+        "w-000266",
+        "w-000042",
+        "w-000132",
+        "w-000526",
+        "w-000213",
+        "w-000537"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000648",
+      "ar": "رَفَعَ آدَمُ يَدَهُ وَأَجَابَ.",
+      "plain": "رفع آدم يده وأجاب.",
+      "en": [
+        "Adam raised his hand and answered."
+      ],
+      "words": [
+        "w-000623",
+        "w-000394",
+        "w-000034",
+        "w-000625"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000649",
+      "ar": "شَرَحَتِ الْمُعَلِّمَةُ التَّمْرِينَ.",
+      "plain": "شرحت المعلمة التمرين.",
+      "en": [
+        "The teacher explained the exercise."
+      ],
+      "words": [
+        "w-000624",
+        "w-000134",
+        "w-000616"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000650",
+      "ar": "فَكَّرَ سَامِي وَاسْتَمَعَ إِلَى الْجَوَابِ.",
+      "plain": "فكر سامي واستمع إلى الجواب.",
+      "en": [
+        "Sami thought and listened to the answer."
+      ],
+      "words": [
+        "w-000627",
+        "w-000112",
+        "w-000626",
+        "w-000161",
+        "w-000613"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000651",
+      "ar": "هٰذَا صَفُّ سَامِي. الدَّرْسُ الْآنَ دَرْسُ اللُّغَةِ الْعَرَبِيَّةِ.",
+      "plain": "هذا صف سامي. الدرس الآن درس اللغة العربية.",
+      "en": [
+        "This is Sami's class. The lesson now is the Arabic lesson."
+      ],
+      "words": [
+        "w-000197",
+        "w-000402",
+        "w-000112",
+        "w-000017",
+        "w-000183",
+        "w-000395",
+        "w-000396"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000652",
+      "ar": "الْمُعَلِّمُ يَكْتُبُ جُمْلَةً طَوِيلَةً عَلَى السَّبُّورَةِ وَيَشْرَحُ كُلَّ كَلِمَةٍ.",
+      "plain": "المعلم يكتب جملة طويلة على السبورة ويشرح كل كلمة.",
+      "en": [
+        "The teacher is writing a long sentence on the board and explaining every word."
+      ],
+      "words": [
+        "w-000134",
+        "w-000005",
+        "w-000601",
+        "w-000191",
+        "w-000155",
+        "w-000592",
+        "w-000624",
+        "w-000358",
+        "w-000600"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000653",
+      "ar": "سَامِي يَسْتَمِعُ وَيَكْتُبُ فِي الدَّفْتَرِ.",
+      "plain": "سامي يستمع ويكتب في الدفتر.",
+      "en": [
+        "Sami is listening and writing in the notebook."
+      ],
+      "words": [
+        "w-000112",
+        "w-000626",
+        "w-000005",
+        "w-000110",
+        "w-000273"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000654",
+      "ar": "مَهَا تَرْفَعُ يَدَهَا وَتَسْأَلُ: مَا هٰذَا الْحَرْفُ؟",
+      "plain": "مها ترفع يدها وتسأل: ما هذا الحرف؟",
+      "en": [
+        "Maha raises her hand and asks: what is this letter?"
+      ],
+      "words": [
+        "w-000106",
+        "w-000623",
+        "w-000034",
+        "w-000173",
+        "w-000221",
+        "w-000197",
+        "w-000602"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000655",
+      "ar": "آدَمُ لَا يَسْتَمِعُ. هُوَ يَرْسُمُ قِطًّا كَسْلَانَ فِي كِتَابِهِ!",
+      "plain": "آدم لا يستمع. هو يرسم قطا كسلان في كتابه!",
+      "en": [
+        "Adam is not listening. He is drawing a lazy cat in his book!"
+      ],
+      "words": [
+        "w-000394",
+        "w-000175",
+        "w-000626",
+        "w-000032",
+        "w-000364",
+        "w-000133",
+        "w-000609",
+        "w-000110",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000656",
+      "ar": "يَسْأَلُ الْمُعَلِّمُ: يَا آدَمُ، مَا جَوَابُ السُّؤَالِ؟",
+      "plain": "يسأل المعلم: يا آدم، ما جواب السؤال؟",
+      "en": [
+        "The teacher asks: Adam, what is the answer to the question?"
+      ],
+      "words": [
+        "w-000173",
+        "w-000134",
+        "w-000316",
+        "w-000394",
+        "w-000221",
+        "w-000613",
+        "w-000168"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000657",
+      "ar": "آدَمُ يُفَكِّرُ ثُمَّ يُجِيبُ. الْجَوَابُ خَطَأٌ.",
+      "plain": "آدم يفكر ثم يجيب. الجواب خطأ.",
+      "en": [
+        "Adam thinks, then he answers. The answer is wrong."
+      ],
+      "words": [
+        "w-000394",
+        "w-000627",
+        "w-000189",
+        "w-000625",
+        "w-000613",
+        "w-000615"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000658",
+      "ar": "يَقُولُ الْمُعَلِّمُ: الدَّرْسُ أَوَّلًا يَا آدَمُ!",
+      "plain": "يقول المعلم: الدرس أولا يا آدم!",
+      "en": [
+        "The teacher says: the lesson first, Adam!"
+      ],
+      "words": [
+        "w-000115",
+        "w-000134",
+        "w-000017",
+        "w-000604",
+        "w-000316",
+        "w-000394"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000659",
+      "ar": "يَضْحَكُ آدَمُ وَيَفْتَحُ الدَّفْتَرَ.",
+      "plain": "يضحك آدم ويفتح الدفتر.",
+      "en": [
+        "Adam laughs and opens the notebook."
+      ],
+      "words": [
+        "w-000081",
+        "w-000394",
+        "w-000056",
+        "w-000273"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000660",
+      "ar": "فِي آخِرِ الدَّرْسِ يَقُولُ الْمُعَلِّمُ: هٰذَا صَفٌّ مُمْتَازٌ!",
+      "plain": "في آخر الدرس يقول المعلم: هذا صف ممتاز!",
+      "en": [
+        "At the end of the lesson the teacher says: this is an excellent class!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000167",
+        "w-000017",
+        "w-000115",
+        "w-000134",
+        "w-000197",
+        "w-000402",
+        "w-000622"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u077.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003818",
+        "x-0003819",
+        "x-0003820",
+        "x-0003821",
+        "x-0003822",
+        "x-0003823",
+        "x-0003824",
+        "x-0003825",
+        "x-0003826",
+        "x-0003827"
+      ]
+    },
+    {
+      "id": "u077.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003828",
+        "x-0003829",
+        "x-0003830",
+        "x-0003831",
+        "x-0003832",
+        "x-0003833",
+        "x-0003834",
+        "x-0003835",
+        "x-0003836",
+        "x-0003837"
+      ]
+    },
+    {
+      "id": "u077.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003838",
+        "x-0003839",
+        "x-0003840",
+        "x-0003841",
+        "x-0003842",
+        "x-0003843",
+        "x-0003844",
+        "x-0003845",
+        "x-0003846",
+        "x-0003847"
+      ]
+    },
+    {
+      "id": "u077.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003848",
+        "x-0003849",
+        "x-0003850",
+        "x-0003851",
+        "x-0003852",
+        "x-0003853",
+        "x-0003854",
+        "x-0003855",
+        "x-0003856",
+        "x-0003857"
+      ]
+    },
+    {
+      "id": "u077.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003858",
+        "x-0003859",
+        "x-0003860",
+        "x-0003861",
+        "x-0003862",
+        "x-0003863",
+        "x-0003864",
+        "x-0003865"
+      ]
+    },
+    {
+      "id": "u077.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003866",
+        "x-0003867",
+        "x-0003868",
+        "x-0003869",
+        "x-0003870",
+        "x-0003871",
+        "x-0003872",
+        "x-0003873"
+      ]
+    },
+    {
+      "id": "u077.7",
+      "title": "Story: In the classroom",
+      "kind": "lesson",
+      "exercises": [
+        "x-0003874",
+        "x-0003875",
+        "x-0003876",
+        "x-0003877",
+        "x-0003878",
+        "x-0003879",
+        "x-0003880",
+        "x-0003881"
+      ]
+    },
+    {
+      "id": "u077.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0003882",
+        "x-0003883",
+        "x-0003884",
+        "x-0003885",
+        "x-0003886",
+        "x-0003887",
+        "x-0003888",
+        "x-0003889",
+        "x-0003890",
+        "x-0003891"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0003818",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000608",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000608",
+        "options": [
+          "hard-working",
+          "nine",
+          "hot"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003819",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000608",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُجْتَهِد",
+        "word": "w-000608",
+        "prompt": "meaning",
+        "extra": [
+          "سَ",
+          "بُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003820",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000609",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000609",
+        "options": [
+          "lazy",
+          "lost",
+          "he put on"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003821",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000609",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كَسْلَان",
+        "word": "w-000609",
+        "prompt": "meaning",
+        "extra": [
+          "رِ",
+          "ثِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003822",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000610",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000610",
+        "options": [
+          "polite",
+          "farm",
+          "number"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003823",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000610",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُؤَدَّب",
+        "word": "w-000610",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "سْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003824",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000611",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000611",
+        "options": [
+          "lively",
+          "berries",
+          "bag"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003825",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000611",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "نَشِيط",
+        "word": "w-000611",
+        "prompt": "meaning",
+        "extra": [
+          "يّ",
+          "بَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003826",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000612",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000612",
+        "options": [
+          "voice",
+          "roof",
+          "but"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003827",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000612",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَوْت",
+        "word": "w-000612",
+        "prompt": "meaning",
+        "extra": [
+          "يْ",
+          "نَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003828",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000613",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000613",
+        "options": [
+          "answer",
+          "no",
+          "between"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003829",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000613",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَوَاب",
+        "word": "w-000613",
+        "prompt": "meaning",
+        "extra": [
+          "طُ",
+          "طّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003830",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000614",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000614",
+        "options": [
+          "correct",
+          "horse",
+          "seat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003831",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000614",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "صَحِيح",
+        "word": "w-000614",
+        "prompt": "meaning",
+        "extra": [
+          "هَ",
+          "زِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003832",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000615",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000615",
+        "options": [
+          "mistake",
+          "you (to a girl or woman)",
+          "Cairo"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003833",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000615",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَطَأ",
+        "word": "w-000615",
+        "prompt": "meaning",
+        "extra": [
+          "آ",
+          "دُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003834",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000616",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000616",
+        "options": [
+          "exercise",
+          "he memorised",
+          "you (to a boy or man)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003835",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000616",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَمْرِين",
+        "word": "w-000616",
+        "prompt": "meaning",
+        "extra": [
+          "بّ",
+          "جَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003836",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000617",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000617",
+        "options": [
+          "test",
+          "I was",
+          "he went out"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003837",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000617",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "امْتِحَان",
+        "word": "w-000617",
+        "prompt": "meaning",
+        "extra": [
+          "عُ",
+          "طِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003838",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000618",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000618",
+        "options": [
+          "mark",
+          "because",
+          "towel"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003839",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000618",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَلَامَة",
+        "word": "w-000618",
+        "prompt": "meaning",
+        "extra": [
+          "قِ",
+          "ذ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003840",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000619",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000619",
+        "options": [
+          "seat",
+          "sweets",
+          "you (to a boy or man)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003841",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000619",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَقْعَد",
+        "word": "w-000619",
+        "prompt": "meaning",
+        "extra": [
+          "ئْ",
+          "قًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003842",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000620",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000620",
+        "options": [
+          "screen",
+          "grandson (with ة: granddaughter)",
+          "he said"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003843",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000620",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَاشَة",
+        "word": "w-000620",
+        "prompt": "meaning",
+        "extra": [
+          "غَ",
+          "شُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003844",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000621",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000621",
+        "options": [
+          "good",
+          "vase",
+          "he walked"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003845",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000621",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَيِّد",
+        "word": "w-000621",
+        "prompt": "meaning",
+        "extra": [
+          "كَ",
+          "جِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003846",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000622",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000622",
+        "options": [
+          "excellent",
+          "bathroom",
+          "phone"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003847",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000622",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُمْتَاز",
+        "word": "w-000622",
+        "prompt": "meaning",
+        "extra": [
+          "أُ",
+          "غْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003848",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000623",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000623",
+        "options": [
+          "he raised",
+          "Canberra",
+          "books"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003849",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000623",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَفَعَ",
+        "word": "w-000623",
+        "prompt": "meaning",
+        "extra": [
+          "و",
+          "شِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003850",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000624",
+        "options": [
+          "he explained",
+          "uncle (father's brother)",
+          "he paid"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003851",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "شَرَحَ",
+        "word": "w-000624",
+        "prompt": "meaning",
+        "extra": [
+          "لٰ",
+          "قُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003852",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000625",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000625",
+        "options": [
+          "he answered",
+          "iron (for clothes)",
+          "maybe"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003853",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000625",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَجَابَ",
+        "word": "w-000625",
+        "prompt": "meaning",
+        "extra": [
+          "يُ",
+          "هِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003854",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000626",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000626",
+        "options": [
+          "he listened",
+          "mark",
+          "toy"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003855",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000626",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "اسْتَمَعَ",
+        "word": "w-000626",
+        "prompt": "meaning",
+        "extra": [
+          "عِ",
+          "ظْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003856",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000627",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000627",
+        "options": [
+          "he thought",
+          "father",
+          "he counted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003857",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000627",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَكَّرَ",
+        "word": "w-000627",
+        "prompt": "meaning",
+        "extra": [
+          "لُ",
+          "كِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003858",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000628",
+        "options": [
+          "The teacher is writing on the board.",
+          "The teacher explained the exercise.",
+          "Sami thought and listened to the answer."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003859",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000160",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000629",
+        "options": [
+          "Layla is reading a story.",
+          "The answer is correct. Excellent!",
+          "The teacher is explaining the lesson and the student is listening."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003860",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000630",
+        "options": [
+          "Sami is drawing a map.",
+          "Adam raised his hand and answered.",
+          "Does the grandfather drink coffee? Yes, he always drinks coffee."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003861",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000631",
+        "options": [
+          "The teacher is explaining the lesson and the student is listening.",
+          "The teacher is writing on the board.",
+          "Layla is looking at the screen."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003862",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000623",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000632",
+        "options": [
+          "Maha raises her hand and asks a question.",
+          "Does the grandfather drink coffee? Yes, he always drinks coffee.",
+          "The first exercise is easy."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003863",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000627",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000633",
+        "options": [
+          "Adam thinks, then he answers.",
+          "The teacher explained the exercise.",
+          "The teacher is explaining the lesson and the student is listening."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003864",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000613",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000634",
+        "options": [
+          "The answer is correct. Excellent!",
+          "Adam raised his hand and answered.",
+          "Adam is a hard-working and polite student."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003865",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000615",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000635",
+        "options": [
+          "This is a small mistake.",
+          "Adam raised his hand and answered.",
+          "The cat is lazy. He sits in the sun."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003866",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000628"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003867",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000160",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000629"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003868",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000112",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000630"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003869",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000631"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003870",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000537",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000647",
+        "gap": 7,
+        "options": [
+          "دَائِمًا",
+          "الشَّاشَةِ",
+          "اللُّغَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003871",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000623",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000648",
+        "gap": 0,
+        "options": [
+          "رَفَعَ",
+          "يَقُولُ",
+          "شَرَحَتِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003872",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000649",
+        "gap": 0,
+        "options": [
+          "شَرَحَتِ",
+          "يَلْعَبُ",
+          "صَغِيرٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003873",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000627",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000650",
+        "gap": 0,
+        "options": [
+          "فَكَّرَ",
+          "كَسْلَانُ",
+          "السَّبُّورَةِ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003874",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000197",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000651",
+        "options": [
+          "This is Sami's class. The lesson now is the Arabic lesson.",
+          "Sami is listening and writing in the notebook.",
+          "Maha raises her hand and asks: what is this letter?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003875",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000624",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000652",
+        "options": [
+          "The teacher is writing a long sentence on the board and explaining every word.",
+          "At the end of the lesson the teacher says: this is an excellent class!",
+          "This is Sami's class. The lesson now is the Arabic lesson."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003876",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000626",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000653",
+        "options": [
+          "Sami is listening and writing in the notebook.",
+          "The teacher is writing a long sentence on the board and explaining every word.",
+          "Adam laughs and opens the notebook."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003877",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000623",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000654",
+        "options": [
+          "Maha raises her hand and asks: what is this letter?",
+          "The teacher is writing a long sentence on the board and explaining every word.",
+          "The teacher asks: Adam, what is the answer to the question?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003878",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000651",
+          "s-000652",
+          "s-000653",
+          "s-000654",
+          "s-000655",
+          "s-000656",
+          "s-000657",
+          "s-000658",
+          "s-000659",
+          "s-000660"
+        ],
+        "question": "Which lesson is it?",
+        "options": [
+          "Arabic",
+          "Science",
+          "Sport"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003879",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000651",
+          "s-000652",
+          "s-000653",
+          "s-000654",
+          "s-000655",
+          "s-000656",
+          "s-000657",
+          "s-000658",
+          "s-000659",
+          "s-000660"
+        ],
+        "question": "What is Adam doing instead of listening?",
+        "options": [
+          "Drawing a lazy cat",
+          "Eating an apple",
+          "Looking out of the window"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003880",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000651",
+          "s-000652",
+          "s-000653",
+          "s-000654",
+          "s-000655",
+          "s-000656",
+          "s-000657",
+          "s-000658",
+          "s-000659",
+          "s-000660"
+        ],
+        "question": "Was Adam's answer right?",
+        "options": [
+          "No, it was wrong",
+          "Yes, it was right",
+          "He did not answer"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003881",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000134",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000651",
+          "s-000652",
+          "s-000653",
+          "s-000654",
+          "s-000655",
+          "s-000656",
+          "s-000657",
+          "s-000658",
+          "s-000659",
+          "s-000660"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003882",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000528",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000528",
+        "options": [
+          "olives",
+          "mosque",
+          "hat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003883",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000547",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000547",
+        "options": [
+          "salty",
+          "easy",
+          "middle"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003884",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000550",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000550",
+        "options": [
+          "mint",
+          "first",
+          "he mixed"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003885",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000492",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000492",
+        "options": [
+          "soup",
+          "he weighed",
+          "guest"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003886",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000110",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000461",
+        "options": [
+          "In the evening someone knocked on the door of the house.",
+          "The pen is inside the drawer.",
+          "Adam said: yes, I have the scissors. They are in the bag."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003887",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000410",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000377",
+        "options": [
+          "Adam visited Sami's house.",
+          "We have a big fridge in the kitchen.",
+          "The mother prepared a pie and a cake."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003888",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000495",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000441",
+        "options": [
+          "The mother cut the onions with the knife.",
+          "How much is this sauce?",
+          "The grandfather said: thank you, Sami, you are a skilful customer!"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003889",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000556",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "بَاذِنْجَان",
+        "word": "w-000556",
+        "prompt": "meaning",
+        "extra": [
+          "دَّ",
+          "جُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003890",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000420",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَطْح",
+        "word": "w-000420",
+        "prompt": "meaning",
+        "extra": [
+          "ئِ",
+          "نْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0003891",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000449",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "جَيْب",
+        "word": "w-000449",
+        "prompt": "meaning",
+        "extra": [
+          "ا",
+          "دًّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}

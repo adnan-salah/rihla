@@ -1,0 +1,3254 @@
+{
+  "id": "u082",
+  "section": 4,
+  "title": "Telling the time",
+  "goal": "Ask the time and tell it, on the hour and the half hour.",
+  "guide": "To ask the time, say كَمِ السَّاعَةُ؟ The answer says which hour it is, as in \"the third hour\": السَّاعَةُ الثَّالِثَةُ, \"it is three o'clock\".\n\nThe words for the hours are الْوَاحِدَةُ (1), الثَّانِيَةُ (2), الثَّالِثَةُ (3), الرَّابِعَةُ (4), الْخَامِسَةُ (5), السَّادِسَةُ (6), السَّابِعَةُ (7), الثَّامِنَةُ (8), التَّاسِعَةُ (9), الْعَاشِرَةُ (10) and الثَّانِيَةَ عَشْرَةَ (12). They all end in ة because سَاعَةٌ is a she-word. Without the ة they mean \"third\", \"fourth\" and so on: الدَّرْسُ الثَّالِثُ, \"the third lesson\".\n\nFor half past, add وَالنِّصْفُ, \"and the half\". For quarter past, add وَالرُّبْعُ.\n\n\"At\" a time is فِي: فِي السَّاعَةِ السَّابِعَةِ, \"at seven o'clock\". Add صَبَاحًا for the morning or مَسَاءً for the evening.",
+  "lamp": "السَّاعَةُ",
+  "teaches": {
+    "letters": [],
+    "marks": [],
+    "signs": [],
+    "words": [
+      "w-000692",
+      "w-000693",
+      "w-000694",
+      "w-000695",
+      "w-000696",
+      "w-000697",
+      "w-000698",
+      "w-000699",
+      "w-000700",
+      "w-000701",
+      "w-000702",
+      "w-000703",
+      "w-000704",
+      "w-000705",
+      "w-000706",
+      "w-000707",
+      "w-000708",
+      "w-000709",
+      "w-000710"
+    ]
+  },
+  "syllables": [],
+  "sentences": [
+    {
+      "id": "s-000758",
+      "ar": "كَمِ السَّاعَةُ الْآنَ؟",
+      "plain": "كم الساعة الآن؟",
+      "en": [
+        "What time is it now?"
+      ],
+      "words": [
+        "w-000271",
+        "w-000225",
+        "w-000183"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000759",
+      "ar": "السَّاعَةُ الْوَاحِدَةُ.",
+      "plain": "الساعة الواحدة.",
+      "en": [
+        "It is one o'clock."
+      ],
+      "words": [
+        "w-000225",
+        "w-000288"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000760",
+      "ar": "السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ.",
+      "plain": "الساعة الثانية والنصف.",
+      "en": [
+        "It is half past two."
+      ],
+      "words": [
+        "w-000225",
+        "w-000686",
+        "w-000570"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000761",
+      "ar": "السَّاعَةُ الثَّالِثَةُ تَمَامًا.",
+      "plain": "الساعة الثالثة تماما.",
+      "en": [
+        "It is exactly three o'clock."
+      ],
+      "words": [
+        "w-000225",
+        "w-000692",
+        "w-000705"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000762",
+      "ar": "يَبْدَأُ الدَّرْسُ فِي السَّاعَةِ الرَّابِعَةِ.",
+      "plain": "يبدأ الدرس في الساعة الرابعة.",
+      "en": [
+        "The lesson begins at four o'clock."
+      ],
+      "words": [
+        "w-000606",
+        "w-000017",
+        "w-000110",
+        "w-000225",
+        "w-000693"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000763",
+      "ar": "رَجَعَ الْوَالِدُ فِي السَّاعَةِ الْخَامِسَةِ.",
+      "plain": "رجع الوالد في الساعة الخامسة.",
+      "en": [
+        "The father came back at five o'clock."
+      ],
+      "words": [
+        "w-000302",
+        "w-000233",
+        "w-000110",
+        "w-000225",
+        "w-000694"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000764",
+      "ar": "نَأْكُلُ الْعَشَاءَ فِي السَّاعَةِ السَّادِسَةِ وَالنِّصْفِ.",
+      "plain": "نأكل العشاء في الساعة السادسة والنصف.",
+      "en": [
+        "We eat dinner at half past six."
+      ],
+      "words": [
+        "w-000044",
+        "w-000524",
+        "w-000110",
+        "w-000225",
+        "w-000695",
+        "w-000570"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000765",
+      "ar": "اسْتَيْقَظَ سَامِي فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا.",
+      "plain": "استيقظ سامي في الساعة السابعة صباحا.",
+      "en": [
+        "Sami woke up at seven o'clock in the morning."
+      ],
+      "words": [
+        "w-000298",
+        "w-000112",
+        "w-000110",
+        "w-000225",
+        "w-000696",
+        "w-000209"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000766",
+      "ar": "تَبْدَأُ الْمَدْرَسَةُ فِي السَّاعَةِ الثَّامِنَةِ وَالنِّصْفِ.",
+      "plain": "تبدأ المدرسة في الساعة الثامنة والنصف.",
+      "en": [
+        "School begins at half past eight."
+      ],
+      "words": [
+        "w-000606",
+        "w-000148",
+        "w-000110",
+        "w-000225",
+        "w-000697",
+        "w-000570"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000767",
+      "ar": "نَامَتْ لَيْلَى فِي السَّاعَةِ التَّاسِعَةِ مَسَاءً.",
+      "plain": "نامت ليلى في الساعة التاسعة مساء.",
+      "en": [
+        "Layla went to sleep at nine o'clock in the evening."
+      ],
+      "words": [
+        "w-000103",
+        "w-000160",
+        "w-000110",
+        "w-000225",
+        "w-000698",
+        "w-000174"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000768",
+      "ar": "الِاسْتِرَاحَةُ فِي السَّاعَةِ الْعَاشِرَةِ وَالرُّبْعِ.",
+      "plain": "الاستراحة في الساعة العاشرة والربع.",
+      "en": [
+        "The break is at quarter past ten."
+      ],
+      "words": [
+        "w-000638",
+        "w-000110",
+        "w-000225",
+        "w-000699",
+        "w-000700"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000769",
+      "ar": "الْغَدَاءُ فِي السَّاعَةِ الثَّانِيَةَ عَشْرَةَ.",
+      "plain": "الغداء في الساعة الثانية عشرة.",
+      "en": [
+        "Lunch is at twelve o'clock."
+      ],
+      "words": [
+        "w-000314",
+        "w-000110",
+        "w-000225",
+        "w-000686",
+        "w-000297"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000770",
+      "ar": "رَنَّ الْمُنَبِّهُ فِي السَّاعَةِ السَّادِسَةِ.",
+      "plain": "رن المنبه في الساعة السادسة.",
+      "en": [
+        "The alarm clock rang at six o'clock."
+      ],
+      "words": [
+        "w-000607",
+        "w-000702",
+        "w-000110",
+        "w-000225",
+        "w-000695"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000771",
+      "ar": "عِنْدِي مَوْعِدٌ مَعَ الطَّبِيبِ.",
+      "plain": "عندي موعد مع الطبيب.",
+      "en": [
+        "I have an appointment with the doctor."
+      ],
+      "words": [
+        "w-000037",
+        "w-000701",
+        "w-000036",
+        "w-000324"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000772",
+      "ar": "أَنَا مُتَأَخِّرٌ! أَيْنَ حِذَائِي؟",
+      "plain": "أنا متأخر! أين حذائي؟",
+      "en": [
+        "I am late! Where are my shoes?"
+      ],
+      "words": [
+        "w-000203",
+        "w-000703",
+        "w-000261",
+        "w-000365"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000773",
+      "ar": "وَصَلَ آدَمُ مُبَكِّرًا وَانْتَظَرَ أَمَامَ الْبَابِ.",
+      "plain": "وصل آدم مبكرا وانتظر أمام الباب.",
+      "en": [
+        "Adam arrived early and waited in front of the door."
+      ],
+      "words": [
+        "w-000196",
+        "w-000394",
+        "w-000704",
+        "w-000707",
+        "w-000166",
+        "w-000100"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000774",
+      "ar": "انْتَهَى الدَّرْسُ وَرَنَّ الْجَرَسُ.",
+      "plain": "انتهى الدرس ورن الجرس.",
+      "en": [
+        "The lesson ended and the bell rang."
+      ],
+      "words": [
+        "w-000708",
+        "w-000017",
+        "w-000607",
+        "w-000594"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000775",
+      "ar": "نَلْعَبُ حَتَّى السَّاعَةِ الْخَامِسَةِ.",
+      "plain": "نلعب حتى الساعة الخامسة.",
+      "en": [
+        "We play until five o'clock."
+      ],
+      "words": [
+        "w-000038",
+        "w-000706",
+        "w-000225",
+        "w-000694"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000776",
+      "ar": "تَأَخَّرَتِ الْحَافِلَةُ الْيَوْمَ.",
+      "plain": "تأخرت الحافلة اليوم.",
+      "en": [
+        "The bus was late today."
+      ],
+      "words": [
+        "w-000709",
+        "w-000669",
+        "w-000040"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000777",
+      "ar": "أَسْرَعَ سَامِي إِلَى الْمَدْرَسَةِ.",
+      "plain": "أسرع سامي إلى المدرسة.",
+      "en": [
+        "Sami hurried to school."
+      ],
+      "words": [
+        "w-000710",
+        "w-000112",
+        "w-000161",
+        "w-000148"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000778",
+      "ar": "هٰذَا الدَّرْسُ الثَّالِثُ فِي الْكِتَابِ.",
+      "plain": "هذا الدرس الثالث في الكتاب.",
+      "en": [
+        "This is the third lesson in the book."
+      ],
+      "words": [
+        "w-000197",
+        "w-000017",
+        "w-000692",
+        "w-000110",
+        "w-000101"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000779",
+      "ar": "فِي السَّاعَةِ السَّابِعَةِ رَنَّ الْمُنَبِّهُ. اسْتَيْقَظَتْ لَيْلَى.",
+      "plain": "في الساعة السابعة رن المنبه. استيقظت ليلى.",
+      "en": [
+        "At seven o'clock the alarm clock rang. Layla woke up."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000696",
+        "w-000607",
+        "w-000702",
+        "w-000298",
+        "w-000160"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000780",
+      "ar": "فِي السَّاعَةِ السَّابِعَةِ وَالنِّصْفِ أَكَلَتْ لَيْلَى الْفَطُورَ مَعَ سَامِي.",
+      "plain": "في الساعة السابعة والنصف أكلت ليلى الفطور مع سامي.",
+      "en": [
+        "At half past seven Layla ate breakfast with Sami."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000696",
+        "w-000570",
+        "w-000044",
+        "w-000160",
+        "w-000305",
+        "w-000036",
+        "w-000112"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000781",
+      "ar": "فِي السَّاعَةِ الثَّامِنَةِ قَالَتِ الْأُمُّ: هَيَّا، أَنْتِ مُتَأَخِّرَةٌ!",
+      "plain": "في الساعة الثامنة قالت الأم: هيا، أنت متأخرة!",
+      "en": [
+        "At eight o'clock the mother said: come on, you are late!"
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000697",
+        "w-000104",
+        "w-000131",
+        "w-000317",
+        "w-000205",
+        "w-000703"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000782",
+      "ar": "بَدَأَتِ الْمَدْرَسَةُ فِي السَّاعَةِ الثَّامِنَةِ وَالنِّصْفِ تَمَامًا.",
+      "plain": "بدأت المدرسة في الساعة الثامنة والنصف تماما.",
+      "en": [
+        "School began at exactly half past eight."
+      ],
+      "words": [
+        "w-000606",
+        "w-000148",
+        "w-000110",
+        "w-000225",
+        "w-000697",
+        "w-000570",
+        "w-000705"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000783",
+      "ar": "فِي السَّاعَةِ الْعَاشِرَةِ لَعِبَتْ لَيْلَى مَعَ مَرْيَمَ فِي السَّاحَةِ.",
+      "plain": "في الساعة العاشرة لعبت ليلى مع مريم في الساحة.",
+      "en": [
+        "At ten o'clock Layla played with Maryam in the yard."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000699",
+        "w-000038",
+        "w-000160",
+        "w-000036",
+        "w-000094",
+        "w-000595"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000784",
+      "ar": "فِي السَّاعَةِ الثَّانِيَةَ عَشْرَةَ أَكَلَتْ شَطِيرَةً وَتُفَّاحَةً.",
+      "plain": "في الساعة الثانية عشرة أكلت شطيرة وتفاحة.",
+      "en": [
+        "At twelve o'clock she ate a sandwich and an apple."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000686",
+        "w-000297",
+        "w-000044",
+        "w-000531",
+        "w-000311"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000785",
+      "ar": "انْتَهَتِ الْمَدْرَسَةُ فِي السَّاعَةِ الثَّالِثَةِ.",
+      "plain": "انتهت المدرسة في الساعة الثالثة.",
+      "en": [
+        "School ended at three o'clock."
+      ],
+      "words": [
+        "w-000708",
+        "w-000148",
+        "w-000110",
+        "w-000225",
+        "w-000692"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000786",
+      "ar": "انْتَظَرَتْ لَيْلَى الْحَافِلَةَ حَتَّى السَّاعَةِ الثَّالِثَةِ وَالرُّبْعِ.",
+      "plain": "انتظرت ليلى الحافلة حتى الساعة الثالثة والربع.",
+      "en": [
+        "Layla waited for the bus until quarter past three."
+      ],
+      "words": [
+        "w-000707",
+        "w-000160",
+        "w-000669",
+        "w-000706",
+        "w-000225",
+        "w-000692",
+        "w-000700"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000787",
+      "ar": "فِي السَّاعَةِ الرَّابِعَةِ كَتَبَتِ الْوَاجِبَ، وَفِي السَّاعَةِ الْخَامِسَةِ سَاعَدَتِ الْجَدَّةَ فِي الْمَطْبَخِ.",
+      "plain": "في الساعة الرابعة كتبت الواجب، وفي الساعة الخامسة ساعدت الجدة في المطبخ.",
+      "en": [
+        "At four o'clock she wrote the homework, and at five o'clock she helped the grandmother in the kitchen."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000693",
+        "w-000005",
+        "w-000593",
+        "w-000694",
+        "w-000304",
+        "w-000154",
+        "w-000092"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000788",
+      "ar": "فِي السَّاعَةِ السَّادِسَةِ جَلَسَتِ الْعَائِلَةُ حَوْلَ الْمَائِدَةِ.",
+      "plain": "في الساعة السادسة جلست العائلة حول المائدة.",
+      "en": [
+        "At six o'clock the family sat around the table."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000695",
+        "w-000024",
+        "w-000232",
+        "w-000220",
+        "w-000540"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    },
+    {
+      "id": "s-000789",
+      "ar": "فِي السَّاعَةِ التَّاسِعَةِ قَالَتْ لَيْلَى: هٰذَا يَوْمٌ طَوِيلٌ! ثُمَّ نَامَتْ.",
+      "plain": "في الساعة التاسعة قالت ليلى: هذا يوم طويل! ثم نامت.",
+      "en": [
+        "At nine o'clock Layla said: this is a long day! Then she went to sleep."
+      ],
+      "words": [
+        "w-000110",
+        "w-000225",
+        "w-000698",
+        "w-000104",
+        "w-000160",
+        "w-000197",
+        "w-000040",
+        "w-000191",
+        "w-000189",
+        "w-000103"
+      ],
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      },
+      "audio": {
+        "source": "tts",
+        "normal": false,
+        "slow": false
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "u082.1",
+      "title": "New words 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004165",
+        "x-0004166",
+        "x-0004167",
+        "x-0004168",
+        "x-0004169",
+        "x-0004170",
+        "x-0004171",
+        "x-0004172",
+        "x-0004173",
+        "x-0004174"
+      ]
+    },
+    {
+      "id": "u082.2",
+      "title": "New words 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004175",
+        "x-0004176",
+        "x-0004177",
+        "x-0004178",
+        "x-0004179",
+        "x-0004180",
+        "x-0004181",
+        "x-0004182",
+        "x-0004183"
+      ]
+    },
+    {
+      "id": "u082.3",
+      "title": "New words 3",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004184",
+        "x-0004185",
+        "x-0004186",
+        "x-0004187",
+        "x-0004188",
+        "x-0004189",
+        "x-0004190",
+        "x-0004191",
+        "x-0004192",
+        "x-0004193"
+      ]
+    },
+    {
+      "id": "u082.4",
+      "title": "New words 4",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004194",
+        "x-0004195",
+        "x-0004196",
+        "x-0004197",
+        "x-0004198",
+        "x-0004199",
+        "x-0004200",
+        "x-0004201",
+        "x-0004202"
+      ]
+    },
+    {
+      "id": "u082.5",
+      "title": "Sentences 1",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004203",
+        "x-0004204",
+        "x-0004205",
+        "x-0004206",
+        "x-0004207",
+        "x-0004208",
+        "x-0004209",
+        "x-0004210"
+      ]
+    },
+    {
+      "id": "u082.6",
+      "title": "Sentences 2",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004211",
+        "x-0004212",
+        "x-0004213",
+        "x-0004214",
+        "x-0004215",
+        "x-0004216",
+        "x-0004217",
+        "x-0004218"
+      ]
+    },
+    {
+      "id": "u082.7",
+      "title": "Story: A day by the clock",
+      "kind": "lesson",
+      "exercises": [
+        "x-0004219",
+        "x-0004220",
+        "x-0004221",
+        "x-0004222",
+        "x-0004223",
+        "x-0004224",
+        "x-0004225",
+        "x-0004226",
+        "x-0004227"
+      ]
+    },
+    {
+      "id": "u082.8",
+      "title": "Review",
+      "kind": "review",
+      "exercises": [
+        "x-0004228",
+        "x-0004229",
+        "x-0004230",
+        "x-0004231",
+        "x-0004232",
+        "x-0004233",
+        "x-0004234",
+        "x-0004235",
+        "x-0004236",
+        "x-0004237"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x-0004165",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000692",
+        "options": [
+          "third",
+          "snow",
+          "homework"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004166",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثَالِث",
+        "word": "w-000692",
+        "prompt": "meaning",
+        "extra": [
+          "ؤَ",
+          "صِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004167",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000693",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000693",
+        "options": [
+          "fourth",
+          "pomegranates",
+          "shoes (a pair)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004168",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000693",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رَابِع",
+        "word": "w-000693",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "تَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004169",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000694",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000694",
+        "options": [
+          "fifth",
+          "Egypt",
+          "this (for a he-word)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004170",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000694",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "خَامِس",
+        "word": "w-000694",
+        "prompt": "meaning",
+        "extra": [
+          "زِ",
+          "دَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004171",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000695",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000695",
+        "options": [
+          "sixth",
+          "aunt (father's sister)",
+          "total"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004172",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000695",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَادِس",
+        "word": "w-000695",
+        "prompt": "meaning",
+        "extra": [
+          "ظَّ",
+          "أُ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004173",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000696",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000696",
+        "options": [
+          "seventh",
+          "beauty",
+          "seat"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004174",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000696",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "سَابِع",
+        "word": "w-000696",
+        "prompt": "meaning",
+        "extra": [
+          "لِّ",
+          "يِّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004175",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000697",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000697",
+        "options": [
+          "eighth",
+          "he sold",
+          "bathroom"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004176",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000697",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "ثَامِن",
+        "word": "w-000697",
+        "prompt": "meaning",
+        "extra": [
+          "شُ",
+          "تَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004177",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000698",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000698",
+        "options": [
+          "ninth",
+          "how many",
+          "he planted"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004178",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000698",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَاسِع",
+        "word": "w-000698",
+        "prompt": "meaning",
+        "extra": [
+          "ب",
+          "ه"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004179",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000699",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000699",
+        "options": [
+          "tenth",
+          "you (to a girl or woman)",
+          "here"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004180",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000699",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "عَاشِر",
+        "word": "w-000699",
+        "prompt": "meaning",
+        "extra": [
+          "ضَّ",
+          "مّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004181",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000700",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000700",
+        "options": [
+          "quarter",
+          "he built",
+          "speed (بِسُرْعَةٍ: quickly)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004182",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000700",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "رُبْع",
+        "word": "w-000700",
+        "prompt": "meaning",
+        "extra": [
+          "ثْ",
+          "نُّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004183",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000701",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000701",
+        "options": [
+          "appointment",
+          "he got sick",
+          "yellow"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004184",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000701",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مَوْعِد",
+        "word": "w-000701",
+        "prompt": "meaning",
+        "extra": [
+          "صَ",
+          "دَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004185",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000702",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000702",
+        "options": [
+          "alarm clock",
+          "king",
+          "he welcomed (with بِ)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004186",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000702",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُنَبِّه",
+        "word": "w-000702",
+        "prompt": "meaning",
+        "extra": [
+          "طِ",
+          "ة"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004187",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000703",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000703",
+        "options": [
+          "late",
+          "wall",
+          "right (side)"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004188",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000703",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُتَأَخِّر",
+        "word": "w-000703",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "ك"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004189",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000704",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000704",
+        "options": [
+          "early",
+          "come! (to a boy)",
+          "fork"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004190",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000704",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "مُبَكِّر",
+        "word": "w-000704",
+        "prompt": "meaning",
+        "extra": [
+          "قُ",
+          "صَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004191",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000705",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000705",
+        "options": [
+          "exactly",
+          "floor",
+          "swing"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004192",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000705",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَمَامًا",
+        "word": "w-000705",
+        "prompt": "meaning",
+        "extra": [
+          "لْ",
+          "نَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004193",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000706",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000706",
+        "options": [
+          "until",
+          "he counted",
+          "bell"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004194",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000706",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "حَتَّى",
+        "word": "w-000706",
+        "prompt": "meaning",
+        "extra": [
+          "هُ",
+          "ذِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004195",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000707",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000707",
+        "options": [
+          "he waited",
+          "clothes",
+          "he brought"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004196",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000707",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "انْتَظَرَ",
+        "word": "w-000707",
+        "prompt": "meaning",
+        "extra": [
+          "زَ",
+          "رِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004197",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000708",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000708",
+        "options": [
+          "it ended",
+          "he left behind",
+          "Sunday"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004198",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000708",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "انْتَهَى",
+        "word": "w-000708",
+        "prompt": "meaning",
+        "extra": [
+          "ذَ",
+          "نَّ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004199",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000709",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000709",
+        "options": [
+          "he was late",
+          "he knew",
+          "butcher"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004200",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000709",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَأَخَّرَ",
+        "word": "w-000709",
+        "prompt": "meaning",
+        "extra": [
+          "فُ",
+          "نِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004201",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000710",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000710",
+        "options": [
+          "he hurried",
+          "chest",
+          "box"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004202",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000710",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "أَسْرَعَ",
+        "word": "w-000710",
+        "prompt": "meaning",
+        "extra": [
+          "طْ",
+          "تِ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004203",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000758",
+        "options": [
+          "What time is it now?",
+          "I have an appointment with the doctor.",
+          "Adam arrived early and waited in front of the door."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004204",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000225",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000759",
+        "options": [
+          "It is one o'clock.",
+          "The lesson begins at four o'clock.",
+          "We eat dinner at half past six."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004205",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000225",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000760",
+        "options": [
+          "It is half past two.",
+          "Sami woke up at seven o'clock in the morning.",
+          "School begins at half past eight."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004206",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000761",
+        "options": [
+          "It is exactly three o'clock.",
+          "The lesson begins at four o'clock.",
+          "What time is it now?"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004207",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000693",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000762",
+        "options": [
+          "The lesson begins at four o'clock.",
+          "This is the third lesson in the book.",
+          "It is one o'clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004208",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000694",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000763",
+        "options": [
+          "The father came back at five o'clock.",
+          "The lesson begins at four o'clock.",
+          "Sami hurried to school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004209",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000695",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000764",
+        "options": [
+          "We eat dinner at half past six.",
+          "The lesson begins at four o'clock.",
+          "Sami hurried to school."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004210",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000696",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000765",
+        "options": [
+          "Sami woke up at seven o'clock in the morning.",
+          "It is half past two.",
+          "It is exactly three o'clock."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004211",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000758"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004212",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000225",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000760"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004213",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000761"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004214",
+      "type": "order",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000693",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000762"
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004215",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000706",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000775",
+        "gap": 1,
+        "options": [
+          "حَتَّى",
+          "لَيْلَى",
+          "مَوْعِدٌ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004216",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000709",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000776",
+        "gap": 0,
+        "options": [
+          "تَأَخَّرَتِ",
+          "الدَّرْسُ",
+          "لَعِبَتْ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004217",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000710",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000777",
+        "gap": 0,
+        "options": [
+          "أَسْرَعَ",
+          "أَيْنَ",
+          "الدَّرْسُ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004218",
+      "type": "fill-gap",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000692",
+          "skill": "reading"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000778",
+        "gap": 2,
+        "options": [
+          "الثَّالِثُ",
+          "السَّاعَةِ",
+          "رَنَّ"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004219",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000696",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000779",
+        "options": [
+          "At seven o'clock the alarm clock rang. Layla woke up.",
+          "At half past seven Layla ate breakfast with Sami.",
+          "At ten o'clock Layla played with Maryam in the yard."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004220",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000696",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000780",
+        "options": [
+          "At half past seven Layla ate breakfast with Sami.",
+          "School began at exactly half past eight.",
+          "At ten o'clock Layla played with Maryam in the yard."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004221",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000697",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000781",
+        "options": [
+          "At eight o'clock the mother said: come on, you are late!",
+          "At nine o'clock Layla said: this is a long day! Then she went to sleep.",
+          "At half past seven Layla ate breakfast with Sami."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004222",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000697",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000782",
+        "options": [
+          "School began at exactly half past eight.",
+          "At nine o'clock Layla said: this is a long day! Then she went to sleep.",
+          "At four o'clock she wrote the homework, and at five o'clock she helped the grandmother in the kitchen."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004223",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000779",
+          "s-000780",
+          "s-000781",
+          "s-000782",
+          "s-000783",
+          "s-000784",
+          "s-000785",
+          "s-000786",
+          "s-000787",
+          "s-000788",
+          "s-000789"
+        ],
+        "question": "When did the alarm clock ring?",
+        "options": [
+          "At seven o'clock",
+          "At six o'clock",
+          "At eight o'clock"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004224",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000779",
+          "s-000780",
+          "s-000781",
+          "s-000782",
+          "s-000783",
+          "s-000784",
+          "s-000785",
+          "s-000786",
+          "s-000787",
+          "s-000788",
+          "s-000789"
+        ],
+        "question": "When did school begin?",
+        "options": [
+          "At half past eight",
+          "At eight o'clock",
+          "At nine o'clock"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004225",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000779",
+          "s-000780",
+          "s-000781",
+          "s-000782",
+          "s-000783",
+          "s-000784",
+          "s-000785",
+          "s-000786",
+          "s-000787",
+          "s-000788",
+          "s-000789"
+        ],
+        "question": "Until when did Layla wait for the bus?",
+        "options": [
+          "Quarter past three",
+          "Three o'clock",
+          "Four o'clock"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004226",
+      "type": "passage-questions",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000779",
+          "s-000780",
+          "s-000781",
+          "s-000782",
+          "s-000783",
+          "s-000784",
+          "s-000785",
+          "s-000786",
+          "s-000787",
+          "s-000788",
+          "s-000789"
+        ],
+        "question": "What did Layla do at five o'clock?",
+        "options": [
+          "She helped the grandmother in the kitchen",
+          "She wrote the homework",
+          "She played in the yard"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004227",
+      "type": "read-aloud",
+      "stage": "independent",
+      "tests": [
+        {
+          "item": "w-000271",
+          "skill": "fluency"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "passage": [
+          "s-000779",
+          "s-000780",
+          "s-000781",
+          "s-000782",
+          "s-000783",
+          "s-000784",
+          "s-000785",
+          "s-000786",
+          "s-000787",
+          "s-000788",
+          "s-000789"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004228",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000515",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000515",
+        "options": [
+          "fruit",
+          "ruler",
+          "potatoes"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004229",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000533",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000533",
+        "options": [
+          "cake",
+          "pomegranates",
+          "animal"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004230",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000675",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000675",
+        "options": [
+          "sixty",
+          "made of paper",
+          "son"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004231",
+      "type": "read-choose-meaning",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000683",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "word": "w-000683",
+        "options": [
+          "year",
+          "he understood",
+          "pie"
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004232",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000514",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000483",
+        "options": [
+          "The tomatoes are in the bag.",
+          "The mother said: I am hungry! What is this lovely smell?",
+          "Sami laughed and said: all of us! We play together and we laugh together."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004233",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000521",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000568",
+        "options": [
+          "I bought hot bread from the bakery.",
+          "The friends shouted: excellent, Adam!",
+          "I like rice with sauce."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004234",
+      "type": "read-sentence",
+      "stage": "recognise",
+      "tests": [
+        {
+          "item": "w-000040",
+          "skill": "meaning"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "sentence": "s-000682",
+        "options": [
+          "On Friday I have sport. I play ball with Adam in the yard.",
+          "Layla sat beside a new girl. Layla asked: what is your name?",
+          "The lively child is playing in the yard."
+        ],
+        "answer": 0
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004235",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000532",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "فَطِيرَة",
+        "word": "w-000532",
+        "prompt": "meaning",
+        "extra": [
+          "خُ",
+          "صَ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004236",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000569",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "كِيلُو",
+        "word": "w-000569",
+        "prompt": "meaning",
+        "extra": [
+          "ذِ",
+          "جْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    },
+    {
+      "id": "x-0004237",
+      "type": "build-word",
+      "stage": "recall",
+      "tests": [
+        {
+          "item": "w-000642",
+          "skill": "writing"
+        }
+      ],
+      "modes": [
+        "kid",
+        "adult"
+      ],
+      "data": {
+        "target": "تَارِيخ",
+        "word": "w-000642",
+        "prompt": "meaning",
+        "extra": [
+          "قَ",
+          "وْ"
+        ]
+      },
+      "review": {
+        "status": "unreviewed",
+        "by": null,
+        "date": null,
+        "note": null
+      }
+    }
+  ],
+  "review": {
+    "status": "unreviewed",
+    "by": null,
+    "date": null,
+    "note": null
+  }
+}
